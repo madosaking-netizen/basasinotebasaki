@@ -69,9 +69,9 @@ PlayerEvents.tick(event => {
     var items = []
     player.inventory.allItems.forEach(stack => items.push(String(stack.id)))
     try { player.armorSlots.forEach(stack => items.push(String(stack.id))) } catch (e) {}
-    for (var [level, keys] of ERA_ITEMS) {
-      if (level <= era) break
-      if (items.some(id => keys.some(k => id.includes(k)))) { era = level; break }
+    for (var [eraLevel, keys] of ERA_ITEMS) {
+      if (eraLevel <= era) break
+      if (items.some(id => keys.some(k => id.includes(k)))) { era = eraLevel; break }
     }
     if (era > (global.kuroganeEra || 0)) {
       global.kuroganeEra = era

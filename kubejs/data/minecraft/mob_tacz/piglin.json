@@ -1,0 +1,16 @@
+{
+  "allow_babies": false,
+  "guns": [
+    {
+      "gunId": "tacz:deagle_golden",
+      "min_difficulty": 1.5,
+      "weight": 60.0
+    },
+    {
+      "gunId": "tacz:ump45",
+      "min_difficulty": 3.0,
+      "weight": 40.0
+    }
+  ],
+  "spawn_chance": 0.15
+}

@@ -1,0 +1,11 @@
+{
+  "allow_babies": false,
+  "guns": [
+    {
+      "gunId": "tacz:db_long",
+      "min_difficulty": 3.5,
+      "weight": 100.0
+    }
+  ],
+  "spawn_chance": 0.1
+}

@@ -1,0 +1,21 @@
+{
+  "allow_babies": false,
+  "guns": [
+    {
+      "gunId": "tacz:glock_17",
+      "min_difficulty": 1.5,
+      "weight": 50.0
+    },
+    {
+      "gunId": "tacz:db_long",
+      "min_difficulty": 2.25,
+      "weight": 30.0
+    },
+    {
+      "gunId": "tacz:hk_mp5a5",
+      "min_difficulty": 3.0,
+      "weight": 20.0
+    }
+  ],
+  "spawn_chance": 0.25
+}

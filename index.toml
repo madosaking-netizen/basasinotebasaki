@@ -81,6 +81,38 @@ file = "kubejs/data/lostcities/lostcities/palettes/common.json"
 hash = "1923ee335b54091cb22d650b22fa3bb4113e981d3ad814843067faae88be4d4c"
 
 [[files]]
+file = "kubejs/data/minecraft/mob_tacz/husk.json"
+hash = "5b2c06ad1125a142651edc7fd9b8caf46b57a4caa530c578808c1e49fe3192d6"
+
+[[files]]
+file = "kubejs/data/minecraft/mob_tacz/piglin.json"
+hash = "740bb6d8b2eb536ef81046d216adfe243506511ed5ed700013620f0e1be579cc"
+
+[[files]]
+file = "kubejs/data/minecraft/mob_tacz/pillager.json"
+hash = "db931ab48aca4f3f9fd87f5d9fbea409d622a0d23dd26f8636e6bbe98477aa5a"
+
+[[files]]
+file = "kubejs/data/minecraft/mob_tacz/skeleton.json"
+hash = "5b2c06ad1125a142651edc7fd9b8caf46b57a4caa530c578808c1e49fe3192d6"
+
+[[files]]
+file = "kubejs/data/minecraft/mob_tacz/stray.json"
+hash = "5b2c06ad1125a142651edc7fd9b8caf46b57a4caa530c578808c1e49fe3192d6"
+
+[[files]]
+file = "kubejs/data/minecraft/mob_tacz/wither_skeleton.json"
+hash = "92fce62524efa9da2fe315b9a88a9e160caa5173f384ec1df83bcc4bb57e2322"
+
+[[files]]
+file = "kubejs/data/minecraft/mob_tacz/zombie.json"
+hash = "5b2c06ad1125a142651edc7fd9b8caf46b57a4caa530c578808c1e49fe3192d6"
+
+[[files]]
+file = "kubejs/data/minecraft/mob_tacz/zombie_villager.json"
+hash = "5b2c06ad1125a142651edc7fd9b8caf46b57a4caa530c578808c1e49fe3192d6"
+
+[[files]]
 file = "kubejs/data/minecraft/worldgen/biome/badlands.json"
 hash = "7070481a7d60c0cd42237295e285d8ed4371901648182b08af117914f3a5d146"
 
@@ -346,15 +378,15 @@ hash = "de3756f2d95a9100dd35a41b476f4d4009e018a411e09e3fc5c9b32d691ec5ef"
 
 [[files]]
 file = "kubejs/server_scripts/03_realism.js"
-hash = "0c12364dee3df324fdec4b23001d75110efe4cbeac3cf0a27cd52826253bc7d2"
+hash = "cf4f5cae841559249adeede9dacc57d109a78e8a3bde64be19b720623646761c"
 
 [[files]]
 file = "kubejs/server_scripts/04_mob_scaling.js"
-hash = "13ca6f65c7765297ef32a22e5db516fd2d183c4d8bfacbf320b92ce2dea2b9c3"
+hash = "ef2fa053c9313296174c1ce6622a1a9880569b97fffdff9cb8607a05d2c7bbff"
 
 [[files]]
 file = "kubejs/server_scripts/05_day_night.js"
-hash = "f2c712937ee687dd78336c3a228075a4de907bfcdf2ae05e17a9b571cfa3e31c"
+hash = "c6a9f0f8fe2abe33623d97a84d3b5ea2f915bd2d6db28ffb2b062f0e606faab6"
 
 [[files]]
 file = "kubejs/server_scripts/06_no_enchant_blocks.js"
@@ -366,7 +398,7 @@ hash = "e904dfe13574faa3cbeb3dca122bc817af845ea9fc820ce53663f1ea05c2623a"
 
 [[files]]
 file = "kubejs/startup_scripts/02_realism.js"
-hash = "7371bdc83b81e226439db14c7e4c2b44457fee29257c69757dea0b0f8bf9e712"
+hash = "c3654145d966ba96e0b30136e71f7436ea5c23b0c6f7b3ebadd0e1486b93a17b"
 
 [[files]]
 file = "mods/AdPother-1.20.1-8.1.54.0-build.2396.pw.toml"

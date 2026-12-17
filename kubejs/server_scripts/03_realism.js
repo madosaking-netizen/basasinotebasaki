@@ -25,7 +25,7 @@ function hasMask(player) {
 PlayerEvents.tick(event => {
   var player = event.player
   if (player.age % 40 !== 0) return
-  if (!player.persistentData.getBoolean('kurogane_v2111')) { player.persistentData.putBoolean('kurogane_v2111', true); player.tell('§b帝国復興プロトコル接続中（v0.21.11）') }
+  if (!player.persistentData.getBoolean('kurogane_v2113')) { player.persistentData.putBoolean('kurogane_v2113', true); player.tell('§b帝国復興プロトコル接続中（v0.21.13）') }
   if (player.spectator) return
   try {
     var kuroWorld = player.level
@@ -36,13 +36,13 @@ PlayerEvents.tick(event => {
     if (player.isInWater()) {
       var depth = 0
       for (var i = 1; i <= 40; i++) {
-        var st = kuroWorld.getBlockState(new BlockPos(pos.getX(), pos.getY() + i, pos.getZ()))
-        if (String(st.block.id).includes('water')) depth++
+        var blk = kuroWorld.getBlock(pos.getX(), pos.getY() + i, pos.getZ())
+        if (String(blk.id).includes('water')) depth++
         else break
       }
       if (depth > 12 && armor < 4) {
         player.hurt(player.damageSources().magic(), Math.min(4, (depth - 12) * 0.15))
-        if (player.age % 200 === 0) player.tell('§c警告：水圧が限界に近づいています。深度 ' + depth + 'm')
+        player.tell('§c警告：水圧が限界に近づいています。深度 ' + depth + 'm')
       }
       // 汚染水曝露（防護が薄い場合）: 猶予5秒の後に継続ダメージ
       if (true) { // 警告は防護の有無によらず表示

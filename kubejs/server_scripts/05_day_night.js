@@ -7,7 +7,7 @@ var DAY_TYPES = ['minecraft:zombie','minecraft:zombie','minecraft:skeleton','min
 var DAY_HOSTILE = ['zombie','skeleton','creeper','spider','enderman','witch','pillager','vindicator','evoker','ravager','husk','stray','drowned','phantom','slime','magma_cube','blaze','ghast','wither_skeleton','piglin','hoglin','guardian','shulker','vex','silverfish','endermite']
 var DAY_CAP = 6          // 半径64以内に敵性モブがこの数以上いたら昼スポーンしない
 var NATURAL_GROUND = ['grass','dirt','sand','gravel','stone','snow','podzol','mycelium','cobblestone','moss','clay','terracotta','concrete','asphalt','path','mud','soul','netherrack','basalt','blackstone','deepslate','tuff','calcite','dripstone','ice','leaves','log','wood']
-function countNearbyHostiles(level, player) {
+function countNearbyHostiles(kuroWorld, player) {
   // KubeJSのレベルAPI差異に備え複数経路を試し、全て失敗したら -1（判定不能）
   try {
     var AABB = Java.loadClass('net.minecraft.world.phys.AABB')
@@ -34,7 +34,7 @@ PlayerEvents.tick(event => {
     if (t > 11000) return // 昼のみ（夕方以降はバニラの夜スポーン）
     if (Math.random() > 0.35) return // 約10秒ごとに35% = 平均30秒に1体程度
     // 上限: 近くに既に敵が多いときは追加しない（長時間滞在での溜まり防止）
-    var nearby = countNearbyHostiles(level, player)
+    var nearby = countNearbyHostiles(kuroWorld, player)
     if (nearby >= DAY_CAP) return
     if (nearby < 0) {
       // 判定不能な環境向けの保険: 直近8分の昼スポーン履歴で上限をかける
