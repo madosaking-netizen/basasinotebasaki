@@ -1,12 +1,12 @@
 name = "Kurogane Civilization"
 author = "Muse"
-version = "0.21.4"
+version = "0.21.5"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "0878efbc47e36da7604467dc8c1aaaf344a4476d51b366fb49865f9bf982a189"
+hash = "682ff45dac749a96fda74b266653869ab80ac18e70064f6870f16f1ccf672a90"
 
 [versions]
 forge = "47.4.10"

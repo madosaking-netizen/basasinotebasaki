@@ -46,11 +46,11 @@ PlayerEvents.tick(event => {
       if (armor < 2) {
         const exp = (player.persistentData.getInt('kurogane_water_exposure') || 0) + 40
         player.persistentData.putInt('kurogane_water_exposure', exp)
-        if (exp === 40) player.tell('§e警告：汚染水に接触しています。長時間の浸水は危険です。')
+        if (exp <= 40) player.tell('§e警告：汚染水に接触しています。長時間の浸水は危険です。')
         if (exp > 100) {
           player.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 100, 0))
           player.addEffect(new MobEffectInstance(MobEffects.POISON, 60, 0))
-          if (exp % 100 === 0) {
+          if (exp % 200 < 40) {
             player.hurt(player.damageSources().magic(), 1)
             player.tell('§c汚染曝露が進行しています。陸へ上がってください。')
           }
