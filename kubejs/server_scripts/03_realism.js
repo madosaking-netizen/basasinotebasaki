@@ -39,15 +39,25 @@ PlayerEvents.tick(event => {
         else break
       }
       if (depth > 12 && armor < 4) {
-        player.hurt(player.damageSources().drown(), Math.min(4, (depth - 12) * 0.15))
-        player.tell('警告：水圧が限界に近づいています。深度 ' + depth + 'm')
+        player.hurt(player.damageSources().magic(), Math.min(4, (depth - 12) * 0.15))
+        if (player.age % 200 === 0) player.tell('§c警告：水圧が限界に近づいています。深度 ' + depth + 'm')
       }
-      // 汚染水曝露（防護が薄い場合）
+      // 汚染水曝露（防護が薄い場合）: 猶予5秒の後に継続ダメージ
       if (armor < 2) {
-        player.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 100, 0))
-        if (player.age % 200 === 0) player.hurt(player.damageSources().magic(), 1)
+        const exp = (player.persistentData.getInt('kurogane_water_exposure') || 0) + 40
+        player.persistentData.putInt('kurogane_water_exposure', exp)
+        if (exp === 40) player.tell('§e警告：汚染水に接触しています。長時間の浸水は危険です。')
+        if (exp > 100) {
+          player.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 100, 0))
+          player.addEffect(new MobEffectInstance(MobEffects.POISON, 60, 0))
+          if (exp % 100 === 0) {
+            player.hurt(player.damageSources().magic(), 1)
+            player.tell('§c汚染曝露が進行しています。陸へ上がってください。')
+          }
+        }
       }
     }
+    if (!player.isInWater()) player.persistentData.putInt('kurogane_water_exposure', 0)
     // --- 気圧（高高度の薄い空気） ---
     const dim = String(level.dimension)
     if (dim.includes('overworld') && y > 180 && !hasMask(player)) {

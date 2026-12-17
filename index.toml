@@ -73,6 +73,10 @@ file = "defaultconfigs/scalinghealth-server.toml"
 hash = "f7f846d41b9d0e8b9cb7c9d783afdadff876ec87b5cf72a44e4b59e5cac267b5"
 
 [[files]]
+file = "kubejs/data/lostcities/lostcities/palettes/common.json"
+hash = "1923ee335b54091cb22d650b22fa3bb4113e981d3ad814843067faae88be4d4c"
+
+[[files]]
 file = "kubejs/data/minecraft/worldgen/biome/badlands.json"
 hash = "7070481a7d60c0cd42237295e285d8ed4371901648182b08af117914f3a5d146"
 
@@ -338,7 +342,7 @@ hash = "de3756f2d95a9100dd35a41b476f4d4009e018a411e09e3fc5c9b32d691ec5ef"
 
 [[files]]
 file = "kubejs/server_scripts/03_realism.js"
-hash = "1385c35b37d2a24df1c541df69e019a16d18e5dd39a04eb065f04a353588838c"
+hash = "c9f33e9b67ba615d7f2eddacf2b72438905e079f9fe2ac77572b93a5597f9d62"
 
 [[files]]
 file = "kubejs/server_scripts/04_mob_scaling.js"
@@ -347,6 +351,10 @@ hash = "f44d345237101616355d212c26a87e6727cddd23b1d0a8395cf9327e2ff7ae66"
 [[files]]
 file = "kubejs/server_scripts/05_day_night.js"
 hash = "7052a0b97f2a389f45417fe70f9d17e84bf4e53179a8621327cc7428aa8c1eaa"
+
+[[files]]
+file = "kubejs/server_scripts/06_no_enchant_blocks.js"
+hash = "dc6e4805ef157a2d3d498ddadd643806b8ef6bef72d7dd271c98568e72afea6e"
 
 [[files]]
 file = "kubejs/startup_scripts/01_items.js"
