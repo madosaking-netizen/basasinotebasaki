@@ -13,9 +13,9 @@ EntityEvents.spawned(event => {
   try {
     if (!e || !e.isLiving() || e.isPlayer() || !isHostile(e)) return
     if (e.persistentData.getBoolean('kurogane_scaled')) return
-    var level = e.level
+    var kuroWorld = e.level
     var dist = Math.sqrt(e.x * e.x + e.z * e.z)
-    var dim = String(level.dimension)
+    var dim = String(kuroWorld.dimension)
     var factor = 1 + Math.min(dist / 2500, 2.5)              // 遠方ほど強い（最大3.5倍）
     if (e.y < 0) factor += Math.min(-e.y / 64, 1) * 0.8       // 深層ほど強い
     if (dim.includes('nether')) factor += 1.2
@@ -24,7 +24,7 @@ EntityEvents.spawned(event => {
     factor += (global.kuroganeEra || 0) * 0.45 // 進捗: 到達時代ごとに+0.45（UHVで約+4）
     // 昼夜: 日光でナノマシン制御が劣化（昼スポーンは弱体化）、夜は本来の活動
     try {
-      var t = level.dayTime % 24000
+      var t = kuroWorld.dayTime % 24000
       if (e.persistentData.getBoolean('kurogane_day_spawn')) factor *= 0.45
       else if (t > 13000 && t < 23000 && e.y > 40) factor += 0.6
     } catch (err) {}

@@ -25,10 +25,10 @@ function hasMask(player) {
 PlayerEvents.tick(event => {
   var player = event.player
   if (player.age % 40 !== 0) return
-  if (!player.persistentData.getBoolean('kurogane_v2110')) { player.persistentData.putBoolean('kurogane_v2110', true); player.tell('§b帝国復興プロトコル接続中（v0.21.10）') }
+  if (!player.persistentData.getBoolean('kurogane_v2111')) { player.persistentData.putBoolean('kurogane_v2111', true); player.tell('§b帝国復興プロトコル接続中（v0.21.11）') }
   if (player.spectator) return
   try {
-    var lvl = player.level
+    var kuroWorld = player.level
     var pos = player.blockPosition()
     var y = player.y
     var armor = armorScore(player)
@@ -36,7 +36,7 @@ PlayerEvents.tick(event => {
     if (player.isInWater()) {
       var depth = 0
       for (var i = 1; i <= 40; i++) {
-        var st = lvl.getBlockState(new BlockPos(pos.getX(), pos.getY() + i, pos.getZ()))
+        var st = kuroWorld.getBlockState(new BlockPos(pos.getX(), pos.getY() + i, pos.getZ()))
         if (String(st.block.id).includes('water')) depth++
         else break
       }
@@ -61,14 +61,14 @@ PlayerEvents.tick(event => {
     }
     if (!player.isInWater()) player.persistentData.putInt('kurogane_water_exposure', 0)
     // --- 気圧（高高度の薄い空気） ---
-    var dim = String(lvl.dimension)
+    var dim = String(kuroWorld.dimension)
     if (dim.includes('overworld') && y > 180 && !hasMask(player)) {
       player.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 100, y > 260 ? 1 : 0))
       player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 100, 0))
       if (y > 280 && player.age % 200 === 0) player.hurt(player.damageSources().magic(), 1)
     }
     // --- 地下ガス（深部・閉所） ---
-    if (y < -16 && !lvl.canSeeSky(pos) && !hasMask(player)) {
+    if (y < -16 && !kuroWorld.canSeeSky(pos) && !hasMask(player)) {
       var gasChance = y < -48 ? 0.25 : 0.1
       if (Math.random() < gasChance) {
         player.addEffect(new MobEffectInstance(MobEffects.POISON, 80, 0))
