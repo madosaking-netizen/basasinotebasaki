@@ -22,10 +22,11 @@ function hasMask(player) {
   } catch (e) { return false }
 }
 
-PlayerEvents.loggedIn(event => { event.player.tell('§b帝国復興プロトコル接続中（v0.21.6）') })
 PlayerEvents.tick(event => {
   const player = event.player
-  if (player.age % 40 !== 0 || player.creative || player.spectator) return
+  if (player.age % 40 !== 0) return
+  if (!player.persistentData.getBoolean('kurogane_v217')) { player.persistentData.putBoolean('kurogane_v217', true); player.tell('§b帝国復興プロトコル接続中（v0.21.7）') }
+  if (player.spectator) return
   try {
     const level = player.level
     const pos = player.blockPosition()
