@@ -346,7 +346,7 @@ hash = "de3756f2d95a9100dd35a41b476f4d4009e018a411e09e3fc5c9b32d691ec5ef"
 
 [[files]]
 file = "kubejs/server_scripts/03_realism.js"
-hash = "ce0c5e2b109c771dcb8a290f8d59ae364cf0d3c60c57ad49e7db42c314334fdd"
+hash = "124cc02088df1561f633ced1bc46924d800897a406f7a39ca86050a693f28e94"
 
 [[files]]
 file = "kubejs/server_scripts/04_mob_scaling.js"
