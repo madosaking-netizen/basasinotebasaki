@@ -22,6 +22,7 @@ function hasMask(player) {
   } catch (e) { return false }
 }
 
+PlayerEvents.loggedIn(event => { event.player.tell('§b帝国復興プロトコル接続中（v0.21.6）') })
 PlayerEvents.tick(event => {
   const player = event.player
   if (player.age % 40 !== 0 || player.creative || player.spectator) return
@@ -43,7 +44,7 @@ PlayerEvents.tick(event => {
         if (player.age % 200 === 0) player.tell('§c警告：水圧が限界に近づいています。深度 ' + depth + 'm')
       }
       // 汚染水曝露（防護が薄い場合）: 猶予5秒の後に継続ダメージ
-      if (armor < 2) {
+      if (true) { // 警告は防護の有無によらず表示
         const exp = (player.persistentData.getInt('kurogane_water_exposure') || 0) + 40
         player.persistentData.putInt('kurogane_water_exposure', exp)
         if (exp <= 40) player.tell('§e警告：汚染水に接触しています。長時間の浸水は危険です。')
@@ -51,7 +52,7 @@ PlayerEvents.tick(event => {
           player.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 100, 0))
           player.addEffect(new MobEffectInstance(MobEffects.POISON, 60, 0))
           if (exp % 200 < 40) {
-            player.hurt(player.damageSources().magic(), 1)
+            if (armor < 2) player.hurt(player.damageSources().magic(), 1)
             player.tell('§c汚染曝露が進行しています。陸へ上がってください。')
           }
         }
