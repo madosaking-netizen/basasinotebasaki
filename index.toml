@@ -346,19 +346,19 @@ hash = "de3756f2d95a9100dd35a41b476f4d4009e018a411e09e3fc5c9b32d691ec5ef"
 
 [[files]]
 file = "kubejs/server_scripts/03_realism.js"
-hash = "124cc02088df1561f633ced1bc46924d800897a406f7a39ca86050a693f28e94"
+hash = "718ee97d28f8b942a70e9ca4d8615f5a5bcea2b9c1324253e0b314ffc1097c59"
 
 [[files]]
 file = "kubejs/server_scripts/04_mob_scaling.js"
-hash = "f44d345237101616355d212c26a87e6727cddd23b1d0a8395cf9327e2ff7ae66"
+hash = "f353982b19188991be67d245fdf20f9ad4bc53ded2b44eea2e6b74f5692a1be5"
 
 [[files]]
 file = "kubejs/server_scripts/05_day_night.js"
-hash = "7052a0b97f2a389f45417fe70f9d17e84bf4e53179a8621327cc7428aa8c1eaa"
+hash = "8054ad99c62a6449f1f2708f11367ab38fe5caac79183a2e32e6caece29adaa9"
 
 [[files]]
 file = "kubejs/server_scripts/06_no_enchant_blocks.js"
-hash = "dc6e4805ef157a2d3d498ddadd643806b8ef6bef72d7dd271c98568e72afea6e"
+hash = "89415cae6d0e5a5caa7091e9fe7f1e8bbad6c3c3e8364d959c008dbad000042f"
 
 [[files]]
 file = "kubejs/startup_scripts/01_items.js"

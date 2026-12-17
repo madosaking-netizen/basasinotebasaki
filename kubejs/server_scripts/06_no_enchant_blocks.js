@@ -6,14 +6,14 @@ BlockEvents.rightClicked('minecraft:enchanting_table', event => {
 BlockEvents.placed('minecraft:enchanting_table', event => { event.cancel() })
 PlayerEvents.tick(event => {
   try {
-    const p = event.player
+    var p = event.player
     if (p.age % 100 !== 0) return
-    const lvl = p.level
-    const px = Math.floor(p.x), py = Math.floor(p.y), pz = Math.floor(p.z)
-    for (let dx = -16; dx <= 16; dx++)
-      for (let dy = -8; dy <= 8; dy++)
-        for (let dz = -16; dz <= 16; dz++) {
-          const b = lvl.getBlock(px + dx, py + dy, pz + dz)
+    var lvl = p.level
+    var px = Math.floor(p.x), py = Math.floor(p.y), pz = Math.floor(p.z)
+    for (var dx = -16; dx <= 16; dx++)
+      for (var dy = -8; dy <= 8; dy++)
+        for (var dz = -16; dz <= 16; dz++) {
+          var b = lvl.getBlock(px + dx, py + dy, pz + dz)
           if (b.id === 'minecraft:enchanting_table') {
             b.set('minecraft:air')
             p.tell('§7[帝国復興プロトコル] 旧式の強化装置を撤去しました。')

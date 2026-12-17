@@ -1,13 +1,13 @@
 // 黒鉄文明 v0.17 リアリズム: 水圧・気圧・地下ガス・深度硬度・汚染水
-const MobEffectInstance = Java.loadClass('net.minecraft.world.effect.MobEffectInstance')
-const MobEffects = Java.loadClass('net.minecraft.world.effect.MobEffects')
-const BlockPos = Java.loadClass('net.minecraft.core.BlockPos')
+var MobEffectInstance = Java.loadClass('net.minecraft.world.effect.MobEffectInstance')
+var MobEffects = Java.loadClass('net.minecraft.world.effect.MobEffects')
+var BlockPos = Java.loadClass('net.minecraft.core.BlockPos')
 
 function armorScore(player) {
-  let score = 0
+  var score = 0
   try {
     player.armorSlots.forEach(stack => {
-      const id = String(stack.id)
+      var id = String(stack.id)
       if (id.includes('hazmat') || id.includes('mekasuit') || id.includes('rubber')) score += 2
       else if (id.includes('netherite') || id.includes('steel') || id.includes('titanium')) score += 1
     })
@@ -16,27 +16,27 @@ function armorScore(player) {
 }
 function hasMask(player) {
   try {
-    const head = player.getItemBySlot(Java.loadClass('net.minecraft.world.entity.EquipmentSlot').HEAD)
-    const id = String(head.id)
+    var head = player.getItemBySlot(Java.loadClass('net.minecraft.world.entity.EquipmentSlot').HEAD)
+    var id = String(head.id)
     return id.includes('hazmat') || id.includes('mekasuit') || id.includes('mask') || id.includes('gas')
   } catch (e) { return false }
 }
 
 PlayerEvents.tick(event => {
-  const player = event.player
+  var player = event.player
   if (player.age % 40 !== 0) return
-  if (!player.persistentData.getBoolean('kurogane_v219')) { player.persistentData.putBoolean('kurogane_v219', true); player.tell('§b帝国復興プロトコル接続中（v0.21.9）') }
+  if (!player.persistentData.getBoolean('kurogane_v2110')) { player.persistentData.putBoolean('kurogane_v2110', true); player.tell('§b帝国復興プロトコル接続中（v0.21.10）') }
   if (player.spectator) return
   try {
-    const lvl = player.level
-    const pos = player.blockPosition()
-    const y = player.y
-    const armor = armorScore(player)
+    var lvl = player.level
+    var pos = player.blockPosition()
+    var y = player.y
+    var armor = armorScore(player)
     // --- 水圧 + 汚染水 ---
     if (player.isInWater()) {
-      let depth = 0
-      for (let i = 1; i <= 40; i++) {
-        const st = lvl.getBlockState(new BlockPos(pos.getX(), pos.getY() + i, pos.getZ()))
+      var depth = 0
+      for (var i = 1; i <= 40; i++) {
+        var st = lvl.getBlockState(new BlockPos(pos.getX(), pos.getY() + i, pos.getZ()))
         if (String(st.block.id).includes('water')) depth++
         else break
       }
@@ -46,7 +46,7 @@ PlayerEvents.tick(event => {
       }
       // 汚染水曝露（防護が薄い場合）: 猶予5秒の後に継続ダメージ
       if (true) { // 警告は防護の有無によらず表示
-        const exp = (player.persistentData.getInt('kurogane_water_exposure') || 0) + 40
+        var exp = (player.persistentData.getInt('kurogane_water_exposure') || 0) + 40
         player.persistentData.putInt('kurogane_water_exposure', exp)
         if (exp <= 40) player.tell('§e警告：汚染水に接触しています。長時間の浸水は危険です。')
         if (exp > 100) {
@@ -61,7 +61,7 @@ PlayerEvents.tick(event => {
     }
     if (!player.isInWater()) player.persistentData.putInt('kurogane_water_exposure', 0)
     // --- 気圧（高高度の薄い空気） ---
-    const dim = String(lvl.dimension)
+    var dim = String(lvl.dimension)
     if (dim.includes('overworld') && y > 180 && !hasMask(player)) {
       player.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 100, y > 260 ? 1 : 0))
       player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 100, 0))
@@ -69,7 +69,7 @@ PlayerEvents.tick(event => {
     }
     // --- 地下ガス（深部・閉所） ---
     if (y < -16 && !lvl.canSeeSky(pos) && !hasMask(player)) {
-      const gasChance = y < -48 ? 0.25 : 0.1
+      var gasChance = y < -48 ? 0.25 : 0.1
       if (Math.random() < gasChance) {
         player.addEffect(new MobEffectInstance(MobEffects.POISON, 80, 0))
         player.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 100, 0))

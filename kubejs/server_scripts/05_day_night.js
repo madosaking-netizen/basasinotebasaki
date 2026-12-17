@@ -3,59 +3,59 @@
 // 昼は少数が弱体化して徘徊し、夜は本来の活動を取り戻す。
 // v0.21.1: (1) 近くの敵性モブ数による上限 (2) 屋根・工場床など人工面へのスポーン回避
 //          (3) 昼クリーパーの爆発半径を1に弱体化（紫外線で起爆制御も劣化）
-const DAY_TYPES = ['minecraft:zombie','minecraft:zombie','minecraft:skeleton','minecraft:spider']
-const DAY_HOSTILE = ['zombie','skeleton','creeper','spider','enderman','witch','pillager','vindicator','evoker','ravager','husk','stray','drowned','phantom','slime','magma_cube','blaze','ghast','wither_skeleton','piglin','hoglin','guardian','shulker','vex','silverfish','endermite']
-const DAY_CAP = 6          // 半径64以内に敵性モブがこの数以上いたら昼スポーンしない
-const NATURAL_GROUND = ['grass','dirt','sand','gravel','stone','snow','podzol','mycelium','cobblestone','moss','clay','terracotta','concrete','asphalt','path','mud','soul','netherrack','basalt','blackstone','deepslate','tuff','calcite','dripstone','ice','leaves','log','wood']
+var DAY_TYPES = ['minecraft:zombie','minecraft:zombie','minecraft:skeleton','minecraft:spider']
+var DAY_HOSTILE = ['zombie','skeleton','creeper','spider','enderman','witch','pillager','vindicator','evoker','ravager','husk','stray','drowned','phantom','slime','magma_cube','blaze','ghast','wither_skeleton','piglin','hoglin','guardian','shulker','vex','silverfish','endermite']
+var DAY_CAP = 6          // 半径64以内に敵性モブがこの数以上いたら昼スポーンしない
+var NATURAL_GROUND = ['grass','dirt','sand','gravel','stone','snow','podzol','mycelium','cobblestone','moss','clay','terracotta','concrete','asphalt','path','mud','soul','netherrack','basalt','blackstone','deepslate','tuff','calcite','dripstone','ice','leaves','log','wood']
 function countNearbyHostiles(level, player) {
   // KubeJSのレベルAPI差異に備え複数経路を試し、全て失敗したら -1（判定不能）
   try {
-    const AABB = Java.loadClass('net.minecraft.world.phys.AABB')
-    const box = new AABB(player.x - 64, player.y - 32, player.z - 64, player.x + 64, player.y + 32, player.z + 64)
-    let list = null
+    var AABB = Java.loadClass('net.minecraft.world.phys.AABB')
+    var box = new AABB(player.x - 64, player.y - 32, player.z - 64, player.x + 64, player.y + 32, player.z + 64)
+    var list = null
     try { list = level.getEntitiesWithin(box) } catch (e) {}
     if (!list) {
-      const Monster = Java.loadClass('net.minecraft.world.entity.monster.Monster')
+      var Monster = Java.loadClass('net.minecraft.world.entity.monster.Monster')
       list = level.getEntitiesOfClass(Monster, box)
     }
     if (!list) return -1
-    let n = 0
+    var n = 0
     list.forEach(e => { if (DAY_HOSTILE.some(h => String(e.type).includes(h))) n++ })
     return n
   } catch (e) { return -1 }
 }
 PlayerEvents.tick(event => {
-  const player = event.player
+  var player = event.player
   if (player.age % 200 !== 0 || player.isCreative() || player.isSpectator()) return
   try {
-    const level = player.level
+    var level = player.level
     if (!String(level.dimension).includes('overworld')) return
-    const t = level.dayTime % 24000
+    var t = level.dayTime % 24000
     if (t > 11000) return // 昼のみ（夕方以降はバニラの夜スポーン）
     if (Math.random() > 0.35) return // 約10秒ごとに35% = 平均30秒に1体程度
     // 上限: 近くに既に敵が多いときは追加しない（長時間滞在での溜まり防止）
-    const nearby = countNearbyHostiles(level, player)
+    var nearby = countNearbyHostiles(level, player)
     if (nearby >= DAY_CAP) return
     if (nearby < 0) {
       // 判定不能な環境向けの保険: 直近8分の昼スポーン履歴で上限をかける
-      const now = Date.now()
+      var now = Date.now()
       global.kuroganeDaySpawns = (global.kuroganeDaySpawns || []).filter(ts => now - ts < 480000)
       if (global.kuroganeDaySpawns.length >= 8) return
     }
-    const angle = Math.random() * Math.PI * 2
-    const dist = 32 + Math.random() * 16
-    const x = Math.floor(player.x + Math.cos(angle) * dist)
-    const z = Math.floor(player.z + Math.sin(angle) * dist)
-    let y = Math.floor(player.y)
+    var angle = Math.random() * Math.PI * 2
+    var dist = 32 + Math.random() * 16
+    var x = Math.floor(player.x + Math.cos(angle) * dist)
+    var z = Math.floor(player.z + Math.sin(angle) * dist)
+    var y = Math.floor(player.y)
     try { y = level.getHeight('motion_blocking', x, z) } catch (e) {}
     if (Math.abs(y - player.y) > 24) return
     // 人工面回避: 足元が自然地形・廃墟の地面でなければ湧かせない（屋根・工場床対策）
     try {
-      const ground = String(level.getBlock(x, y - 1, z).id)
+      var ground = String(level.getBlock(x, y - 1, z).id)
       if (!NATURAL_GROUND.some(g => ground.includes(g))) return
     } catch (e) {}
-    const type = DAY_TYPES[Math.floor(Math.random() * DAY_TYPES.length)]
-    const mob = level.createEntity(type)
+    var type = DAY_TYPES[Math.floor(Math.random() * DAY_TYPES.length)]
+    var mob = level.createEntity(type)
     if (!mob) return
     mob.setPos(x + 0.5, y, z + 0.5)
     mob.persistentData.putBoolean('kurogane_day_spawn', true)
