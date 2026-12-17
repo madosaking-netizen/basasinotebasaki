@@ -1,0 +1,8 @@
+name = "Steam_Rails-1.7.4+forge-mc1.20.1"
+filename = "Steam_Rails-1.7.4+forge-mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZzjhlDgM/versions/sWuWpSM1/Steam_Rails-1.7.4%2Bforge-mc1.20.1.jar"
+hash-format = "sha1"
+hash = "7852606824f98e35c4d2466aac09c8b7a13a4947"

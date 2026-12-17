@@ -1,0 +1,85 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ch2"
+	group: ""
+	icon: "gtceu:lv_machine_hull"
+	id: "0B7A55D25919E2BD"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["通電を確認。旧送電網の残骸が、まだ地形に残っています。"]
+			id: "57F080B18768DCE3"
+			tasks: [{
+				count: 4L
+				id: "26D8264B57C6849B"
+				item: "gtceu:lv_machine_hull"
+				type: "item"
+			}]
+			title: "LV機械筐体"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["基本電子回路を生産せよ。LV機械の心臓である。"]
+			id: "7B5A5BB02CB544C8"
+			tasks: [{
+				count: 4L
+				id: "7523F5BEDBF3F754"
+				item: "gtceu:basic_electronic_circuit"
+				type: "item"
+			}]
+			title: "電子回路"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B5A5BB02CB544C8"]
+			description: [
+				"硫酸ラインの構築を開始してください。化学工業の入口です。"
+				"浄水ラインが稼働すれば、汚染水は工業用水として管理下に入ります。"
+			]
+			id: "78E3D011F98330E7"
+			tasks: [{
+				count: 8L
+				id: "550A2BB0FD592C6F"
+				item: "gtceu:sulfuric_acid_cell"
+				type: "item"
+			}]
+			title: "硫酸ライン"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["78E3D011F98330E7"]
+			description: ["電気高炉を建造せよ。アルミニウム精錬の前提である。"]
+			id: "7B75B88CD25A49F9"
+			tasks: [{
+				id: "2106E8E11BB99525"
+				item: "gtceu:electric_blast_furnace"
+				type: "item"
+			}]
+			title: "電気高炉"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"証明クエスト：電気高炉でアルミニウムを初精錬せよ。"
+				"達成によりMV時代の設計図が開く。安全ロックは、証明によってのみ解除される。"
+			]
+			id: "01904A461FB48D21"
+			tasks: [{
+				count: 16L
+				id: "34AE565BFF01D8FB"
+				item: "gtceu:aluminium_ingot"
+				type: "item"
+			}]
+			title: "【証明】アルミニウム初精錬"
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+	title: "第2章：LV・通電"
+}

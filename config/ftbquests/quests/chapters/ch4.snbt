@@ -1,0 +1,100 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ch4"
+	group: ""
+	icon: "gtceu:cleanroom"
+	id: "1969DA96D9AB1DBF"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["クリーンルームの稼働を確認せよ。精密工業の再建が進んでいます。"]
+			id: "67739AACAD38DF61"
+			tasks: [{
+				id: "0FA7DF1FAD4DD775"
+				item: "gtceu:cleanroom"
+				type: "item"
+			}]
+			title: "クリーンルーム"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["情報局規格（AE2）の倉庫設計図を開く。自動クラフトはまだ開かない。"]
+			id: "503D68BB48140D58"
+			tasks: [{
+				id: "4C7AC59BF37EFB18"
+				item: "ae2:controller"
+				type: "item"
+			}]
+			title: "AE2倉庫"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["503D68BB48140D58"]
+			description: [
+				"――受信。月面資源コロニーから自動信号を検出。"
+				"設備は無人で稼働を続けています。帰還を待つ者は、いません。"
+			]
+			id: "1C945FC36C47C28C"
+			tasks: [{
+				id: "246F89ACD4BFBCE4"
+				item: "ad_astra:tier_1_rocket"
+				type: "item"
+			}]
+			title: "Tier1ロケット"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1C945FC36C47C28C"]
+			description: [
+				"Tier1ロケットで月に到達し、月の石を持ち帰れ。"
+				"報告：住民連合が、あなたを「旧体制の亡霊」と認定しました。取引は停止され、民兵の組織化が始まっています。"
+			]
+			id: "4DA235C18D0830FD"
+			tasks: [{
+				count: 16L
+				id: "4F38ED8D70428FA2"
+				item: "ad_astra:moon_stone"
+				type: "item"
+			}]
+			title: "月到達"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4DA235C18D0830FD"]
+			description: ["チタンを精錬せよ。酸素肺と暗視義眼の設計図を開く。宇宙と汚染水、どちらにも使える。"]
+			id: "70D8A2242E9D919C"
+			tasks: [{
+				count: 8L
+				id: "3ABBA48D7AFD78ED"
+				item: "gtceu:titanium_ingot"
+				type: "item"
+			}]
+			title: "チタンの持ち帰り"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"証明クエスト：チタン64個を生産せよ。達成によりEV時代の設計図が開く。"
+				"……想定より早い。ですが、計画に変更はありません。"
+			]
+			id: "4C2118EB7038571F"
+			tasks: [{
+				count: 64L
+				id: "20277A4DD4E96D77"
+				item: "gtceu:titanium_ingot"
+				type: "item"
+			}]
+			title: "【証明】チタン量産"
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+	title: "第4章：HV・クリーンルームと月"
+}

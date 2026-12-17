@@ -1,0 +1,8 @@
+name = "SereneSeasons-forge-1.20.1-9.1.0.3"
+filename = "SereneSeasons-forge-1.20.1-9.1.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/e0bNACJD/versions/WMrhrybF/SereneSeasons-forge-1.20.1-9.1.0.3.jar"
+hash-format = "sha1"
+hash = "aaf4fb2289c085f758032dc0537ba40f10f3df89"

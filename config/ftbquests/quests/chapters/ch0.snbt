@@ -1,0 +1,128 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ch0"
+	group: ""
+	icon: "minecraft:flint"
+	id: "6AFB3057F224864F"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"帝国復興プロトコル起動。少佐の生体反応を確認。皇帝陛下の遺勅に基づき、黒鉄帝国の復興を開始します。"
+				"文明核：応答なし。工場網：応答なし。気候制御：停止。"
+				"あなたの任務は文明の再建です。まず、火を取り戻してください。"
+			]
+			id: "5A39B93AE182B550"
+			tasks: [{
+				id: "747D507AEFD402E6"
+				item: "minecraft:flint"
+				type: "item"
+			}]
+			title: "プロトコル起動"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["石の道具を作れ。地表の小石は、再建用に埋蔵された鉱脈の標識である。"]
+			id: "69CE877359FED237"
+			tasks: [{
+				id: "4DB837174A8C7539"
+				item: {
+					Count: 1
+					id: "minecraft:stone_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "石の道具"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"粘土を確保せよ。炉と鋳型の基礎材料である。"
+				"地表の水は汚染されています。素手で長く触れないでください。"
+			]
+			id: "766B7F40FE0866DC"
+			tasks: [{
+				count: 16L
+				id: "23909B1F7C7B6FD0"
+				item: "minecraft:clay_ball"
+				type: "item"
+			}]
+			title: "粘土の確保"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["766B7F40FE0866DC"]
+			description: [
+				"銅と錫を合金し、ブロンズを精錬せよ。"
+				"近隣に住民の集落を確認。取引は可能ですが、高度な物資は期待しないでください。"
+			]
+			id: "0BCC63E9FB29D9EA"
+			tasks: [{
+				count: 4L
+				id: "2E44E36158E68E28"
+				item: "gtceu:bronze_ingot"
+				type: "item"
+			}]
+			title: "ブロンズ合金"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: ["ブロンズの道具一式を揃えよ。石器時代は終わりである。"]
+			id: "5582D380AB33EFCD"
+			tasks: [{
+				id: "1638809BE495436C"
+				item: {
+					Count: 1
+					id: "gtceu:bronze_pickaxe"
+					tag: {
+						Damage: 0
+						GT.Tool: { }
+					}
+				}
+				type: "item"
+			}]
+			title: "ブロンズツール"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			description: ["食料供給を安定させよ。季節の順序は保証されません。作物の全滅に備えてください。"]
+			id: "2EF9CDE45E557C05"
+			tasks: [{
+				id: "60DDF845F2AF2492"
+				item: "farmersdelight:cooking_pot"
+				type: "item"
+			}]
+			title: "食料の安定"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2EF9CDE45E557C05"]
+			description: [
+				"証明クエスト：ブロンズ64個を生産せよ。"
+				"達成により蒸気時代の設計図が開く。安全ロックは、証明によってのみ解除される。"
+			]
+			id: "02B4B55FF505B213"
+			tasks: [{
+				count: 64L
+				id: "2DF5B42515C2A920"
+				item: "gtceu:bronze_ingot"
+				type: "item"
+			}]
+			title: "【証明】ブロンズの量産"
+			x: 12.0d
+			y: 0.0d
+		}
+	]
+	title: "第0章：目覚め"
+}

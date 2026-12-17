@@ -1,0 +1,8 @@
+name = "PuzzlesLib-v8.1.36-1.20.1-Forge"
+filename = "PuzzlesLib-v8.1.36-1.20.1-Forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/QAGBst4M/versions/hOfDHA4g/PuzzlesLib-v8.1.36-1.20.1-Forge.jar"
+hash-format = "sha1"
+hash = "d2e79bc84f0f2e75e3212ab236af08528117b213"

@@ -1,0 +1,8 @@
+name = "cristellib-1.1.6-forge"
+filename = "cristellib-1.1.6-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cl223EMc/versions/DOsSK4NK/cristellib-1.1.6-forge.jar"
+hash-format = "sha1"
+hash = "524ecf0f93f28be2f5db21d87dd81bdbc1a450e1"

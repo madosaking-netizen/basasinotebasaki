@@ -1,0 +1,87 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ch7"
+	group: ""
+	icon: "gtceu:luv_fusion_reactor"
+	id: "0CB32D1E36C04246"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["LuV時代に入る。障害要因の活動が活発化しています。"]
+			id: "0F25D7693B8DFDD2"
+			tasks: [{
+				count: 4L
+				id: "711A3BE1C08E83AC"
+				item: "gtceu:luv_machine_hull"
+				type: "item"
+			}]
+			title: "LuV機械筐体"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0F25D7693B8DFDD2"]
+			description: ["ナクアダを確保せよ。核融合炉の前提である。"]
+			id: "4DA9B8A8D0668734"
+			tasks: [{
+				count: 16L
+				id: "10E6DA1D2D585A1C"
+				item: "gtceu:naquadah_ingot"
+				type: "item"
+			}]
+			title: "ナクアダ確保"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"核融合炉Mk.Iの着火を確認せよ。星の火が、再び人の手にあります。"
+				"Digital Minerの設計図を開きます。鉱脈は、もはや掘るものではありません。"
+			]
+			id: "287F53E0AF40DA43"
+			tasks: [{
+				id: "65CEF17E532939D9"
+				item: "gtceu:luv_fusion_reactor"
+				type: "item"
+			}]
+			title: "核融合炉Mk.I着火"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["287F53E0AF40DA43"]
+			description: [
+				"心臓ポンプと全身の換装を完了せよ。汚染水も毒性ガスも、もはやあなたを害しません。"
+				"住民があなたを人間と呼ばなくなったことは、任務に影響しません。"
+			]
+			id: "710695F42C08F930"
+			tasks: [{
+				id: "7E2C459B0382A2F4"
+				item: "cyber_ware_port:cyberheart"
+				type: "item"
+			}]
+			title: "全身換装"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"証明クエスト：核融合コイルを量産し、安定稼働を証明せよ。達成によりZPM時代の設計図が開く。"
+				"連合と軍閥は、互いを敵としながらも、あなたを止める点でのみ一致しています。"
+			]
+			id: "63D5D7CBA323C92C"
+			tasks: [{
+				count: 16L
+				id: "41FAE023E3B29908"
+				item: "gtceu:fusion_coil"
+				type: "item"
+			}]
+			title: "【証明】核融合の安定稼働"
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+	title: "第7章：LuV・核融合"
+}

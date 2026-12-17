@@ -1,0 +1,8 @@
+name = "mcjtylib-1.20-8.0.12"
+filename = "mcjtylib-1.20-8.0.12.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1Zu0uTEE/versions/SsRjAEiL/mcjtylib-1.20-8.0.12.jar"
+hash-format = "sha1"
+hash = "4e6e610962fafb9126cd374f723b62d378af5c16"

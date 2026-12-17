@@ -1,0 +1,8 @@
+name = "MRU-1.0.4+1.20.1+forge"
+filename = "MRU-1.0.4+1.20.1+forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SNVQ2c0g/versions/nKL4LKzM/MRU-1.0.4%2B1.20.1%2Bforge.jar"
+hash-format = "sha1"
+hash = "c92d6d7cf2ffa333d64752edcde2b3c5a3e6edab"

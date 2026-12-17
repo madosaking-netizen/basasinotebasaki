@@ -1,0 +1,79 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ch8"
+	group: ""
+	icon: "gtceu:zpm_fusion_reactor"
+	id: "4CBB23C2622D45F3"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["反物質ラインの稼働準備に入る。黒鉄戦争の兵器が、再び生産可能になります。"]
+			id: "65E0459EA951E7E8"
+			tasks: [{
+				count: 4L
+				id: "22C93AA3B25A1481"
+				item: "gtceu:zpm_machine_hull"
+				type: "item"
+			}]
+			title: "ZPM機械筐体"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["65E0459EA951E7E8"]
+			description: ["核融合炉Mk.IIを建造せよ。ただし今回は、単一の管理者の下にあります。あなたです。"]
+			id: "393C9A1A7D876C94"
+			tasks: [{
+				id: "46B712B8C844F01B"
+				item: "gtceu:zpm_fusion_reactor"
+				type: "item"
+			}]
+			title: "核融合炉Mk.II"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["393C9A1A7D876C94"]
+			description: ["ウェットウェア回路を生産せよ。UV時代の前提である。"]
+			id: "4ECE1AAE4A03708A"
+			tasks: [{
+				count: 8L
+				id: "43F08AB5711DE95C"
+				item: "gtceu:wetware_processor"
+				type: "item"
+			}]
+			title: "ウェットウェア回路"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: ["オスミウムを精錬せよ。最終段階に入ります。文明核の再建を開始してください。"]
+			id: "31C1026E46234E7A"
+			tasks: [{
+				count: 16L
+				id: "2656FDE8D4590C29"
+				item: "gtceu:osmium_ingot"
+				type: "item"
+			}]
+			title: "オスミウム"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: ["証明クエスト：クリスタルプロセッサを量産せよ。達成によりUHV時代の設計図が開く。"]
+			id: "6EC8750D9D7129F4"
+			tasks: [{
+				count: 16L
+				id: "3EADB27285A26C6C"
+				item: "gtceu:crystal_processor"
+				type: "item"
+			}]
+			title: "【証明】UV回路量産"
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+	title: "第8章：ZPM〜UV・反物質"
+}

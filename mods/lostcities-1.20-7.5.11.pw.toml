@@ -1,0 +1,8 @@
+name = "lostcities-1.20-7.5.11"
+filename = "lostcities-1.20-7.5.11.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8VDCUS3b/versions/hBav7qai/lostcities-1.20-7.5.11.jar"
+hash-format = "sha1"
+hash = "acd3a614083e89e43bf31f46e511096f572cf5ed"

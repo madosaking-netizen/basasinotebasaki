@@ -1,0 +1,121 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ch1"
+	group: ""
+	icon: "gtceu:primitive_blast_furnace"
+	id: "5D3B0A41DEF1209B"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["コークス炉を建造せよ。鋼の生産に必要である。"]
+			id: "3D1699E39B7690ED"
+			tasks: [{
+				id: "2A3B118B67B71DA7"
+				item: "gtceu:coke_oven"
+				type: "item"
+			}]
+			title: "コークス炉"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"原始高炉で鋼を生産せよ。"
+				"注意：集落の外には旧軍の末裔がいます。遺跡の銃は劣化し、あなたの手では使えません。部品として回収してください。"
+			]
+			id: "3AAFE758BB87F3EB"
+			tasks: [{
+				count: 8L
+				id: "025CFE94A987E011"
+				item: "gtceu:steel_ingot"
+				type: "item"
+			}]
+			title: "鋼の生産"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3AAFE758BB87F3EB"]
+			description: ["蒸気圧の安定を確認せよ。原始的ながら、動力の再建が始まります。"]
+			id: "788C0DEA3C96125F"
+			tasks: [{
+				id: "6F935F1408122D83"
+				item: "gtceu:bronze_boiler"
+				type: "item"
+			}]
+			title: "蒸気ボイラー"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: ["蒸気機械を稼働させよ。粉砕・圧縮・抽出が手作業から解放される。"]
+			id: "07AB14F089445124"
+			tasks: [{
+				id: "6B45233F114817C1"
+				item: "gtceu:steam_macerator"
+				type: "item"
+			}]
+			title: "蒸気機械"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: ["民間機械規格（Create）の設計図を開く。ベルト物流の基礎である。"]
+			id: "32AEDCE0096A5AD5"
+			tasks: [{
+				id: "7D5423860E712E36"
+				item: "create:water_wheel"
+				type: "item"
+			}]
+			title: "Create：水車とベルト"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["32AEDCE0096A5AD5"]
+			description: [
+				"ゴムの植林を推奨します。絶縁材と防護装備の原料になります。"
+				"汚染水対策として、長靴と木炭フィルターの設計図を開きます。"
+			]
+			id: "4BB2B6F51BEA112C"
+			tasks: [{
+				count: 16L
+				id: "4E872A90027ACD20"
+				item: "gtceu:rubber_plate"
+				type: "item"
+			}]
+			title: "ゴム植林"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4BB2B6F51BEA112C"]
+			description: ["大砲の設計図を開く。集落の外には、旧軍の末裔がいる。"]
+			id: "2F7581B182CDCD6E"
+			tasks: [{
+				id: "4C731AF2566139D4"
+				item: "createbigcannons:cannon_barrel"
+				type: "item"
+			}]
+			title: "大砲の建造"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			description: ["証明クエスト：鋼64個を生産せよ。達成によりLV時代の設計図が開く。"]
+			id: "2EFD7033A2A9C1B9"
+			tasks: [{
+				count: 64L
+				id: "0492E1BBA4A0A6AE"
+				item: "gtceu:steel_ingot"
+				type: "item"
+			}]
+			title: "【証明】鋼の量産"
+			x: 14.0d
+			y: 0.0d
+		}
+	]
+	title: "第1章：蒸気の時代"
+}

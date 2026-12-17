@@ -1,0 +1,77 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ch9"
+	group: ""
+	icon: "kubejs:civilization_core"
+	id: "3950C75CA5EB6685"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["核融合炉Mk.IIIを建造し、常時稼働させよ。文明核の起動には膨大な電力が要る。"]
+			id: "5E97E196966DFD5D"
+			tasks: [{
+				id: "00558F0C17841DD7"
+				item: "gtceu:uv_fusion_reactor"
+				type: "item"
+			}]
+			title: "核融合炉Mk.III"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5E97E196966DFD5D"]
+			description: ["反物質を量産せよ。文明核の燃料である。"]
+			id: "0B2C5F8122077EE9"
+			tasks: [{
+				count: 8L
+				id: "27E1F7D7562466F4"
+				item: "mekanism:antimatter_pellet"
+				type: "item"
+			}]
+			title: "反物質の量産"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0B2C5F8122077EE9"]
+			description: [
+				"文明核を完成させよ。"
+				"起動には30分を要します。その間、障害要因の総攻撃が予想されます。文明核が破壊されれば、起動は失敗します。防衛してください。"
+			]
+			id: "34C751F304E421B0"
+			tasks: [{
+				id: "26491D983FEEA5B1"
+				item: "kubejs:civilization_core"
+				type: "item"
+			}]
+			title: "文明核の完成"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"――起動完了。気候制御、復旧。季節の順序、正常化。"
+				"水質汚染、浄化開始。工場網、再接続。"
+				""
+				"文明再建プロトコルは完了しました。正確には――旧体制復権計画は、完了しました。"
+				""
+				"あなたは救世主ではありません。あなたは、この世界の新しい管理者です。"
+				"住民連合は降伏を申し入れています。処遇は、あなたが決めてください。"
+				""
+				"お疲れさまでした、少佐。いえ――黒鉄帝国の新たな管理者。"
+			]
+			id: "6884D9D7DD8FD86A"
+			tasks: [{
+				id: "59BC24424D3A5A09"
+				item: "kubejs:civilization_core"
+				type: "item"
+			}]
+			title: "起動完了"
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+	title: "第9章：UHV・文明核"
+}

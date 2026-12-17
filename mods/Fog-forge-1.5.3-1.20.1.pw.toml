@@ -1,0 +1,8 @@
+name = "Fog-forge-1.5.3-1.20.1"
+filename = "Fog-forge-1.5.3-1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/WuGVWUF2/versions/5Lmz97Q7/Fog-forge-1.5.3-1.20.1.jar"
+hash-format = "sha1"
+hash = "2b874f1086ba8b0db1fe2cead9308decfb331517"

@@ -1,0 +1,8 @@
+name = "MutantMonsters-v8.0.8-1.20.1-Forge"
+filename = "MutantMonsters-v8.0.8-1.20.1-Forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/derP0ten/versions/CUgYzMnF/MutantMonsters-v8.0.8-1.20.1-Forge.jar"
+hash-format = "sha1"
+hash = "31bf95aa119e284e211b3242e92e01dfc72875e0"

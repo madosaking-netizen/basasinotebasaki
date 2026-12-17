@@ -1,0 +1,108 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ch5"
+	group: ""
+	icon: "ad_astra:tier_2_rocket"
+	id: "2749776D51EB6909"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["EV時代に入る。現地住民の襲撃が組織化しています。輸送路が狙われています。"]
+			id: "4A53F7663B47A900"
+			tasks: [{
+				count: 4L
+				id: "03362E4E822717D1"
+				item: "gtceu:ev_machine_hull"
+				type: "item"
+			}]
+			title: "EV機械筐体"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["白金族の精錬ラインを構築せよ。"]
+			id: "49F9E317860A815F"
+			tasks: [{
+				count: 16L
+				id: "49E0A702439CC180"
+				item: "gtceu:platinum_ingot"
+				type: "item"
+			}]
+			title: "白金族ライン"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: ["自動クラフトの設計図を開きます。工場は、もはやあなたの手作業を必要としません。"]
+			id: "6A07D1A29A238B18"
+			tasks: [{
+				count: 4L
+				id: "1C4CE1D0E116C00C"
+				item: "ae2:pattern_provider"
+				type: "item"
+			}]
+			title: "AE2自動クラフト"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: ["自動火器の生産を開始せよ。防衛は任務の一部です。躊躇は、記録されません。"]
+			id: "348C2F6BB5AFF4DA"
+			tasks: [{
+				count: 4L
+				id: "3E259454FBBC025A"
+				item: "tacz:modern_kinetic_gun"
+				type: "item"
+			}]
+			title: "フルオート解禁"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["348C2F6BB5AFF4DA"]
+			description: ["火星への到達準備を整えよ。"]
+			id: "6357BD5F6A490935"
+			tasks: [{
+				id: "7C921C1D087E6B4A"
+				item: "ad_astra:tier_2_rocket"
+				type: "item"
+			}]
+			title: "Tier2ロケット"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Tier2ロケットで火星に到達し、オストラムを持ち帰れ。"
+				"四肢換装と皮下装甲の設計図を開く。あなたの体は、任務に最適化されていく。"
+			]
+			id: "3D29340716196FBC"
+			tasks: [{
+				count: 8L
+				id: "7D55A06D698BAACC"
+				item: "ad_astra:ostrum_ingot"
+				type: "item"
+			}]
+			title: "火星到達"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3D29340716196FBC"]
+			description: ["証明クエスト：高度集積回路を量産せよ。達成によりIV時代の設計図が開く。"]
+			id: "4E7F8D5325FE2E51"
+			tasks: [{
+				count: 16L
+				id: "28D66DE0DF8CA425"
+				item: "gtceu:advanced_integrated_circuit"
+				type: "item"
+			}]
+			title: "【証明】EV回路量産"
+			x: 12.0d
+			y: 0.0d
+		}
+	]
+	title: "第5章：EV・チタンと火星"
+}

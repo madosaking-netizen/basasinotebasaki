@@ -1,0 +1,8 @@
+name = "immersive_weathering-1.20.1-2.0.5-forge"
+filename = "immersive_weathering-1.20.1-2.0.5-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jkskOO9i/versions/Fl2lADP9/immersive_weathering-1.20.1-2.0.5-forge.jar"
+hash-format = "sha1"
+hash = "d89ad3793ffb97df27f415ac6cc07c61460dd9f3"

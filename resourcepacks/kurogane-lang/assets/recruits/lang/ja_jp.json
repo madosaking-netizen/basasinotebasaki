@@ -1,0 +1,12 @@
+{
+  "entity.recruits.recruit": "帝国軍兵士",
+  "entity.recruits.bowman": "帝国軍射手",
+  "entity.recruits.recruit_shieldman": "帝国軍重装兵",
+  "entity.recruits.nomad": "帝国軍偵察兵",
+  "entity.recruits.horseman": "帝国軍機動兵",
+  "entity.recruits.crossbowman": "帝国軍弩兵",
+  "entity.recruits.scout": "帝国軍斥候",
+  "entity.recruits.captain": "帝国軍艦長",
+  "entity.recruits.commander": "帝国軍士官",
+  "entity.recruits.messenger": "帝国軍伝令"
+}

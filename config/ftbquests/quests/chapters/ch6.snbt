@@ -1,0 +1,85 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ch6"
+	group: ""
+	icon: "gtceu:assembly_line"
+	id: "721397C62FA0329C"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"旧軍規格（Mekanism）の設計図を開きます。"
+				"この規格は、黒鉄戦争の引き金となった軍事技術です。解禁が遅かった理由は、それだけです。"
+			]
+			id: "0D7F50755C5D652A"
+			tasks: [{
+				count: 4L
+				id: "16670FE1D287AB61"
+				item: "gtceu:iv_machine_hull"
+				type: "item"
+			}]
+			title: "IV機械筐体"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0D7F50755C5D652A"]
+			description: ["組立ラインを稼働させよ。"]
+			id: "2C365BC18C6E5358"
+			tasks: [{
+				id: "0E318E42C916C416"
+				item: "gtceu:assembly_line"
+				type: "item"
+			}]
+			title: "組立ライン"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C365BC18C6E5358"]
+			description: ["タングステンスチールを生産せよ。脳プロセッサと反射神経強化の設計図を開く。"]
+			id: "785ED339B332DB95"
+			tasks: [{
+				count: 16L
+				id: "77A7D6867E08A223"
+				item: "gtceu:tungstensteel_ingot"
+				type: "item"
+			}]
+			title: "タングステンスチール"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"記録断片を照合しました。戦争の発端は、反物質の軍事転用を巡る機関同士の対立でした。"
+				"住民連合の祖先は、その被害者です。……それでも、計画は続行されます。"
+			]
+			id: "78EAE00DE0D748EB"
+			tasks: [{
+				id: "35A89A2F68D12FF3"
+				item: "ad_astra:tier_3_rocket"
+				type: "item"
+			}]
+			title: "Tier3ロケット"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["78EAE00DE0D748EB"]
+			description: ["証明クエスト：タングステンスチール64個を量産せよ。達成によりLuV時代の設計図が開く。"]
+			id: "43DE4DB7CEF053B7"
+			tasks: [{
+				count: 64L
+				id: "7866CAE3115CE363"
+				item: "gtceu:tungstensteel_ingot"
+				type: "item"
+			}]
+			title: "【証明】タングステンスチール量産"
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+	title: "第6章：IV・タングステンと旧軍規格"
+}

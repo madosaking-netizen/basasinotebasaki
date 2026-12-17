@@ -1,0 +1,8 @@
+name = "Jade-1.20.1-Forge-11.13.4"
+filename = "Jade-1.20.1-Forge-11.13.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nvQzSEkH/versions/Fsg63VLw/Jade-1.20.1-Forge-11.13.4.jar"
+hash-format = "sha1"
+hash = "bc2a19b911ac6c7c13db8454cd58e92639ec2bb5"

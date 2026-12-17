@@ -1,0 +1,8 @@
+name = "flowing_fluids-2.0.3-1.20.1-forge"
+filename = "flowing_fluids-2.0.3-1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/s1I3BT95/versions/IJQXhavq/flowing_fluids-2.0.3-1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "70d8c185ceca36553f358cc437836866479e3c46"

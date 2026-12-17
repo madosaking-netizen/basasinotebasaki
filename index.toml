@@ -1,0 +1,973 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/fog/config.json"
+hash = "f140b6309a1027972c20cf4387bdca42ac211446a7ce2441760ed5345229a8cb"
+
+[[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ch0.snbt"
+hash = "0e9c1988594503eedc690598fe3780327208f305930f74e5016c8f5507cb48ac"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ch1.snbt"
+hash = "655dc59479d6517c0c2e26b1d02fe6d712ca7d5b30172fd12e56cfb493ebacfe"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ch2.snbt"
+hash = "f67f415e5a399622ecca74853de6a770bf8554f0d0b67bcf6fcdb05f97aeff95"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ch3.snbt"
+hash = "dff0b91ec05ddf309cacd441d4a6f6df86f777bba3eebc38c1780a9f12503177"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ch4.snbt"
+hash = "51e2f764b0c12095631925c4eab40038d85c75e510b3576c56726ec08cdc1c48"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ch5.snbt"
+hash = "99c3edb900dddc771d624b9bdb227461cac21d120f8791eaeec61c83242b12cb"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ch6.snbt"
+hash = "2f20f4881b5c95642c668c0259affb4bc85b383873adf761d0470d16c52b1722"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ch7.snbt"
+hash = "644629551e8db03f3cee27bc4173146588e96a0dc5089485e7f7985875105993"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ch8.snbt"
+hash = "f19fc5dff7b3065c6c2035ace9f216c81e1642536109eb83026245efbea681c5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ch9.snbt"
+hash = "0fa5cfcc0d3bf63af0f357cac5784a8cb6b9aa6a2426e0c758ac2e60f255f1a6"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "ec980d7f12d3edf4fa1ce712e2bd23f0af86d3403173dc6aea9f0f98c2797ec2"
+
+[[files]]
+file = "config/guardvillagers-common.toml"
+hash = "f2a2beb42f9c0e96a9b1da5f2eed16a0342b1f7db18cb430e79f680f2f14f7cb"
+
+[[files]]
+file = "config/lostcities/profiles/kurogane.json"
+hash = "8b24282ef76c69e31bf9f52c9baf54cf9dc9e7c90c1ba23131d76f2053addf3c"
+
+[[files]]
+file = "defaultconfigs/lostcities-server.toml"
+hash = "da6be91758f3600576660b34e3bd84ace0eeaa4d2b0b0403252a1e218df484bb"
+
+[[files]]
+file = "defaultconfigs/recruits-server.toml"
+hash = "133bb77aae506ab0efb83ed925a3b748273b585a1928c6c32fd7c84e55a0778c"
+
+[[files]]
+file = "defaultconfigs/scalinghealth-server.toml"
+hash = "f7f846d41b9d0e8b9cb7c9d783afdadff876ec87b5cf72a44e4b59e5cac267b5"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/badlands.json"
+hash = "7070481a7d60c0cd42237295e285d8ed4371901648182b08af117914f3a5d146"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/bamboo_jungle.json"
+hash = "560b8d438b6045b13769a95ab6f066413862f8e388eb48f79e4f1eb05bc3df9d"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/basalt_deltas.json"
+hash = "16f8fee883b02f8d8bf3378fbe28de0fb35e9651d34742e7f9ec0ea33f203246"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/beach.json"
+hash = "19415e48303129bc06b8adfd0e4f157f8ec08aa14c6a91b073983f142c57358b"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/birch_forest.json"
+hash = "3a65edb06323abac8f7abd9a3fba4b556aeed0f90c725450c5fafe136332bbf4"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/cherry_grove.json"
+hash = "1f5153509bd7d8cd2d755be2a0fc2961bc912aede01c0671606ee46de95873bc"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/cold_ocean.json"
+hash = "862cf44b292f8f798f449a83fedc682c4723443f80f9cd7c458f98afdfb43983"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/crimson_forest.json"
+hash = "bd6760d3cc2bab430ee079ffd649bf21de95d937a82b7a225f29b02009e12c5c"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/dark_forest.json"
+hash = "a6098418bf96843ddb1ffa3a7cc912a1c1583ded0d80b4228ff8ccd83899136f"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/deep_cold_ocean.json"
+hash = "872b1a2d10f5cf841e542ae271e9bcbbe1601fada7299adde588dbad3737ca4b"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/deep_dark.json"
+hash = "867a623308f4740028064cb74538917eebe1aae6de2979c069a77b1d059af36e"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/deep_frozen_ocean.json"
+hash = "06e02fde345d87edc70bbb78fbe2059a8f3012e20c48e7063d466289c917cbf4"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/deep_lukewarm_ocean.json"
+hash = "aa6879dee9f0f4214f8e2f2aa396e949680c3f3f32c9cf92ce2d8f0f9be5c525"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/deep_ocean.json"
+hash = "cd02b9276408b2c804ff59ac4fe02c39d901f8427b10ad043097cd81050e0a30"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/desert.json"
+hash = "efbfaeffdccd16492483d44eeb33e3af54dd7d20fe2399187aac57309db8dc33"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/dripstone_caves.json"
+hash = "c6789db1e2bda4b73de7a4aac081f286fa8845db18c156a615f6477dea945fbb"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/end_barrens.json"
+hash = "7acd78bf165523a799fb6ccf84d4ca93cb9778a5567f1e4749ddb8dcd909e2d2"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/end_highlands.json"
+hash = "faf926e2a8b4546057dbeaeedd8783e774e6ecb8acaa624e4555476ad923dc78"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/end_midlands.json"
+hash = "7acd78bf165523a799fb6ccf84d4ca93cb9778a5567f1e4749ddb8dcd909e2d2"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/eroded_badlands.json"
+hash = "7070481a7d60c0cd42237295e285d8ed4371901648182b08af117914f3a5d146"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/flower_forest.json"
+hash = "092422446c3d813b3ffb79de141eb118e416a1dae5fe37d1905391c73cf4a991"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/forest.json"
+hash = "a9352779b4654eb80b8883bdd971c32e4b2ae753b734e61f6b3d28981c5cf57e"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/frozen_ocean.json"
+hash = "40479e6bdb6671c9fde0dd6c804d43bf628248b1e441f33b649125f11373c1aa"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/frozen_peaks.json"
+hash = "bcaa42f0b0494e928055cffb0d621981ee49410531ef851f42141f5c6403f2da"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/frozen_river.json"
+hash = "be99490a040879d4b0176f73883b82e6c661b339a27fe45e4e7e834f697fcb99"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/grove.json"
+hash = "3bac7c617b5d241769a1c59c6e7cb073d65c55c85efe0920d9f00af2bb9250f4"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/ice_spikes.json"
+hash = "fe68dd9bd37eae75e8575d5c0efda8d0bb9ab37b69c769364e500037ab3d3832"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/jagged_peaks.json"
+hash = "2266efdb93539d594bcf6661b36c8db342f8faec54f3d871003d3ad5b3c382e7"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/jungle.json"
+hash = "027349efa8397ad520936d650c5a742d1e9a3bc0f2ef58ff35f1f546a701386a"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/lukewarm_ocean.json"
+hash = "3ba644172c5394f3dba0e71253deb259ef68dbe4e69ce7becfea8d6b0590571a"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/lush_caves.json"
+hash = "c57104fefd20fb9cd9407336e2c5bca26fc83a53df896538ae24a17783143887"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/mangrove_swamp.json"
+hash = "302c87b93b460b7f66f405a86dc91f9326e97130ea2abf70d1471e139e161a44"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/meadow.json"
+hash = "a5100f78e207f89cfc84a903afb5e71e1c15b8c84aea4fcf13bc9281f2f0edf7"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/mushroom_fields.json"
+hash = "27ba096d8db4bd08556ca8d9b5b627fa9cfeb7b953a0b4db99c46bb0fa5d2b83"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/nether_wastes.json"
+hash = "98eee5bc285d74762bbb60f248690e50e297677724c29db561244560058af694"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/ocean.json"
+hash = "3f835c6dd986025955e10cb56d305d7313bab86a54eb99952efc62664adea26d"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/old_growth_birch_forest.json"
+hash = "5e7a58931626a599d36237f0ea2d6c94881d6a63a41245cd8441b1553d29263d"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/old_growth_pine_taiga.json"
+hash = "db58567e028d5f36a6e159731a6328a928ea5c71352796d97a01f0db9d22efb2"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/old_growth_spruce_taiga.json"
+hash = "aab4ae46aca013d79b97e42bebcdc52b3379af2e58f97aa0ab5b38254e27d444"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/plains.json"
+hash = "f85d470c781fcee7071c11b3fcc233298f458c5e812bbf966a3c761d4db82c71"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/river.json"
+hash = "9d7d9a120eb5c57dda0c1f77630b832b4a5ac464fccad43e87024ef6c7f7c2d2"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/savanna.json"
+hash = "ffba382e74ce7a5eb86fdc26c4f48aa52c6960cc51dfd94e6fd44fb828a94d79"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/savanna_plateau.json"
+hash = "6edc9f64da0fb0e3b4a0ffe68609ab71fcf92cde838f5e0fa77262a661a0384a"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/small_end_islands.json"
+hash = "037ae4a9d276a3a442ea2242d9e7c68426e02733c203ca9111e32b98ff447040"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/snowy_beach.json"
+hash = "4adbd1072abbf4e1caf4fe457203369a5719a46cbe3147c31830055a98ff9062"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/snowy_plains.json"
+hash = "1893563996ca18d15eb832514f03afa531b9e0c40a3d5ae6def38c1f1a448280"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/snowy_slopes.json"
+hash = "e86ce40323338d41e6c235273366b1f10769d10c0e9664ad7e93c5c10e363f4e"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/snowy_taiga.json"
+hash = "6e884e164d3d92cf77cc2b954a45ca31753bd0d01b409ac1c6b420fe3014b93f"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/soul_sand_valley.json"
+hash = "c418ebaa98ca0ebcf690ce19858ed163b12efca66464ab66edcc06b11f377a15"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/sparse_jungle.json"
+hash = "cae7096a4c2e2d9d49e5f954107daaf98b3e41afeb146acdedd8e96c079067f7"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/stony_peaks.json"
+hash = "5e55540ab53d0b01f238659976559d2da0256dc0e882c7f774323b818aec66e1"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/stony_shore.json"
+hash = "9ba3142cbf6bff6808f4729c4a6cd78bc228cf47166ad14c491c34a209c094fc"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/sunflower_plains.json"
+hash = "e7cbb679d02332fe7a64715a657f2908d2440faafd4cdee6cdc5183fa63906ed"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/swamp.json"
+hash = "11884c257894bd5d3dec689254d61af7bacdb11aa0a72a1a54466cb04d88d0da"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/taiga.json"
+hash = "8763ef0044bcd0b7527d44680147e6a59b0536c54bd2d0effaf58b3184637073"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/the_end.json"
+hash = "7830c9b0b2a3ec4be828eb480cf2a8238d084e5f0e658546544588ad56460cf6"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/the_void.json"
+hash = "53c46c411861d023f41e103c9430f8726264c9a42753d7be70e961228d0c69c5"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/warm_ocean.json"
+hash = "883b4e89d29a2beb5932619f11a21fb91140bd5d742a074101d4f3fdc1570686"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/warped_forest.json"
+hash = "1d7cced38462a25fb87ad5efccc18bfaf1322c5b7b0b32b87916d6a807430d8e"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/windswept_forest.json"
+hash = "684692f80d3bddf0b8b5624fcd9fe6cef33436f4ca4eee5669d0f9b680db6a20"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/windswept_gravelly_hills.json"
+hash = "3f4486bcd5032690a7674d59250dc0ab5c27b85204357032a5310bcf851ce637"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/windswept_hills.json"
+hash = "3f4486bcd5032690a7674d59250dc0ab5c27b85204357032a5310bcf851ce637"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/windswept_savanna.json"
+hash = "a3b6a9adf80767a51a514f8a673bf73d69dd82b58a2c8142a971843bfcdac5b9"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/wooded_badlands.json"
+hash = "e891db60b02c4892a2ed401d978fce455e4b30ee3f09bc58c9ffe76299a493d2"
+
+[[files]]
+file = "kubejs/server_scripts/01_gating.js"
+hash = "6821a071c13e99229cdb3a399d4414aacff854e8ede876b6386c025466e81755"
+
+[[files]]
+file = "kubejs/server_scripts/02_no_enchant.js"
+hash = "de3756f2d95a9100dd35a41b476f4d4009e018a411e09e3fc5c9b32d691ec5ef"
+
+[[files]]
+file = "kubejs/server_scripts/03_realism.js"
+hash = "1385c35b37d2a24df1c541df69e019a16d18e5dd39a04eb065f04a353588838c"
+
+[[files]]
+file = "kubejs/server_scripts/04_mob_scaling.js"
+hash = "f44d345237101616355d212c26a87e6727cddd23b1d0a8395cf9327e2ff7ae66"
+
+[[files]]
+file = "kubejs/server_scripts/05_day_night.js"
+hash = "7052a0b97f2a389f45417fe70f9d17e84bf4e53179a8621327cc7428aa8c1eaa"
+
+[[files]]
+file = "kubejs/startup_scripts/01_items.js"
+hash = "e904dfe13574faa3cbeb3dca122bc817af845ea9fc820ce53663f1ea05c2623a"
+
+[[files]]
+file = "kubejs/startup_scripts/02_realism.js"
+hash = "7371bdc83b81e226439db14c7e4c2b44457fee29257c69757dea0b0f8bf9e712"
+
+[[files]]
+file = "mods/AdPother-1.20.1-8.1.54.0-build.2396.pw.toml"
+hash = "d9799e1fadbd8dc847eec8364224240760050458e2a94f64c250395b306aba3d"
+metafile = true
+
+[[files]]
+file = "mods/CraftTweaker-forge-1.20.1-14.0.60.pw.toml"
+hash = "c341d632cafb0a583385220a6a5f3fc10bc2ff8b59239c39f71c83f67263debf"
+metafile = true
+
+[[files]]
+file = "mods/Cucumber-1.20.1-7.0.16.pw.toml"
+hash = "066ec766d96f31c2f5de536397bdea4fde7720a30a3e64d793d07cd7037dd9f8"
+metafile = true
+
+[[files]]
+file = "mods/DungeonsArise-1.20.x-2.1.58-release.pw.toml"
+hash = "8bd3dde3f3e47a1390ed31bc6eb9716e16c4fe823da9694a786bb08236209820"
+metafile = true
+
+[[files]]
+file = "mods/ExtendedCrafting-1.20.1-6.0.10.pw.toml"
+hash = "d8b1402d6d154e6e9f9bd76b65880e810b6c80313e965fbce5d333ea829d735f"
+metafile = true
+
+[[files]]
+file = "mods/FarmersDelight-1.20.1-1.3.4.pw.toml"
+hash = "a8e88a727ab9e9b32d29c388692c3476a33682ecbfcc721c547feced60b90ebf"
+metafile = true
+
+[[files]]
+file = "mods/Fog-forge-1.5.3-1.20.1.pw.toml"
+hash = "1c201c088edceb97bd8eaed8823edaca5d79d01e147aa3a6f791ee57727c3d9c"
+metafile = true
+
+[[files]]
+file = "mods/ForgeEndertech-1.20.1-11.1.12.0-build.2396.pw.toml"
+hash = "e6ae162bd31e235b6ab6a2f6c2ccc0eb20cdf9ced0e93c97d15f3c601afb81ac"
+metafile = true
+
+[[files]]
+file = "mods/GlitchCore-forge-1.20.1-0.0.1.1.pw.toml"
+hash = "c4aa9b1908843ae3cbfb5aac10915f6f08ffb3552fc4be770f46ea9b414993d0"
+metafile = true
+
+[[files]]
+file = "mods/ImmediatelyFast-Forge-1.5.6_1.20.4.pw.toml"
+hash = "04bdec8adaeee329fe514685940f234e773a9776808e6bcd724fa9f70d9ec624"
+metafile = true
+
+[[files]]
+file = "mods/ImmersiveEngineering-1.20.1-10.2.0-183.pw.toml"
+hash = "d8d6754e03660f6af956b29435a9a8c448f7b0fe91d1c091306f69f08fed0d0d"
+metafile = true
+
+[[files]]
+file = "mods/Jade-1.20.1-Forge-11.13.4.pw.toml"
+hash = "95b45f152d0b80e30296fe9f776688fe6304470950be367af17419ea757b72de"
+metafile = true
+
+[[files]]
+file = "mods/MRU-1.0.4_1.20.1_forge.pw.toml"
+hash = "5e0b4d59d8a420bd6b6b372789b9c2789a2983068859e3d57071d708bb085e67"
+metafile = true
+
+[[files]]
+file = "mods/Mekanism-1.20.1-10.4.16.80.pw.toml"
+hash = "1fdc0d9c859375935695e13d46250c0e6c01d022084f8a3ca61ee0ca65be96d2"
+metafile = true
+
+[[files]]
+file = "mods/MekanismGenerators-1.20.1-10.4.16.80.pw.toml"
+hash = "5aaead42958ffb31c1b555b4cbd114ee71664d3502ee905498cfabd7103534e6"
+metafile = true
+
+[[files]]
+file = "mods/MutantMonsters-v8.0.8-1.20.1-Forge.pw.toml"
+hash = "09a9a90cee4553345f08f2177fbce2e1ece904abfebf3f12b75189aed018801e"
+metafile = true
+
+[[files]]
+file = "mods/Patchouli-1.20.1-85-FORGE.pw.toml"
+hash = "e1c3348ef13f942c11d234c3aa38350081b774beac80bda6c2d5b7b830da858a"
+metafile = true
+
+[[files]]
+file = "mods/PuzzlesLib-v8.1.36-1.20.1-Forge.pw.toml"
+hash = "00328d79b08ebbd4c9b2ae22b073ffb7cff7e11ec88932934643ab02035b1e64"
+metafile = true
+
+[[files]]
+file = "mods/ScalingHealth-1.20.1-8.0.2_9.pw.toml"
+hash = "ad57b6cca18dd5a2161edf772772c75a6d98bdfbece4f749648542b4187efb05"
+metafile = true
+
+[[files]]
+file = "mods/SereneSeasons-forge-1.20.1-9.1.0.3.pw.toml"
+hash = "94c30d69a92aed0604544b8073e6ec6daca283decb60e01f0a216314947d5dbe"
+metafile = true
+
+[[files]]
+file = "mods/Steam_Rails-1.7.4_forge-mc1.20.1.pw.toml"
+hash = "6ed931d072f1552fea07c80d6786e60283136a20ca5f60269674357ce05232ae"
+metafile = true
+
+[[files]]
+file = "mods/Structory_1.20.x_v1.3.5.pw.toml"
+hash = "ab3fceb512118951dc1b01ffc010192fe6d4ca017b577ba8cd64d1369b0f6432"
+metafile = true
+
+[[files]]
+file = "mods/ToughAsNails-forge-1.20.1-9.2.0.171.pw.toml"
+hash = "268633671191f7317e32bf458cdfee1f9f07f45085360efd87d46c3a16032934"
+metafile = true
+
+[[files]]
+file = "mods/Towns-and-Towers-1.12-Fabric_Forge.pw.toml"
+hash = "3ef16188a7f0254d95603b7c47a996160c862fca3c4ef680455bc5ebe51f3461"
+metafile = true
+
+[[files]]
+file = "mods/ad_astra-forge-1.20.1-1.15.21.pw.toml"
+hash = "fa64d73bc530734409540cb2dce51ac2a7d3d830ab0b9c7d35169c07c21bd729"
+metafile = true
+
+[[files]]
+file = "mods/appleskin-forge-mc1.20.1-2.5.1.pw.toml"
+hash = "8a3710804c69662df2e8aee30a84329c0e0f8b76b3fd332f644719d068238235"
+metafile = true
+
+[[files]]
+file = "mods/appliedenergistics2-forge-15.4.12.pw.toml"
+hash = "ff8198c5e9d08aa8df387484ade8633920e88509d281e14e551f447d837cc321"
+metafile = true
+
+[[files]]
+file = "mods/architectury-9.2.14-forge.pw.toml"
+hash = "04dd12c12e66b15b8f26cd3a7d8eea15506c883015aa624204a7e86c1c6097db"
+metafile = true
+
+[[files]]
+file = "mods/balm-forge-1.20.1-7.3.44.pw.toml"
+hash = "bde8ef669b67ec2724712c4cf678b6856737b6001ef815968702e5407afc5473"
+metafile = true
+
+[[files]]
+file = "mods/botarium-forge-1.20.1-2.3.4.pw.toml"
+hash = "c438e18e696e62a7e103957ae3490ca8eac8c10c5a1a84de318f7d1922169b04"
+metafile = true
+
+[[files]]
+file = "mods/cavedust-2.0.4-1.20.1-forge.pw.toml"
+hash = "c40074b59daa83e29828e9193270e70b62f99421f5fcff3f285c69c2aafca790"
+metafile = true
+
+[[files]]
+file = "mods/cofh_core-1.20.1-11.0.2.56.pw.toml"
+hash = "d51b0c1d8a73cf078db5c02b713d1881910d0b5c9e38cdff8be93939ed489c43"
+metafile = true
+
+[[files]]
+file = "mods/corpse-forge-1.20.1-1.0.23.pw.toml"
+hash = "3679d6de8ebb7b50bb5a3a30a2a4d45485fccae16662392389f4f99c6ed11150"
+metafile = true
+
+[[files]]
+file = "mods/crafttweaker-tacz-compat-forge-1.20.1-1.0.0.jar"
+hash = "02e97fc384b646b5f77e8ad02805576fdc0ab8324842c9d1f7f1aba6216278df"
+
+[[files]]
+file = "mods/create-1.20.1-6.0.8.pw.toml"
+hash = "6f04eaf801c53ff313bd0166d5c8d8edc974ca41c66e4e4f0920c42db6207454"
+metafile = true
+
+[[files]]
+file = "mods/createbigcannons-5.11.4-mc.1.20.1-forge.pw.toml"
+hash = "55a7a505b2f62438acb0a087a1679bed9c74e14d38d82c7ddae5cc840e023045"
+metafile = true
+
+[[files]]
+file = "mods/cristellib-1.1.6-forge.pw.toml"
+hash = "97950bd95f0c8ae8877f4b823a33749cbaf52e0bd7df89aea635135329b213fe"
+metafile = true
+
+[[files]]
+file = "mods/curios-forge-5.14.1_1.20.1.pw.toml"
+hash = "9abdab10bb9c5c18565da50bc1b2f7e79d320e598a06ae6c75d047b296485a3f"
+metafile = true
+
+[[files]]
+file = "mods/cyber_ware_port-1.20.1-1.7.0.pw.toml"
+hash = "662661f26436cb2c5fb5a65114b7935a75375e8a9b7699509651e52096cc6dff"
+metafile = true
+
+[[files]]
+file = "mods/decursio_stages-1.20.1-0.1.1b.pw.toml"
+hash = "a04650253024788357560f3b66da570c9127e727e50d503f13ee7a2f23dd4fc4"
+metafile = true
+
+[[files]]
+file = "mods/dungeons-and-taverns-3.0.3.f.pw.toml"
+hash = "d6b6f1d5db30bf96d39734e404875d60eb8e10c3ceaf0a3465d593f201dd316c"
+metafile = true
+
+[[files]]
+file = "mods/dungeons-and-taverns-pillager-outpost-rework-1.1 [Forge].jar"
+hash = "7235cd1a473a565cf1c0d5f098233e8de68068924322d6faccde47bb14346135"
+
+[[files]]
+file = "mods/embeddium-0.3.31_mc1.20.1.pw.toml"
+hash = "8cf50bb4f69a02318dcfc85bcecf173811356e7d6cefc708908cc98a3c481ea6"
+metafile = true
+
+[[files]]
+file = "mods/entityculling-forge-1.12.3-mc1.20.1.pw.toml"
+hash = "0398a61ca191feac4a0479c453111a86d8f010e827f140695b8c2db89b2734ff"
+metafile = true
+
+[[files]]
+file = "mods/extremeclime-1.6.1.jar"
+hash = "91e4138175caa87ebf28bda9d857675869de5ede44326442d998fa319bdeb67a"
+
+[[files]]
+file = "mods/ferritecore-6.0.1-forge.pw.toml"
+hash = "3670dedd818c4c5ab78fcb6b0caac7e80707517ad5bd77f04ca284e2f81876d0"
+metafile = true
+
+[[files]]
+file = "mods/firstaid-1.20.1-1.1.jar"
+hash = "c2021a688e301f7a44da0ae04163ec8b8f077154e02c48e89063027b0cf33e4a"
+
+[[files]]
+file = "mods/flowing_fluids-2.0.3-1.20.1-forge.pw.toml"
+hash = "d25f467a995372fdc14a5e02452feeff8ad2e253a8b0960fcd9be346ccc2245e"
+metafile = true
+
+[[files]]
+file = "mods/ftb-chunks-forge-2001.3.9.jar"
+hash = "034f71332ec58a4d3b9fb0a750492aa63ec68e8f0d4f59804d0936cf7c50bbd3"
+
+[[files]]
+file = "mods/ftb-library-forge-2001.2.13.jar"
+hash = "41810281b65336265cae2c88412022d02f2f0a3f28c66a06173d86f98acf14a7"
+
+[[files]]
+file = "mods/ftb-quests-forge-2001.4.22.jar"
+hash = "9ea9d159a78a2724cfe0457b024680fdb52a2126eff9cfa5280a30578f647a68"
+
+[[files]]
+file = "mods/ftb-teams-forge-2001.3.2.jar"
+hash = "b1cb4d82ea9f137a87e12a7aaf3329619294b56f7d70337dfd557a76e10b6e07"
+
+[[files]]
+file = "mods/ftb-ultimine-forge-2001.1.8.jar"
+hash = "b80dde55b2c91fd27f09f15ed2aefb0756c7bd704316e488ae8a06b179e85730"
+
+[[files]]
+file = "mods/ftb-xmod-compat-forge-2.1.3.jar"
+hash = "16a8eb9de88d5c33d29cb076cc39dfb337b2c54348e1ef1efe9dd60cf85e5f72"
+
+[[files]]
+file = "mods/functionalstorage-1.20.1-1.2.14.pw.toml"
+hash = "f6cefdebc12781f76285161719441abd3e60e86c926e8a5bb2955a34305949b9"
+metafile = true
+
+[[files]]
+file = "mods/fzzy_config-0.7.7_1.20.1_forge.pw.toml"
+hash = "85f3c7fb906ec62c1e096208e1cc73dec3af7f41f86049dabe1e441d8a260151"
+metafile = true
+
+[[files]]
+file = "mods/gtceu-1.20.1-7.5.3.pw.toml"
+hash = "b28677ac2902bf9b28efd1aad11dd1ce59242a2b5b266d687545173bfa9fa35c"
+metafile = true
+
+[[files]]
+file = "mods/guardvillagers-1.20.1-1.6.21.pw.toml"
+hash = "20f584b226a957564caf4d6a9e0b53719e25a7f187b08ba4769d29ef3d8f9cc7"
+metafile = true
+
+[[files]]
+file = "mods/guideme-20.1.15.pw.toml"
+hash = "1735308ba2c42ac3cbf90d3c844b8da89494514c44c0526e759a109531c688a7"
+metafile = true
+
+[[files]]
+file = "mods/immersive_weathering-1.20.1-2.0.5-forge.pw.toml"
+hash = "7db616dbae748e29c2ea7f09c058b2ec2cfa485f5d18df46c65abed699a6e1ed"
+metafile = true
+
+[[files]]
+file = "mods/industrial-foregoing-1.20.1-3.5.28.pw.toml"
+hash = "ed73620dc6abc66f5a80071fedec02286dc94d548dd5f533f1c8be940cc82cbd"
+metafile = true
+
+[[files]]
+file = "mods/jei-1.20.1-forge-15.75.0.244.pw.toml"
+hash = "74f701b4bb754b690e0aa5521caa0a84f0234f58a844ab676036dea0839a30fc"
+metafile = true
+
+[[files]]
+file = "mods/kotlinforforge-4.13.0-all.pw.toml"
+hash = "56e519a9df8611417024b541f4a299841769ac49fb03e7a87cb2fcc52e475f75"
+metafile = true
+
+[[files]]
+file = "mods/kubejs-forge-2001.6.5-build.26.pw.toml"
+hash = "2393f4f2b946cd7e405b447d62945b8b8e58fb7ebee7732691dc0c5352b625ac"
+metafile = true
+
+[[files]]
+file = "mods/lostcities-1.20-7.5.11.pw.toml"
+hash = "46eb7fade0111481ed834d31f873c5b79e7be78a58b7f4b2c6692c57837d1653"
+metafile = true
+
+[[files]]
+file = "mods/mcjtylib-1.20-8.0.12.pw.toml"
+hash = "ed8e75d650955477dd332ed969e39b0a286cb18613ec6e1a74b3afc8a1ba5d22"
+metafile = true
+
+[[files]]
+file = "mods/mezz_config-1.20.1-forge-0.7.4.pw.toml"
+hash = "c8962474176fcd2b5787d094b48d8fa88cf7e479f69eb2aae433bbe1f341d2c8"
+metafile = true
+
+[[files]]
+file = "mods/mobstacz-1.1.1.jar"
+hash = "a30ca2ff91e8cef8c43628b6ecb9f3431043e59736f49a156d1a42869f1d95a8"
+
+[[files]]
+file = "mods/modernfix-forge-5.28.10_mc1.20.1.pw.toml"
+hash = "db0044f1e1db2fe104c1a6c711f4294959307059c619c49c20c7094b942c783e"
+metafile = true
+
+[[files]]
+file = "mods/moonlight-1.20-2.16.39-forge.pw.toml"
+hash = "8502b0892218bd8f71179b5284811e053e3519112ecfc6f60f214bfc7249f945"
+metafile = true
+
+[[files]]
+file = "mods/neurolib-0.3.4-all.jar"
+hash = "7a60f56157fe2ea61a4628fa58633a8710150f32e074d67fedaa37f6d806a2a1"
+
+[[files]]
+file = "mods/pneumaticcraft-repressurized-6.0.23_mc1.20.1.pw.toml"
+hash = "6dee11698e669441da02ecd5df8223c012331b192fa204706dc17af14b6dcd80"
+metafile = true
+
+[[files]]
+file = "mods/recruits-1.20.1-1.15.2.pw.toml"
+hash = "e2400f20a102ac09d510a25a9ef50102b1d1d305d4c4bcb9c1429ff32ed11abb"
+metafile = true
+
+[[files]]
+file = "mods/repurposed_structures-7.1.25_1.20.1-forge.pw.toml"
+hash = "184f1b5514e2fc4f1100369ce2d309e74c928c7f004516f08aaaa3b014564f54"
+metafile = true
+
+[[files]]
+file = "mods/resourcefulconfig-forge-1.20.1-2.1.3.pw.toml"
+hash = "282a1452a721efa59b8b553908d9348b3a34acfdc357dc4ddb3b6e7fba36b0a8"
+metafile = true
+
+[[files]]
+file = "mods/resourcefullib-forge-1.20.1-2.1.29.pw.toml"
+hash = "6d304800d28e2196dbeed1cc982148fbb9e949731ce4e95f2ea253cf56ca6bc7"
+metafile = true
+
+[[files]]
+file = "mods/rhino-forge-2001.2.3-build.10.pw.toml"
+hash = "ed0c5e12f272226c7f397a281f9f7f1995521f8bcf51f350a5b969f172343087"
+metafile = true
+
+[[files]]
+file = "mods/ritchiesprojectilelib-2.1.1_mc.1.20.1-forge.pw.toml"
+hash = "1840ec2d1dcb4c77e0023413d51a3e80f363060ec7fc589e5718de079a23b8e0"
+metafile = true
+
+[[files]]
+file = "mods/silent-lib-1.20.1-8.0.0.pw.toml"
+hash = "6bc5f137c67de06d5b785ab9743c2a57462081645111e788d18482ccf7fb1346"
+metafile = true
+
+[[files]]
+file = "mods/solcarrot-1.20.1-1.15.1.jar"
+hash = "629d6744c8d856c51c74c66eba4c252c6d62d392dbaf5b24ea690cd8f081e679"
+
+[[files]]
+file = "mods/sophisticatedbackpacks-1.20.1-3.26.27.2293.pw.toml"
+hash = "63484255aca381fb998a87067d0bea53fb7e60bc761d26900aec19d322957b5c"
+metafile = true
+
+[[files]]
+file = "mods/sophisticatedcore-1.20.1-1.5.47.2523.pw.toml"
+hash = "c93bb7818b9f5da5443df7238e4f65401691b8da0475adc7366c5a61b161b59e"
+metafile = true
+
+[[files]]
+file = "mods/sophisticatedstorage-1.20.1-1.5.29.2277.pw.toml"
+hash = "f020b7b802e8d61099b82b069cec19b4ea04d0236ecea76d0d0f7dbe1830435d"
+metafile = true
+
+[[files]]
+file = "mods/tacz-forge-1.20.1-1.2.0-hotfix2.pw.toml"
+hash = "83da41508cbdde46497eede6a429b73218132492936abad67ea746d135c253db"
+metafile = true
+
+[[files]]
+file = "mods/tfmg-1.0.2f.pw.toml"
+hash = "063a67049d2243a154db96d837ace1ad2aa2c9fd00f7ffa68b7f6ca27875958b"
+metafile = true
+
+[[files]]
+file = "mods/thermal_dynamics-1.20.1-11.0.1.23.pw.toml"
+hash = "c9093ec5f7b52b0a8b297443f8d1c09b945fdf333cb6f59c52099fcfb6b0bb8f"
+metafile = true
+
+[[files]]
+file = "mods/thermal_expansion-1.20.1-11.0.1.29.pw.toml"
+hash = "1ea3ca3654198d09b08adc27798bcf39ab4523a48c3c665c6c63b6264fb7b48c"
+metafile = true
+
+[[files]]
+file = "mods/thermal_foundation-1.20.1-11.0.6.70.pw.toml"
+hash = "f6e4801cf2927cc5c2dd879ed567fc9e478686f785a65daac73bc304cdbfbc8c"
+metafile = true
+
+[[files]]
+file = "mods/titanium-1.20.1-3.8.37.pw.toml"
+hash = "e999e6715594525acd3fd192dfb0ebd8f543274670cc40335eda751ea888a6ad"
+metafile = true
+
+[[files]]
+file = "mods/villagerguardgunners-1.13.jar"
+hash = "b96d5ed747d5b3bc7f53bbf64384ac78e9a44ad412e5c8bcdd7decdfb92bbe50"
+
+[[files]]
+file = "mods/waystones-forge-1.20.1-14.1.21.pw.toml"
+hash = "6882fcdf68e6a791e9cc9bc215787164aef2800f73195d870161ab0edd0ea318"
+metafile = true
+
+[[files]]
+file = "mods/xaerominimap-forge-1.20.1-26.6.0.pw.toml"
+hash = "726644a7a735f1838bfed1d2d1f9d82ea5fcffcbae45292c6bf1e47b79877c05"
+metafile = true
+
+[[files]]
+file = "mods/xaeroworldmap-forge-1.20.1-1.47.0.pw.toml"
+hash = "c62e6e7ba5df0f6c7500e199d266211c1278eaaae968d33e6d3556a14f252a16"
+metafile = true
+
+[[files]]
+file = "mods/yet_another_config_lib_v3-3.6.6_1.20.1-forge.pw.toml"
+hash = "cc5163346c884fdf803c3cff921c47afe878e5a4fa9f87f19cbbf19618ff2991"
+metafile = true
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/lang/ja_jp.json"
+hash = "a8194b8d7d45b2666b75581d90ed6a3f672d7fec09a11f401652fc306eadb4db"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/acacia_leaves.png"
+hash = "38f70d16162ece5de5efdab8b6dc976d1063350968da641fbf79ee5936357331"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/azalea_leaves.png"
+hash = "43fa78280cbd125ed6e3897c3f4ce1ccfddb9fcbc3e681ab08f1f72f658f10e6"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/birch_leaves.png"
+hash = "2b69d70f420db02bf318114737d7d2db1b88be51b14e054a5f11a440b82aa450"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/cherry_leaves.png"
+hash = "ac8d10c49b41b7a4244fc1b27f92ac69743f79db66d20d90355f569ae84b15f3"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/dark_oak_leaves.png"
+hash = "e37a7448590a5374dfa2e45eb2b6919db3c9b5af66ccc62bfbc099be07c1e21b"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/fern.png"
+hash = "66329628deb24c0ce1881c1fc1a16f9d77672c3543cbe700e89ff288e9a7dcd3"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/flowering_azalea_leaves.png"
+hash = "5f2a74d292c03046a9b3967245f5159f32c47a68d8e8f1e06e7b301a26baf5a7"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/grass.png"
+hash = "cfe714a8183a333c6de3a1df7c1a00a79f2a35d35da5a6709678641bf1faa1ba"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/grass_block_top.png"
+hash = "018978ff5de0303ab2b6f0160c36af440373d4e347ffe1bc44fdd8745bfc0795"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/jungle_leaves.png"
+hash = "999ad453cfea191cb6ab764244505a14c34c795ff9715e55f4545cf9567cf148"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/kelp.png"
+hash = "9c444d392d08ee237eaaa8dd61f1542c38f0c5a4e6a96b66794468c3811b667b"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/kelp.png.mcmeta"
+hash = "e9b8025fde1b09b0a4d2a38427b04f98f28a593045be6d177eb2b29164c872b0"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/kelp_plant.png"
+hash = "d50c85f9b00dabe4bf551776558556806a829944946325ee8b213ef234c6aaad"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/kelp_plant.png.mcmeta"
+hash = "e9b8025fde1b09b0a4d2a38427b04f98f28a593045be6d177eb2b29164c872b0"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/large_fern_bottom.png"
+hash = "3c73d7b162ab84d967e382df9aa3dc4f80fc004d88f89911a45941ae4c93af1a"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/large_fern_top.png"
+hash = "09760da5436c5f86fa10b6bdd1fb04cbf9abf2394f3b370a083af29b4a9e2068"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/lily_pad.png"
+hash = "09857eb734ec7a52270033f9123879cfc43131f083e60c7672de4c0323f19566"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/mangrove_leaves.png"
+hash = "be3e7e46eece8a6b507439c325da48c515277beb463c54fde94acf9752359248"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/oak_leaves.png"
+hash = "31faa4d7a08dd30c8de1f6aa5774947c262f849eb46ec190b71b4cd801cf78d4"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/seagrass.png"
+hash = "bb14ff81e2ad276dfc6b7fac64f6c1c2271bf4253e7d91ae0d2ac20e74fcb7c0"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/seagrass.png.mcmeta"
+hash = "3bf9be6363938ce6e546aadd80f6ba1eb538fe64aa97ff05ee35b883c3a4a657"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/spruce_leaves.png"
+hash = "c6325e594df7f3afa30ed6eeb6167b6240125a5653518606be00e9ee24d0b388"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/sugar_cane.png"
+hash = "94440b2d170aa333ef7cd5a7b891ba4f619e202d01071bcafa8222a6c1f549d5"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/tall_grass_bottom.png"
+hash = "c69d6c1a06df391e940143d721b4e60e72a8c7f7183c336d9198147d92f019ec"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/tall_grass_top.png"
+hash = "a8f514eaba7edcf05917c684be63a67e945b953286d8e9ecc3fbb56ddcd16629"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/tall_seagrass_bottom.png"
+hash = "a888d11f636c862e3087760b2062dbe2a69185bbb12d966fc9e50e030314bb53"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/tall_seagrass_bottom.png.mcmeta"
+hash = "3bf9be6363938ce6e546aadd80f6ba1eb538fe64aa97ff05ee35b883c3a4a657"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/tall_seagrass_top.png"
+hash = "3a51f075d5f5ddb93ecc17b1f39d1e618a335436364dde45b7c1d0af5c610208"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/tall_seagrass_top.png.mcmeta"
+hash = "3bf9be6363938ce6e546aadd80f6ba1eb538fe64aa97ff05ee35b883c3a4a657"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/vine.png"
+hash = "cc9714592f23759dac017c0cb8eaec27aa6af8442d2b55c196058b4ac6060d50"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/water_flow.png"
+hash = "9eb077382e33f72a403cecae5111b103372008d35c1fc9a5081d14cba19c3060"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/water_flow.png.mcmeta"
+hash = "802acdb8f55f30146d5ed18414b21ba35650d4e550f81825ea104131c12dc4fc"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/water_still.png"
+hash = "720a759436dd5d83a2a71ff0f97e08deb7a8ca2fd4d5acd11dd791771860fd4d"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/water_still.png.mcmeta"
+hash = "e9b8025fde1b09b0a4d2a38427b04f98f28a593045be6d177eb2b29164c872b0"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/environment/moon_phases.png"
+hash = "a19ae93cf86f5ce6aaee97ce2116724d93d36becf1385b93cf988dd828bb7b20"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/environment/sun.png"
+hash = "8a4b5aedf43607c390af8c41c3d8d7b5f6434ae6e325aa3bbfa7c41c083f9dfd"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/lang/ja_jp.json"
+hash = "b818f709053c50e56e870aadb1759975bda6f4510a7ef0daec033f5711d1461f"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/pack.mcmeta"
+hash = "d471ff279c5b4baf05c76823d50eb66e9a3f1ae2b840ba6f0fe1576c3486668e"
+
+[[files]]
+file = "黒鉄文明_全設計書_v0.13.md"
+hash = "8fce230f83b18119738d568058a08d1357cd8e7b72bd6ec5296bed1468730915"
