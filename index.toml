@@ -73,6 +73,10 @@ file = "defaultconfigs/scalinghealth-server.toml"
 hash = "f7f846d41b9d0e8b9cb7c9d783afdadff876ec87b5cf72a44e4b59e5cac267b5"
 
 [[files]]
+file = "kubejs/assets/kubejs/models/item/civilization_core.json"
+hash = "a1692195dde1ddbbb07d6730c7437d2ad1e37e798e581fcdf10e98d0c7f32a02"
+
+[[files]]
 file = "kubejs/data/lostcities/lostcities/palettes/common.json"
 hash = "1923ee335b54091cb22d650b22fa3bb4113e981d3ad814843067faae88be4d4c"
 
