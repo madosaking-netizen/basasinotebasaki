@@ -1,0 +1,8 @@
+name = "notenoughanimations-forge-1.12.8-mc1.20.1"
+filename = "notenoughanimations-forge-1.12.8-mc1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/MPCX6s5C/versions/ZexkJKYT/notenoughanimations-forge-1.12.8-mc1.20.1.jar"
+hash-format = "sha1"
+hash = "2fbb5816449fa3762d9e0f47801f6e147201d257"

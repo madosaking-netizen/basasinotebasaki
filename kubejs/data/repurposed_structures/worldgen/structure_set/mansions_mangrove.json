@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "repurposed_structures:mansion_mangrove",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 512456965,
+    "spacing": 4096,
+    "separation": 4095,
+    "frequency": 0.0,
+    "type": "minecraft:random_spread"
+  }
+}

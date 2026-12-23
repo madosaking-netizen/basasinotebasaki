@@ -1,0 +1,28 @@
+{
+  "blocks": [
+    {
+      "random": 80,
+      "block": "minecraft:quartz_stairs"
+    },
+    {
+      "random": 160,
+      "block": "minecraft:quartz_slab"
+    },
+    {
+      "random": 260,
+      "block": "minecraft:diorite"
+    },
+    {
+      "random": 420,
+      "block": "minecraft:light_gray_terracotta"
+    },
+    {
+      "random": 720,
+      "block": "minecraft:light_gray_concrete"
+    },
+    {
+      "random": 1000,
+      "block": "minecraft:white_concrete"
+    }
+  ]
+}

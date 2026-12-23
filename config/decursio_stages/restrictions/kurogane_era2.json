@@ -1,0 +1,53 @@
+{
+  "Restriction Data": {
+    "stage": "kurogane_era2",
+    "itemList": [
+      {
+        "item": "gtceu:lv_machine_hull"
+      },
+      {
+        "item": "gtceu:lv_machine_casing"
+      },
+      {
+        "item": "gtceu:electric_blast_furnace"
+      },
+      {
+        "item": "gtceu:basic_electronic_circuit"
+      },
+      {
+        "item": "create:brass_ingot"
+      },
+      {
+        "item": "create:brass_sheet"
+      },
+      {
+        "item": "create:electron_tube"
+      },
+      {
+        "item": "create:precision_mechanism"
+      },
+      {
+        "item": "create:brass_casing"
+      },
+      {
+        "item": "create:brass_funnel"
+      },
+      {
+        "item": "create:brass_tunnel"
+      }
+    ]
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canPickupItems": true,
+    "itemsPickupDelay": 0,
+    "hideInJEI_REI": true,
+    "canUseItems": false,
+    "containerListWhitelist": false,
+    "canBreakBlocks": true,
+    "canRightClickBlocks": false,
+    "applyToFakePlayers": false
+  }
+}

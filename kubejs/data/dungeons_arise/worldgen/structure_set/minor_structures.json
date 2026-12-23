@@ -1,0 +1,22 @@
+{
+  "structures": [
+    {
+      "structure": "dungeons_arise:fishing_hut",
+      "weight": 1
+    },
+    {
+      "structure": "dungeons_arise:lighthouse",
+      "weight": 2
+    },
+    {
+      "structure": "dungeons_arise:bathhouse",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 342415935,
+    "spacing": 35,
+    "separation": 25,
+    "type": "minecraft:random_spread"
+  }
+}

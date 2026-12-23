@@ -26,7 +26,8 @@ function countNearbyHostiles(kuroWorld, player) {
 }
 PlayerEvents.tick(event => {
   var player = event.player
-  if (player.age % 200 !== 0 || player.isCreative() || player.isSpectator()) return
+  if (player.age % 200 !== 0) return
+  if ((player.isCreative && player.isCreative()) || (player.isSpectator && player.isSpectator())) return
   try {
     var kuroWorld = player.level
     if (!String(kuroWorld.dimension).includes('overworld')) return

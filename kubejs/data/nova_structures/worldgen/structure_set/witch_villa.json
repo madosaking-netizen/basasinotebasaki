@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "nova_structures:witch_villa",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 3042970,
+    "spacing": 4096,
+    "separation": 4095,
+    "frequency": 0.0,
+    "type": "minecraft:random_spread"
+  }
+}

@@ -17,6 +17,7 @@
 				item: "gtceu:luv_machine_hull"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "LuV機械筐体"
 			x: 0.0d
 			y: 0.0d
@@ -31,6 +32,7 @@
 				item: "gtceu:naquadah_ingot"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "ナクアダ確保"
 			x: 2.0d
 			y: 0.0d
@@ -46,6 +48,7 @@
 				item: "gtceu:luv_fusion_reactor"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "核融合炉Mk.I着火"
 			x: 4.0d
 			y: 0.0d
@@ -62,6 +65,7 @@
 				item: "cyber_ware_port:cyberheart"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "全身換装"
 			x: 6.0d
 			y: 0.0d
@@ -78,6 +82,7 @@
 				item: "gtceu:fusion_coil"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "【証明】核融合の安定稼働"
 			x: 8.0d
 			y: 0.0d

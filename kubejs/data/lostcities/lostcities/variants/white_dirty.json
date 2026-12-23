@@ -1,0 +1,24 @@
+{
+  "blocks": [
+    {
+      "random": 60,
+      "block": "minecraft:calcite"
+    },
+    {
+      "random": 150,
+      "block": "minecraft:quartz_bricks"
+    },
+    {
+      "random": 620,
+      "block": "minecraft:white_concrete"
+    },
+    {
+      "random": 900,
+      "block": "minecraft:light_gray_concrete"
+    },
+    {
+      "random": 1000,
+      "block": "minecraft:smooth_quartz"
+    }
+  ]
+}

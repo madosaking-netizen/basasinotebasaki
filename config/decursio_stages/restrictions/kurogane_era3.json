@@ -1,0 +1,28 @@
+{
+  "Restriction Data": {
+    "stage": "kurogane_era3",
+    "modList": [
+      "immersiveengineering",
+      "tacz",
+      "cyber_ware_port"
+    ],
+    "itemList": [
+      {
+        "item": "create:mechanical_crafter"
+      }
+    ]
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canPickupItems": true,
+    "itemsPickupDelay": 0,
+    "hideInJEI_REI": true,
+    "canUseItems": false,
+    "containerListWhitelist": false,
+    "canBreakBlocks": true,
+    "canRightClickBlocks": false,
+    "applyToFakePlayers": false
+  }
+}

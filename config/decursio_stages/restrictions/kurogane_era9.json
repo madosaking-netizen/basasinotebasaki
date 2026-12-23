@@ -1,0 +1,26 @@
+{
+  "Restriction Data": {
+    "stage": "kurogane_era9",
+    "modList": [
+      "extendedcrafting"
+    ],
+    "itemList": [
+      {
+        "item": "kubejs:civilization_core"
+      }
+    ]
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canPickupItems": true,
+    "itemsPickupDelay": 0,
+    "hideInJEI_REI": true,
+    "canUseItems": false,
+    "containerListWhitelist": false,
+    "canBreakBlocks": true,
+    "canRightClickBlocks": false,
+    "applyToFakePlayers": false
+  }
+}

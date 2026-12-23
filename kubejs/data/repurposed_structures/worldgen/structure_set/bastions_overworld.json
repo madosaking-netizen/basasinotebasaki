@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "repurposed_structures:bastion_underground",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 618127296,
+    "spacing": 4096,
+    "separation": 4095,
+    "frequency": 0.0,
+    "type": "minecraft:random_spread"
+  }
+}

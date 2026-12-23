@@ -1,0 +1,8 @@
+name = "firstperson-forge-2.8.0-mc1.20.1"
+filename = "firstperson-forge-2.8.0-mc1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/H5XMjpHi/versions/JZeQnkgC/firstperson-forge-2.8.0-mc1.20.1.jar"
+hash-format = "sha1"
+hash = "6e42883f86871830bd09e1795b2b85bc31cfb162"

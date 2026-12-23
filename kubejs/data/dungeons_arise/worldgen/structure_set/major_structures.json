@@ -1,0 +1,38 @@
+{
+  "structures": [
+    {
+      "structure": "dungeons_arise:bandit_village",
+      "weight": 1
+    },
+    {
+      "structure": "dungeons_arise:illager_campsite",
+      "weight": 3
+    },
+    {
+      "structure": "dungeons_arise:illager_fort",
+      "weight": 1
+    },
+    {
+      "structure": "dungeons_arise:illager_windmill",
+      "weight": 1
+    },
+    {
+      "structure": "dungeons_arise:merchant_campsite",
+      "weight": 3
+    },
+    {
+      "structure": "dungeons_arise:greenwood_pub",
+      "weight": 2
+    },
+    {
+      "structure": "dungeons_arise:bandit_towers",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 88371663,
+    "spacing": 60,
+    "separation": 50,
+    "type": "minecraft:random_spread"
+  }
+}

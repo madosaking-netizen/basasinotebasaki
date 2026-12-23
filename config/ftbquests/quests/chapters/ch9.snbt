@@ -16,6 +16,7 @@
 				item: "gtceu:uv_fusion_reactor"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "核融合炉Mk.III"
 			x: 0.0d
 			y: 0.0d
@@ -30,6 +31,7 @@
 				item: "mekanism:antimatter_pellet"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "反物質の量産"
 			x: 2.0d
 			y: 0.0d
@@ -46,6 +48,7 @@
 				item: "kubejs:civilization_core"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "文明核の完成"
 			x: 4.0d
 			y: 0.0d
@@ -68,6 +71,7 @@
 				item: "kubejs:civilization_core"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "起動完了"
 			x: 6.0d
 			y: 0.0d

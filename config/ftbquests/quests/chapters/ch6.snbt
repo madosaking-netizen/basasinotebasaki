@@ -20,6 +20,7 @@
 				item: "gtceu:iv_machine_hull"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "IV機械筐体"
 			x: 0.0d
 			y: 0.0d
@@ -33,6 +34,7 @@
 				item: "gtceu:assembly_line"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "組立ライン"
 			x: 2.0d
 			y: 0.0d
@@ -47,6 +49,7 @@
 				item: "gtceu:tungstensteel_ingot"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "タングステンスチール"
 			x: 4.0d
 			y: 0.0d
@@ -62,6 +65,7 @@
 				item: "ad_astra:tier_3_rocket"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "Tier3ロケット"
 			x: 6.0d
 			y: 0.0d
@@ -76,6 +80,7 @@
 				item: "gtceu:tungstensteel_ingot"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "【証明】タングステンスチール量産"
 			x: 8.0d
 			y: 0.0d

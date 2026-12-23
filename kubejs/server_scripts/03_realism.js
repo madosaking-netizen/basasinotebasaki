@@ -25,15 +25,15 @@ function hasMask(player) {
 PlayerEvents.tick(event => {
   var player = event.player
   if (player.age % 40 !== 0) return
-  if (!player.persistentData.getBoolean('kurogane_v2113')) { player.persistentData.putBoolean('kurogane_v2113', true); player.tell('§b帝国復興プロトコル接続中（v0.21.13）') }
-  if (player.spectator) return
+  if (!player.persistentData.getBoolean('kurogane_v2130')) { player.persistentData.putBoolean('kurogane_v2130', true); player.tell('§b帝国復興プロトコル接続中（v0.21.30）') }
+  if (player.isSpectator && player.isSpectator()) return
   try {
     var kuroWorld = player.level
     var pos = player.blockPosition()
     var y = player.y
     var armor = armorScore(player)
     // --- 水圧 + 汚染水 ---
-    if (player.isInWater()) {
+    if (player.isInWater() && !player.persistentData.getBoolean('kurogane_core_done')) {
       var depth = 0
       for (var i = 1; i <= 40; i++) {
         var blk = kuroWorld.getBlock(pos.getX(), pos.getY() + i, pos.getZ())
@@ -41,8 +41,8 @@ PlayerEvents.tick(event => {
         else break
       }
       if (depth > 12 && armor < 4) {
-        player.hurt(player.damageSources().magic(), Math.min(4, (depth - 12) * 0.15))
         player.tell('§c警告：水圧が限界に近づいています。深度 ' + depth + 'm')
+        player.attack(player.damageSources().magic(), Math.min(4, (depth - 12) * 0.15))
       }
       // 汚染水曝露（防護が薄い場合）: 猶予5秒の後に継続ダメージ
       if (true) { // 警告は防護の有無によらず表示
@@ -53,8 +53,8 @@ PlayerEvents.tick(event => {
           player.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 100, 0))
           player.addEffect(new MobEffectInstance(MobEffects.POISON, 60, 0))
           if (exp % 200 < 40) {
-            if (armor < 2) player.hurt(player.damageSources().magic(), 1)
             player.tell('§c汚染曝露が進行しています。陸へ上がってください。')
+            if (armor < 2) player.attack(player.damageSources().magic(), 1)
           }
         }
       }
@@ -65,7 +65,7 @@ PlayerEvents.tick(event => {
     if (dim.includes('overworld') && y > 180 && !hasMask(player)) {
       player.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 100, y > 260 ? 1 : 0))
       player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 100, 0))
-      if (y > 280 && player.age % 200 === 0) player.hurt(player.damageSources().magic(), 1)
+      if (y > 280 && player.age % 200 === 0) player.attack(player.damageSources().magic(), 1)
     }
     // --- 地下ガス（深部・閉所） ---
     if (y < -16 && !kuroWorld.canSeeSky(pos) && !hasMask(player)) {

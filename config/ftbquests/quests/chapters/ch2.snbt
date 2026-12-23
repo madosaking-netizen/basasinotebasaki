@@ -17,6 +17,7 @@
 				item: "gtceu:lv_machine_hull"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "LV機械筐体"
 			x: 0.0d
 			y: 0.0d
@@ -30,6 +31,7 @@
 				item: "gtceu:basic_electronic_circuit"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "電子回路"
 			x: 2.0d
 			y: 0.0d
@@ -47,6 +49,7 @@
 				item: "gtceu:sulfuric_acid_cell"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "硫酸ライン"
 			x: 4.0d
 			y: 0.0d
@@ -60,6 +63,7 @@
 				item: "gtceu:electric_blast_furnace"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "電気高炉"
 			x: 6.0d
 			y: 0.0d
@@ -76,6 +80,7 @@
 				item: "gtceu:aluminium_ingot"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "【証明】アルミニウム初精錬"
 			x: 8.0d
 			y: 0.0d

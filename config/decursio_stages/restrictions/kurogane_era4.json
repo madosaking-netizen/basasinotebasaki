@@ -1,0 +1,36 @@
+{
+  "Restriction Data": {
+    "stage": "kurogane_era4",
+    "modList": [
+      "ae2",
+      "thermal",
+      "thermal_foundation",
+      "thermal_expansion",
+      "thermal_dynamics",
+      "waystones",
+      "ad_astra",
+      "pneumaticcraft"
+    ],
+    "exceptionList": [
+      {
+        "item": "ad_astra:tier_2_rocket"
+      },
+      {
+        "item": "ae2:pattern_provider"
+      }
+    ]
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canPickupItems": true,
+    "itemsPickupDelay": 0,
+    "hideInJEI_REI": true,
+    "canUseItems": false,
+    "containerListWhitelist": false,
+    "canBreakBlocks": true,
+    "canRightClickBlocks": false,
+    "applyToFakePlayers": false
+  }
+}

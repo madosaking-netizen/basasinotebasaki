@@ -20,6 +20,7 @@
 				item: "minecraft:flint"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "プロトコル起動"
 			x: 0.0d
 			y: 0.0d
@@ -38,6 +39,7 @@
 				}
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "石の道具"
 			x: 2.0d
 			y: 0.0d
@@ -54,6 +56,7 @@
 				item: "minecraft:clay_ball"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "粘土の確保"
 			x: 4.0d
 			y: 0.0d
@@ -71,6 +74,7 @@
 				item: "gtceu:bronze_ingot"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "ブロンズ合金"
 			x: 6.0d
 			y: 0.0d
@@ -90,6 +94,7 @@
 				}
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "ブロンズツール"
 			x: 8.0d
 			y: 0.0d
@@ -102,6 +107,7 @@
 				item: "farmersdelight:cooking_pot"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "食料の安定"
 			x: 10.0d
 			y: 0.0d
@@ -119,6 +125,7 @@
 				item: "gtceu:bronze_ingot"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "【証明】ブロンズの量産"
 			x: 12.0d
 			y: 0.0d

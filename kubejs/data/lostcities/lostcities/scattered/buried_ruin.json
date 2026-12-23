@@ -1,0 +1,8 @@
+{
+  "buildings": [
+    "building_buried"
+  ],
+  "terrainheight": "highest",
+  "terrainfix": "none",
+  "heightoffset": -8
+}

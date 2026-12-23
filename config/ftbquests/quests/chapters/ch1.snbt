@@ -16,6 +16,7 @@
 				item: "gtceu:coke_oven"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "コークス炉"
 			x: 0.0d
 			y: 0.0d
@@ -32,6 +33,7 @@
 				item: "gtceu:steel_ingot"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "鋼の生産"
 			x: 2.0d
 			y: 0.0d
@@ -45,6 +47,7 @@
 				item: "gtceu:bronze_boiler"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "蒸気ボイラー"
 			x: 4.0d
 			y: 0.0d
@@ -57,6 +60,7 @@
 				item: "gtceu:steam_macerator"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "蒸気機械"
 			x: 6.0d
 			y: 0.0d
@@ -69,6 +73,7 @@
 				item: "create:water_wheel"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "Create：水車とベルト"
 			x: 8.0d
 			y: 0.0d
@@ -86,6 +91,7 @@
 				item: "gtceu:rubber_plate"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "ゴム植林"
 			x: 10.0d
 			y: 0.0d
@@ -99,6 +105,7 @@
 				item: "createbigcannons:cannon_barrel"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "大砲の建造"
 			x: 12.0d
 			y: 0.0d
@@ -112,6 +119,7 @@
 				item: "gtceu:steel_ingot"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "【証明】鋼の量産"
 			x: 14.0d
 			y: 0.0d

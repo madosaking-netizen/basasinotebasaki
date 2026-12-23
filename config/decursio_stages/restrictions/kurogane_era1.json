@@ -1,0 +1,88 @@
+{
+  "Restriction Data": {
+    "stage": "kurogane_era1",
+    "modList": [
+      "create",
+      "createbigcannons",
+      "tfmg",
+      "railways"
+    ],
+    "itemList": [
+      {
+        "item": "gtceu:coke_oven"
+      },
+      {
+        "item": "gtceu:primitive_blast_furnace"
+      },
+      {
+        "item": "gtceu:lp_steam_solid_boiler"
+      },
+      {
+        "item": "gtceu:lp_steam_liquid_boiler"
+      },
+      {
+        "item": "gtceu:hp_steam_solid_boiler"
+      },
+      {
+        "item": "gtceu:hp_steam_liquid_boiler"
+      },
+      {
+        "item": "gtceu:lp_steam_macerator"
+      },
+      {
+        "item": "gtceu:hp_steam_macerator"
+      },
+      {
+        "item": "gtceu:lp_steam_furnace"
+      },
+      {
+        "item": "gtceu:hp_steam_furnace"
+      },
+      {
+        "item": "gtceu:steam_oven"
+      },
+      {
+        "item": "gtceu:steam_grinder"
+      },
+      {
+        "item": "gtceu:steam_miner"
+      },
+      {
+        "item": "gtceu:lp_steam_miner"
+      },
+      {
+        "item": "gtceu:hp_steam_miner"
+      }
+    ],
+    "exceptionList": [
+      {
+        "item": "create:mechanical_crafter"
+      },
+      {
+        "item": "create:brass_ingot"
+      },
+      {
+        "item": "create:brass_sheet"
+      },
+      {
+        "item": "create:electron_tube"
+      },
+      {
+        "item": "create:precision_mechanism"
+      }
+    ]
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canPickupItems": true,
+    "itemsPickupDelay": 0,
+    "hideInJEI_REI": true,
+    "canUseItems": false,
+    "containerListWhitelist": false,
+    "canBreakBlocks": true,
+    "canRightClickBlocks": false,
+    "applyToFakePlayers": false
+  }
+}

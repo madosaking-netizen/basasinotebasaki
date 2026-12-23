@@ -204,32 +204,32 @@
 	#Recruit Start Equipments
 	#Default:  [["minecraft:wooden_sword", "", "", "", "", ""], ["minecraft:stone_sword", "", "", "", "", ""]]
 	#
-	RecruitStartEquipments = [["minecraft:iron_sword", "minecraft:shield", "", "", "minecraft:chainmail_chestplate", "minecraft:iron_helmet"]]
+	RecruitStartEquipments = [["minecraft:iron_sword", "minecraft:shield", "kubejs:imperial_uniform_boots", "kubejs:imperial_uniform_leggings", "kubejs:imperial_uniform_chestplate", "kubejs:imperial_uniform_helmet"]]
 	#
 	#Shieldman Start Equipments
 	#Default: [["minecraft:stone_sword", "minecraft:shield", "", "", "", ""], ["minecraft:wooden_axe", "minecraft:shield", "", "", "", ""]]
 	#
-	ShieldmanStartEquipments = [["minecraft:iron_sword", "minecraft:shield", "minecraft:iron_boots", "minecraft:iron_leggings", "minecraft:iron_chestplate", "minecraft:iron_helmet"]]
+	ShieldmanStartEquipments = [["minecraft:iron_sword", "minecraft:shield", "kubejs:imperial_uniform_boots", "kubejs:imperial_uniform_leggings", "kubejs:imperial_uniform_chestplate", "kubejs:imperial_uniform_helmet"]]
 	#
 	#Bowman Start Equipments
 	#Default: [["minecraft:bow", "", "", "", "", ""]]
 	#
-	BowmanStartEquipments = [["minecraft:bow", "", "", "", "", ""]]
+	BowmanStartEquipments = [["minecraft:bow", "", "kubejs:imperial_uniform_boots", "kubejs:imperial_uniform_leggings", "kubejs:imperial_uniform_chestplate", "kubejs:imperial_uniform_helmet"]]
 	#
 	#Crossbowman Start Equipments
 	#Default: [["minecraft:crossbow", "", "", "", "", ""]]
 	#
-	CrossbowmanStartEquipments = [["minecraft:crossbow", "", "", "", "", ""]]
+	CrossbowmanStartEquipments = [["minecraft:crossbow", "", "kubejs:imperial_uniform_boots", "kubejs:imperial_uniform_leggings", "kubejs:imperial_uniform_chestplate", "kubejs:imperial_uniform_helmet"]]
 	#
 	#Horseman Start Equipments
 	#Default: [["minecraft:stone_sword", "minecraft:shield", "", "", "", ""], ["minecraft:iron_sword", "minecraft:shield", "", "", "", ""]]
 	#
-	HorsemanStartEquipments = [["minecraft:iron_sword", "minecraft:shield", "minecraft:iron_boots", "minecraft:chainmail_leggings", "minecraft:iron_chestplate", "minecraft:iron_helmet"]]
+	HorsemanStartEquipments = [["minecraft:iron_sword", "minecraft:shield", "kubejs:imperial_uniform_boots", "kubejs:imperial_uniform_leggings", "kubejs:imperial_uniform_chestplate", "kubejs:imperial_uniform_helmet"]]
 	#
 	#Nomad Start Equipments
 	#Default: [["minecraft:bow", "", "", "", "", ""]]
 	#
-	NomadStartEquipments = [["minecraft:bow", "", "", "", "", ""]]
+	NomadStartEquipments = [["minecraft:bow", "", "kubejs:imperial_uniform_boots", "kubejs:imperial_uniform_leggings", "kubejs:imperial_uniform_chestplate", "kubejs:imperial_uniform_helmet"]]
 
 #Monster and Pillager Config:
 [Hostiles]

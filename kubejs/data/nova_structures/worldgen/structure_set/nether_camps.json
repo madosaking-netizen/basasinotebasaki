@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "nova_structures:skeleton_camp_crimson",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 4533232,
+    "spacing": 4096,
+    "separation": 4095,
+    "frequency": 0.0,
+    "type": "minecraft:random_spread"
+  }
+}

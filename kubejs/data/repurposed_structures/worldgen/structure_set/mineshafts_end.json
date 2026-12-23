@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "repurposed_structures:mineshaft_end",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 123635040,
+    "spacing": 4096,
+    "separation": 4095,
+    "frequency": 0.0,
+    "type": "minecraft:random_spread"
+  }
+}

@@ -69,7 +69,9 @@ PlayerEvents.tick(event => {
     var items = []
     player.inventory.allItems.forEach(stack => items.push(String(stack.id)))
     try { player.armorSlots.forEach(stack => items.push(String(stack.id))) } catch (e) {}
-    for (var [eraLevel, keys] of ERA_ITEMS) {
+    for (var ei = 0; ei < ERA_ITEMS.length; ei++) {
+      var eraLevel = ERA_ITEMS[ei][0]
+      var keys = ERA_ITEMS[ei][1]
       if (eraLevel <= era) break
       if (items.some(id => keys.some(k => id.includes(k)))) { era = eraLevel; break }
     }

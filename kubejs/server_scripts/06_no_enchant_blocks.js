@@ -14,7 +14,7 @@ PlayerEvents.tick(event => {
       for (var dy = -8; dy <= 8; dy++)
         for (var dz = -16; dz <= 16; dz++) {
           var b = kuroWorld.getBlock(px + dx, py + dy, pz + dz)
-          if (b.id === 'minecraft:enchanting_table') {
+          if (String(b.id) === 'minecraft:enchanting_table') {
             b.set('minecraft:air')
             p.tell('§7[帝国復興プロトコル] 旧式の強化装置を撤去しました。')
           }

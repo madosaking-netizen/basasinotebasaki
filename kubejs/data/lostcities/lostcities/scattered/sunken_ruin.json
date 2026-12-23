@@ -1,0 +1,8 @@
+{
+  "buildings": [
+    "building_sunken"
+  ],
+  "terrainheight": "highest",
+  "terrainfix": "none",
+  "heightoffset": -9
+}

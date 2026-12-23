@@ -17,6 +17,7 @@
 				item: "gtceu:ev_machine_hull"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "EV機械筐体"
 			x: 0.0d
 			y: 0.0d
@@ -30,6 +31,7 @@
 				item: "gtceu:platinum_ingot"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "白金族ライン"
 			x: 2.0d
 			y: 0.0d
@@ -43,6 +45,7 @@
 				item: "ae2:pattern_provider"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "AE2自動クラフト"
 			x: 4.0d
 			y: 0.0d
@@ -56,6 +59,7 @@
 				item: "tacz:modern_kinetic_gun"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "フルオート解禁"
 			x: 6.0d
 			y: 0.0d
@@ -69,6 +73,7 @@
 				item: "ad_astra:tier_2_rocket"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "Tier2ロケット"
 			x: 8.0d
 			y: 0.0d
@@ -85,6 +90,7 @@
 				item: "ad_astra:ostrum_ingot"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "火星到達"
 			x: 10.0d
 			y: 0.0d
@@ -99,6 +105,7 @@
 				item: "gtceu:advanced_integrated_circuit"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "【証明】EV回路量産"
 			x: 12.0d
 			y: 0.0d

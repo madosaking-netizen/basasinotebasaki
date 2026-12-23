@@ -1,0 +1,21 @@
+{
+  "dimx": 3,
+  "dimz": 3,
+  "buildings": [
+    [
+      "building10",
+      "building9",
+      "building10"
+    ],
+    [
+      "building9",
+      "building11",
+      "building9"
+    ],
+    [
+      "building10",
+      "building9",
+      "building10"
+    ]
+  ]
+}

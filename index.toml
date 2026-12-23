@@ -1,6 +1,46 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/cosmeticarmorreworked-common.toml"
+hash = "050177f076d1e32dff1358e85824255c38c79b0e04e65514441e3824123d8627"
+
+[[files]]
+file = "config/decursio_stages/restrictions/kurogane_era1.json"
+hash = "c50638ad26db51a4220782e2131dc6c6de9f8650862af40d907278b85c85add6"
+
+[[files]]
+file = "config/decursio_stages/restrictions/kurogane_era2.json"
+hash = "6c51a28d0d63ac252852e775ed108be7a2116923e0716c402ec66fa0af9d5d47"
+
+[[files]]
+file = "config/decursio_stages/restrictions/kurogane_era3.json"
+hash = "c875b5455882d9e77c79c6986c5e19b4bb3d81a2bfac511725bcd131c4faba86"
+
+[[files]]
+file = "config/decursio_stages/restrictions/kurogane_era4.json"
+hash = "3d81d68fff05ee5ce50d67596209276cc7383080bb8f8b09f6e4acd883f43f7c"
+
+[[files]]
+file = "config/decursio_stages/restrictions/kurogane_era5.json"
+hash = "0028a50a50e8c742fbd881759206f3b208d6e17225dec1c15057c6ff951482c8"
+
+[[files]]
+file = "config/decursio_stages/restrictions/kurogane_era6.json"
+hash = "2023552fd653d05959a42fe1c8cda10543c1a6eede22411ea276c349bf9b1031"
+
+[[files]]
+file = "config/decursio_stages/restrictions/kurogane_era7.json"
+hash = "0bb4aa347d8b9d1c5d6fa5499de175f6001d4ec3dec236ec4afd41e4e8a9ad57"
+
+[[files]]
+file = "config/decursio_stages/restrictions/kurogane_era8.json"
+hash = "52c4f74cd4a4a3c7af17e0109bb354eb330b22f3161bf5509d3ef247bde25716"
+
+[[files]]
+file = "config/decursio_stages/restrictions/kurogane_era9.json"
+hash = "5b8f43bc7a5d9da4ec8196200541d55e3ce01ea248d6622628f228bc88d87add"
+
+[[files]]
 file = "config/fog/config.json"
 hash = "f140b6309a1027972c20cf4387bdca42ac211446a7ce2441760ed5345229a8cb"
 
@@ -10,47 +50,51 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ch0.snbt"
-hash = "0e9c1988594503eedc690598fe3780327208f305930f74e5016c8f5507cb48ac"
+hash = "adda54fcc919fcd277da1107f000f6ddf16807fc8881d52b14d80cb31d293e4f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ch1.snbt"
-hash = "655dc59479d6517c0c2e26b1d02fe6d712ca7d5b30172fd12e56cfb493ebacfe"
+hash = "c07513ec25266125f507beb509564d774fc3f03672e2a78e8bfe6d6620865401"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ch2.snbt"
-hash = "f67f415e5a399622ecca74853de6a770bf8554f0d0b67bcf6fcdb05f97aeff95"
+hash = "4c3fc0b6fb90e5d4be337874dc753829b2279837d6034c2b45594e3320e0fbaf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ch3.snbt"
-hash = "dff0b91ec05ddf309cacd441d4a6f6df86f777bba3eebc38c1780a9f12503177"
+hash = "c552b5f5a9026821e4d6a3f2cb49b65d191f46fa75bab7b9476f97102f98ed03"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ch4.snbt"
-hash = "51e2f764b0c12095631925c4eab40038d85c75e510b3576c56726ec08cdc1c48"
+hash = "e104d9cc6a05c1b18fad472d6eb1eb06863b070733e265a985af645a26d99e1d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ch5.snbt"
-hash = "99c3edb900dddc771d624b9bdb227461cac21d120f8791eaeec61c83242b12cb"
+hash = "10c9fe957c198c36596e3f17c3e0fc0041ec52ea636641926112eefa54fb6619"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ch6.snbt"
-hash = "2f20f4881b5c95642c668c0259affb4bc85b383873adf761d0470d16c52b1722"
+hash = "06a28b7a2d5e3ae43d582c4702d22b8718e422a9a12fbc0a9d3026dfedde740b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ch7.snbt"
-hash = "644629551e8db03f3cee27bc4173146588e96a0dc5089485e7f7985875105993"
+hash = "f27930f1b2c920bb6b0d6b2a62c42aea5dc22af57436ca040020814ae71ee6f8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ch8.snbt"
-hash = "f19fc5dff7b3065c6c2035ace9f216c81e1642536109eb83026245efbea681c5"
+hash = "683bc38547d3bcea443ab95bf004430813b52a087187537e3361c03a78a5173d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ch9.snbt"
-hash = "0fa5cfcc0d3bf63af0f357cac5784a8cb6b9aa6a2426e0c758ac2e60f255f1a6"
+hash = "e63b2a632d95837aca3942d08693e925e94b515e58b49c3abcb0da2ba25b6a0e"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
 hash = "ec980d7f12d3edf4fa1ce712e2bd23f0af86d3403173dc6aea9f0f98c2797ec2"
+
+[[files]]
+file = "config/gtceu.yaml"
+hash = "a2c989365633f7f5614ae63b8d4203658e5e4159a36faf7eb42af94d16795a9b"
 
 [[files]]
 file = "config/guardvillagers-common.toml"
@@ -58,27 +102,411 @@ hash = "f2a2beb42f9c0e96a9b1da5f2eed16a0342b1f7db18cb430e79f680f2f14f7cb"
 
 [[files]]
 file = "config/lostcities/profiles/kurogane.json"
-hash = "8b24282ef76c69e31bf9f52c9baf54cf9dc9e7c90c1ba23131d76f2053addf3c"
+hash = "ea8051d58291824731feaccc6bada3ff7b576c87035e33f921f1fbb3c2fbf312"
+
+[[files]]
+file = "config/sereneseasons/fertility.toml"
+hash = "6c488379f8d2919ccf67064bef974e70dca5d72e96eb473bd747184c4d4833ff"
+
+[[files]]
+file = "config/sereneseasons/seasons.toml"
+hash = "e89071c82f828c1ac2586e40d8f28c251416952ddc3a23dbfc9c6a4ed9213601"
 
 [[files]]
 file = "defaultconfigs/lostcities-server.toml"
-hash = "da6be91758f3600576660b34e3bd84ace0eeaa4d2b0b0403252a1e218df484bb"
+hash = "5b7ce48dba442fefe4169634de1354d3acc8b654a24c4b3029d179ecacddfa45"
 
 [[files]]
 file = "defaultconfigs/recruits-server.toml"
-hash = "133bb77aae506ab0efb83ed925a3b748273b585a1928c6c32fd7c84e55a0778c"
+hash = "aa139e4976a81850229005cd982d0785b4aba5dedbe4d8733827a9724b20bbe1"
 
 [[files]]
 file = "defaultconfigs/scalinghealth-server.toml"
 hash = "f7f846d41b9d0e8b9cb7c9d783afdadff876ec87b5cf72a44e4b59e5cac267b5"
 
 [[files]]
+file = "kubejs/assets/kubejs/blockstates/clone_pod.json"
+hash = "059a4452b5f5ca7a0c8633a885cc911fad2f7bc5498a64816479370e59a29c2e"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/clone_pod.json"
+hash = "73299bef7c6b8db9e67615fd38b9bd47ca54f79e3c61333dfcdf5a8778c85f1d"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/broken_gun_parts.json"
+hash = "8dc89abb29d005cb5ab47cd7797d166501e930a5e83051d2883f9080ec2ea32a"
+
+[[files]]
 file = "kubejs/assets/kubejs/models/item/civilization_core.json"
 hash = "a1692195dde1ddbbb07d6730c7437d2ad1e37e798e581fcdf10e98d0c7f32a02"
 
 [[files]]
+file = "kubejs/assets/kubejs/models/item/clone_pod.json"
+hash = "09f639dcd771693f3846cacd89e7f7c144ac72d2597b8c40ab006f6cebb718e8"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/imperial_uniform_boots.json"
+hash = "c48bd8a4e36b3b342f083bd9c08d4726cab7ddede73423455fbcc653505ad99d"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/imperial_uniform_chestplate.json"
+hash = "60694c5d10da036c64475d05a96f8bd50fc6f469ebab59aaa73f2fcd54666a39"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/imperial_uniform_helmet.json"
+hash = "b27fd7eafc52e5ca125653b19933f85f93e084af0f2dd4e1a70ffc29b4d204b1"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/imperial_uniform_leggings.json"
+hash = "c60a446f18a1fef61c1ebd8e15b5d82cfbf2da90cbf5038cfd7d53775655ae17"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/nutrient_solution.json"
+hash = "1f165ef4347f40f55e91bf600833ffaf37e024071bc67cbc58c884052a3e6390"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/record_fragment_1.json"
+hash = "e72223e371f9906b3ffcc949c1a491585db2d6db70f2e1ccae00c37308515897"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/record_fragment_2.json"
+hash = "59eb82eee0c1f21472d3b8e3479e930c214e3aacb8e11ba35e6473b058cdb87d"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/record_fragment_3.json"
+hash = "43bedbe35c0d8752b3a17ccc7cd6d668c1cfe2cc1923aed606f8454844634ba7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/imperial_uniform_boots.png"
+hash = "3f18bb4ae83f49cbde1155ab73b2aa8930878794c351f4fb576723c0cb22f014"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/imperial_uniform_chestplate.png"
+hash = "0b83b1488260fec0e1539124ac882b8d125a6fa473796350e2249be25a5fd381"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/imperial_uniform_helmet.png"
+hash = "678960d2088b413791a3aed851de4a3c1bdd151831e7af26549eca877bdbc1b2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/imperial_uniform_leggings.png"
+hash = "ddecc22304513f4979a777c8e4ec47a9061404a4a09873fe7ae350748b799d51"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/imperial_uniform_boots_layer_1.png"
+hash = "065272d2e4fa1931c2b59a7d59b84b42761ef94c50e7c0eeaadd584c7d3f36fd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/imperial_uniform_boots_layer_2.png"
+hash = "72651efddc38c4c74db7a7ed2e8508f49f679fcb55a03c8a0a3cfbefe051d629"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/imperial_uniform_chestplate_layer_1.png"
+hash = "065272d2e4fa1931c2b59a7d59b84b42761ef94c50e7c0eeaadd584c7d3f36fd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/imperial_uniform_chestplate_layer_2.png"
+hash = "72651efddc38c4c74db7a7ed2e8508f49f679fcb55a03c8a0a3cfbefe051d629"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/imperial_uniform_helmet_layer_1.png"
+hash = "065272d2e4fa1931c2b59a7d59b84b42761ef94c50e7c0eeaadd584c7d3f36fd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/imperial_uniform_helmet_layer_2.png"
+hash = "72651efddc38c4c74db7a7ed2e8508f49f679fcb55a03c8a0a3cfbefe051d629"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/imperial_uniform_leggings_layer_1.png"
+hash = "065272d2e4fa1931c2b59a7d59b84b42761ef94c50e7c0eeaadd584c7d3f36fd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/imperial_uniform_leggings_layer_2.png"
+hash = "72651efddc38c4c74db7a7ed2e8508f49f679fcb55a03c8a0a3cfbefe051d629"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/worldgen/structure_set/major_structures.json"
+hash = "646ed6917df47cba2e9cd482a6821bba19f596a629d25cb3bed0b92e63ee0015"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/worldgen/structure_set/minor_structures.json"
+hash = "c01154ab51dd49a60ce4f0645b6010349f60e3141b9f3841c0ae5a0626a85357"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/buildings/building10.json"
+hash = "4bc08d83c37ea63b5d35fab37566eb407bdf512287d5ddc6a71fe7ff9b4718f9"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/buildings/building11.json"
+hash = "164323c671ecc75ec6dfa5849127613ceb4c36ae6a16adfcedf4d211065afc7b"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/buildings/building9.json"
+hash = "6dd3c8df68272094f9300c9f9fd3f428a007dc1aaf61bc6498ead57e35943980"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/buildings/building_buried.json"
+hash = "04abb2d20b4539d4ac1fa1389bf14f97bdfffb6cbb360344562734af88411cb7"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/buildings/building_sunken.json"
+hash = "4a0a05cdad623b7c6e6d08c7d2fa306bc6f50d8315f76370b3de85abf1011f32"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/citystyles/citystyle_common.json"
+hash = "35b4a10f1abfdc7a961d612696f66312cd2cffe8e6ba75b04a22c6d310a847eb"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/multibuildings/huge3.json"
+hash = "5fd6bcb5a2d6be81e41bab73c4a851debe66f9f10e9607e64e5c32733d2c0a64"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/multibuildings/multi6.json"
+hash = "a6c5263fd344ab74638beff1ba78a29817ee80a002483c4798419efafe18f332"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/palettes/bricks_cyan.json"
+hash = "e48d0c4fb8eec260f3db733868363e2d0ffeddb74d16fd20cbbff4ef1fee3fd8"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/palettes/bricks_gray.json"
+hash = "248d0c2c212c24412d0e92e3d7e873db08648c878f49d1eb97a3858e60ae7504"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/palettes/bricks_silver.json"
+hash = "ca56a86bc1f5cb1366587437238b6ae7ed10fd8812045c92db868e9a7a6525bb"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/palettes/bricks_standard.json"
+hash = "2e7ba94610e135c06aff71aeca15154c20baef79d24b842f88b28b02950ec17a"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/palettes/bricks_white.json"
+hash = "e3d845ba0854e3160e82c22e818a8e91262e22fb89e217aad332ff5bce7874b6"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/palettes/bricks_white2.json"
+hash = "fef48cd8fb883451a0f44ea481e79876ea870276f61d818d2815c05289b54718"
+
+[[files]]
 file = "kubejs/data/lostcities/lostcities/palettes/common.json"
-hash = "1923ee335b54091cb22d650b22fa3bb4113e981d3ad814843067faae88be4d4c"
+hash = "90a0e68f7993937488a5658c3e149f33f87c9deec1369abf91a4192216205c45"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/palettes/default.json"
+hash = "1f7836bdab0fbfe9a9c163a893ab61f03c0377b1ad9763bd9fe1aec3eaf4e3ae"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/scattered/buried_ruin.json"
+hash = "b7a5acdfd274b1d173fa59b96416d6820536c8bf57cfa0cbd3be32b4d6fcd971"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/scattered/buried_tower.json"
+hash = "6877034149898c86e6a21d06fda39d063fddf71f1648eea26047c686e8e7c2d7"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/scattered/sunken_cabin.json"
+hash = "c92a6b123bb026ae36489267ab539d8e8f8ec28aad937bdfe2e9fe062ee4b77d"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/scattered/sunken_ruin.json"
+hash = "7039cbe8d8d546e07ea54159d8e3e24b17c99d5c957bc0309f3d9fa4a5f21149"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/styles/outside.json"
+hash = "467e5e0d8fbf3dadf981535e8a85a430df36f08a71d2370b348c2911cc193907"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/styles/standard.json"
+hash = "467e5e0d8fbf3dadf981535e8a85a430df36f08a71d2370b348c2911cc193907"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/variants/white_dirty.json"
+hash = "d65476c3910747f3e5ade51eb8701f62033a5baa6392721cce416c7e61d8c380"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/variants/white_dirty_rubble.json"
+hash = "80def76536091d4a620ff69598b3fc754fac232d202f7d3e4221c66630a39fb9"
+
+[[files]]
+file = "kubejs/data/lostcities/lostcities/worldstyles/standard.json"
+hash = "ac6a4f8be6b120fb80b777504dcd2c466b3a86ec43fbd17f30145b6916ea2539"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/abandoned_mineshaft.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/ancient_city.json"
+hash = "9e00e1b91a2575cc7d09552a0246b616121433b0e26f9d5861c5f6338caa7766"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/ancient_city_ice_box.json"
+hash = "9e00e1b91a2575cc7d09552a0246b616121433b0e26f9d5861c5f6338caa7766"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/bastion_bridge.json"
+hash = "9e00e1b91a2575cc7d09552a0246b616121433b0e26f9d5861c5f6338caa7766"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/bastion_hoglin_stable.json"
+hash = "9e00e1b91a2575cc7d09552a0246b616121433b0e26f9d5861c5f6338caa7766"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/bastion_other.json"
+hash = "9e00e1b91a2575cc7d09552a0246b616121433b0e26f9d5861c5f6338caa7766"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/bastion_treasure.json"
+hash = "9e00e1b91a2575cc7d09552a0246b616121433b0e26f9d5861c5f6338caa7766"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/buried_treasure.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/desert_pyramid.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/end_city_treasure.json"
+hash = "9e00e1b91a2575cc7d09552a0246b616121433b0e26f9d5861c5f6338caa7766"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/igloo_chest.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/jungle_temple.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/jungle_temple_dispenser.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/nether_bridge.json"
+hash = "e7754671d2108c30336a373a5a0a64828a47d3f59def77b6726252425ae64ba2"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/pillager_outpost.json"
+hash = "e7754671d2108c30336a373a5a0a64828a47d3f59def77b6726252425ae64ba2"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/ruined_portal.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/shipwreck_map.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/shipwreck_supply.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/shipwreck_treasure.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/simple_dungeon.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/spawn_bonus_chest.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/stronghold_corridor.json"
+hash = "9e00e1b91a2575cc7d09552a0246b616121433b0e26f9d5861c5f6338caa7766"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/stronghold_crossing.json"
+hash = "9e00e1b91a2575cc7d09552a0246b616121433b0e26f9d5861c5f6338caa7766"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/stronghold_library.json"
+hash = "9e00e1b91a2575cc7d09552a0246b616121433b0e26f9d5861c5f6338caa7766"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/underwater_ruin_big.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/underwater_ruin_small.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_armorer.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_butcher.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_cartographer.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_desert_house.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_fisher.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_fletcher.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_mason.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_plains_house.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_savanna_house.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_shepherd.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_snowy_house.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_taiga_house.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_tannery.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_temple.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_toolsmith.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_weaponsmith.json"
+hash = "a39f3909e12312c88f20be8d615d9ef4cedf2175802c853f4d3059fe2c32fae5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/woodland_mansion.json"
+hash = "e7754671d2108c30336a373a5a0a64828a47d3f59def77b6726252425ae64ba2"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/gameplay/fishing_treasure.json"
+hash = "ebcbf0114ae216fcde79c0aa0df66ed42df9602a4b9f4d4eaa4e13cad1af0d2b"
 
 [[files]]
 file = "kubejs/data/minecraft/mob_tacz/husk.json"
@@ -369,6 +797,158 @@ file = "kubejs/data/minecraft/worldgen/biome/wooded_badlands.json"
 hash = "e891db60b02c4892a2ed401d978fce455e4b30ee3f09bc58c9ffe76299a493d2"
 
 [[files]]
+file = "kubejs/data/minecraft/worldgen/density_function/overworld/jaggedness.json"
+hash = "1f66f3f29e52f90652f742a55d3b4cf50ca90404064255a266d93757727c8631"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/density_function/overworld/offset.json"
+hash = "e56a8371ace0489467c57670743c605f5ef590e0e71d6e06f469636f85e7fd25"
+
+[[files]]
+file = "kubejs/data/nova_structures/worldgen/structure_set/conduit_ruin.json"
+hash = "1c94efb9bc82ccf3e57faf145581b418d8d92e0ab2c80d84349a858831deb595"
+
+[[files]]
+file = "kubejs/data/nova_structures/worldgen/structure_set/creeping_crypt.json"
+hash = "de32151f20bfa858c66f0ea3df9fcfc1a22df473f373e1942cf5059db4d9f7a0"
+
+[[files]]
+file = "kubejs/data/nova_structures/worldgen/structure_set/mangrove_witch_hut.json"
+hash = "3d1674bca4f810805cc04907e130815a550461bb8d20625db5b598fabd4f355a"
+
+[[files]]
+file = "kubejs/data/nova_structures/worldgen/structure_set/nether_camps.json"
+hash = "ec21f3f0f4fcc2d879f6f22199ab22e098150df2a86b2a18ce1b320e8d7d5e20"
+
+[[files]]
+file = "kubejs/data/nova_structures/worldgen/structure_set/nether_skeleton_towers.json"
+hash = "e0e3c77f1305a45f88ff78ff9eb46e2b8bf3d523af1a4ba935f40c5e7cf9f7db"
+
+[[files]]
+file = "kubejs/data/nova_structures/worldgen/structure_set/nether_structures.json"
+hash = "0a5134b31c487a130f13a9d1168b7ce47e92ac94ee20e86c5896c44807bc4522"
+
+[[files]]
+file = "kubejs/data/nova_structures/worldgen/structure_set/undead_crypt.json"
+hash = "39358ffa209b552e4d3e88a2bc7f949fe36d2ad95676f1f4513f0fa6164edd54"
+
+[[files]]
+file = "kubejs/data/nova_structures/worldgen/structure_set/witch_villa.json"
+hash = "ce9cfc44f92fc975f4822d48b60724380f59459efe2ac2dd488f30469e3700ec"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/ancient_cities_end.json"
+hash = "58c477538444ca82e1e0acf8f2db65dee222142e0952b4904ff8cee6b90e1fb4"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/ancient_cities_nether.json"
+hash = "26a261d21d67a600d97a7107b16433a4522dad3a8dedef535739c2dbf5a6e976"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/bastions_overworld.json"
+hash = "e83bf59e49fab99ed6b2188fb50aec42e4ee3ee559893493862f104b5b1a7a5b"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/cities_nether.json"
+hash = "0a5d5fe7d44c3cc2d0974c169efc4366aa88568a25219a0387ae4843681df219"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/cities_overworld.json"
+hash = "c50963d0ea2402304bed9087565c57ec61f2aa8305f003192b0b658805a8a257"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/fortresses_overworld.json"
+hash = "008ba0a56814e2c0a9b6b665404b49daf5c0ec8a91668a3a52ae711930adea58"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/mansions_mangrove.json"
+hash = "467b2eb62988ed47cf312df65f2a9872c9e70a8268706423f7375aea8e88be0b"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/mansions_overworld.json"
+hash = "0419819bbb703d13ca0f8cd5edec62ad4fca50817de6ac9d134d0af7db306773"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/mineshafts_end.json"
+hash = "99555eeb1991b550b4b87a1b4228cef0f7fc84ae700d38032e0100cbab94e08f"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/mineshafts_nether.json"
+hash = "ffdef087da6be1c529417c78897679a2256aed3b527db3e832974afef1ecdc36"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/mineshafts_ocean.json"
+hash = "6e10449c09c35369e4695abc0be7e76837fa46c0d51d9786355fc39be4255be5"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/monuments_nether.json"
+hash = "6dfe336204b64a3c263752fa5f9a0bd7ff3edcf7890ca503c9cc0041b77c4446"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/monuments_overworld.json"
+hash = "fd23591e4280dbcc03dbcd9524df04497b136f00028dd98a51b19be17bd29de7"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/outposts_end.json"
+hash = "767a0c114f484d97b6f7edd8fd0bcef6be49d0a8ecfb3b2fb1d30f52abf5eb73"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/outposts_nether.json"
+hash = "e7fff0634d2325dd3c63672a4d94df5e99d06b86e9a3bc30f385fa1a60e67aed"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/pyramids_end.json"
+hash = "430591066164b17e397a6246ca7a358fe9043635a242fb31501db707431c29f1"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/pyramids_mushroom.json"
+hash = "e54308805b9357bd867888a6be921fddef02d8d8361e6d1eb8686b50dfd73bfe"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/pyramids_nether.json"
+hash = "0b698f5e252a26d29c30f43d1ddd9e88307416ad04ea9542e66f0180c8f6800e"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/pyramids_overworld.json"
+hash = "d460b2399361b78b91779d5538c084d28c8faaa532b90b6cd3d586401d73cfa4"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/ruins_nether.json"
+hash = "3fcd55af52f42d9722e27799e9cfc6614eed48b1cd716eeb1918a2822f337cf3"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/shipwrecks_end.json"
+hash = "436d3edcd02893f386edacf21ac89ef74dd5ef5b76b43c9cc5b66d1ee4c711a2"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/strongholds_end.json"
+hash = "fea6091466f78f64a21d762c2fb1c38f70ee81241e2f7e53bd0e0451136122ed"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/strongholds_nether.json"
+hash = "a20e3fca2686cb7a1b8c8f7e6811fc4e09de84c8338521c0e620d701b5722505"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/temples_nether.json"
+hash = "06b0ead436afa951615ec192008f50d0e8a5d8e6c6b0958fd2043a431174c082"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/temples_overworld.json"
+hash = "65ffd2b3a2775fb5c314c88e4be969880747c849a1cba31e8e07b491b826b7fe"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/villages_mushroom.json"
+hash = "0cef14ae0d75d4aa18946b5504d03958db4ef4d063eaf23b3ed4a89a00365ed0"
+
+[[files]]
+file = "kubejs/data/repurposed_structures/worldgen/structure_set/villages_nether.json"
+hash = "631bad400094443e538ad02ffc38536070ea64ba22b7180de81b3482a5c05f1a"
+
+[[files]]
+file = "kubejs/data/towns_and_towers/worldgen/structure_set/other.json"
+hash = "596e06f484c05db1db349b02e44acf3490f5bf27bfe06d6fb4bf842ffbb273de"
+
+[[files]]
 file = "kubejs/server_scripts/01_gating.js"
 hash = "6821a071c13e99229cdb3a399d4414aacff854e8ede876b6386c025466e81755"
 
@@ -378,23 +958,59 @@ hash = "de3756f2d95a9100dd35a41b476f4d4009e018a411e09e3fc5c9b32d691ec5ef"
 
 [[files]]
 file = "kubejs/server_scripts/03_realism.js"
-hash = "cf4f5cae841559249adeede9dacc57d109a78e8a3bde64be19b720623646761c"
+hash = "1b96c36cfa478e285709ca92b8a72d82928e467f138f9a2f753a31161977aef5"
 
 [[files]]
 file = "kubejs/server_scripts/04_mob_scaling.js"
-hash = "ef2fa053c9313296174c1ce6622a1a9880569b97fffdff9cb8607a05d2c7bbff"
+hash = "4d2ec6f3c7e4ccd5f374723f219154e05c124c9f2965d6f286a42479b3e09b1a"
 
 [[files]]
 file = "kubejs/server_scripts/05_day_night.js"
-hash = "c6a9f0f8fe2abe33623d97a84d3b5ea2f915bd2d6db28ffb2b062f0e606faab6"
+hash = "2e9f820bc43036675bc67ce75dc4e3c77d1eeb6f004e0b5c411177dbe3483aeb"
 
 [[files]]
 file = "kubejs/server_scripts/06_no_enchant_blocks.js"
-hash = "dae1cbf017cda60bb8da799cc91882a4de6e6f1da2259cd4f34a6fd50042c869"
+hash = "6cb0d5b2607b3e77bf2089aaef3d88b36e2f5d99d23e6238be9ff36bf69008d1"
+
+[[files]]
+file = "kubejs/server_scripts/07_safety_lock.js"
+hash = "0798283f1606467076366800af63c8bbc0bf8291124612727ebb9f50f5245dd2"
+
+[[files]]
+file = "kubejs/server_scripts/08_hostility.js"
+hash = "b26ae1627644bc5527b02aa6e75c03d2ad0c55292d0c1a85e0d05225eb9c0a63"
+
+[[files]]
+file = "kubejs/server_scripts/09_loot_cleanup.js"
+hash = "75421afa125ab3af31a87581177c81708ec416f62b4ba723a4d2af07f1beef37"
+
+[[files]]
+file = "kubejs/server_scripts/10_gun_implant_gate.js"
+hash = "55553a9a3e2da6144cb44f84397b1b3b25ce7051a6aded3d338ab3066e72ec27"
+
+[[files]]
+file = "kubejs/server_scripts/11_world_systems.js"
+hash = "2c91ac49db73513e47535a8cfb89006ea5a1f7ae11db0b5b6a2e59a87ce02e35"
+
+[[files]]
+file = "kubejs/server_scripts/12_core_recipe.js"
+hash = "b083aef24b8e274beb91e1f3fffff7845732eea2e408e4ead2911341aecf5f27"
+
+[[files]]
+file = "kubejs/server_scripts/12_quest_log.js"
+hash = "a0902984b397786c245fa47af6b4d83fec262a7677dac9fcce9ad102e2e6cc82"
+
+[[files]]
+file = "kubejs/server_scripts/13_villager_clone_records.js"
+hash = "f8e29ba7768b7a3e7d152d4a2124e67e8749d55203b49bcc4f7b8948371e40dd"
+
+[[files]]
+file = "kubejs/server_scripts/14_uniform.js"
+hash = "dabf9364de4bcb48119b30f11d5b7433f8f4caf7bd738cdad516635586e8ca21"
 
 [[files]]
 file = "kubejs/startup_scripts/01_items.js"
-hash = "e904dfe13574faa3cbeb3dca122bc817af845ea9fc820ce53663f1ea05c2623a"
+hash = "e5ca7502d8c0b4c4c572763bc46f6cf42a8d1967270f3b078726879a501d354f"
 
 [[files]]
 file = "kubejs/startup_scripts/02_realism.js"
@@ -406,8 +1022,18 @@ hash = "d9799e1fadbd8dc847eec8364224240760050458e2a94f64c250395b306aba3d"
 metafile = true
 
 [[files]]
+file = "mods/AmbientSounds_FORGE_v6.4.0_mc1.20.1.pw.toml"
+hash = "24d6e4bb888f4bac92489696df18d91ff8fe4b3b39aedcf2548c92e447c8d521"
+metafile = true
+
+[[files]]
 file = "mods/CraftTweaker-forge-1.20.1-14.0.60.pw.toml"
 hash = "c341d632cafb0a583385220a6a5f3fc10bc2ff8b59239c39f71c83f67263debf"
+metafile = true
+
+[[files]]
+file = "mods/CreativeCore_FORGE_v2.12.44_mc1.20.1.pw.toml"
+hash = "14a237994ee424e8c15c65fa5477cd391f5fc2e20bbcf0dd1aad0a78ba16378f"
 metafile = true
 
 [[files]]
@@ -551,6 +1177,11 @@ hash = "c438e18e696e62a7e103957ae3490ca8eac8c10c5a1a84de318f7d1922169b04"
 metafile = true
 
 [[files]]
+file = "mods/cameraoverhaul-1.1-1.20.4.pw.toml"
+hash = "a641ebf13012edaa4fa4e1de58dcbc126219d43408a0957d56b73b9e3e8a45b2"
+metafile = true
+
+[[files]]
 file = "mods/cavedust-2.0.4-1.20.1-forge.pw.toml"
 hash = "c40074b59daa83e29828e9193270e70b62f99421f5fcff3f285c69c2aafca790"
 metafile = true
@@ -563,6 +1194,11 @@ metafile = true
 [[files]]
 file = "mods/corpse-forge-1.20.1-1.0.23.pw.toml"
 hash = "3679d6de8ebb7b50bb5a3a30a2a4d45485fccae16662392389f4f99c6ed11150"
+metafile = true
+
+[[files]]
+file = "mods/cosmeticarmorreworked-1.20.1-v1a.pw.toml"
+hash = "e129997654497a48514261626060d3e79aef7fc59972960f744b937296552ba4"
 metafile = true
 
 [[files]]
@@ -630,6 +1266,11 @@ metafile = true
 [[files]]
 file = "mods/firstaid-1.20.1-1.1.jar"
 hash = "c2021a688e301f7a44da0ae04163ec8b8f077154e02c48e89063027b0cf33e4a"
+
+[[files]]
+file = "mods/firstperson-forge-2.8.0-mc1.20.1.pw.toml"
+hash = "7d5b4bb0f3141e1702aa4fe2f1ba45d4dcc811995d682acfc0f5f5f3c65d9206"
+metafile = true
 
 [[files]]
 file = "mods/flowing_fluids-2.0.3-1.20.1-forge.pw.toml"
@@ -744,6 +1385,16 @@ file = "mods/neurolib-0.3.4-all.jar"
 hash = "7a60f56157fe2ea61a4628fa58633a8710150f32e074d67fedaa37f6d806a2a1"
 
 [[files]]
+file = "mods/notenoughanimations-forge-1.12.8-mc1.20.1.pw.toml"
+hash = "4716575aff20541def1e85b64ae2d53d623ad0670bcdca091fbc36b1d23dd4e1"
+metafile = true
+
+[[files]]
+file = "mods/physics-mod-3.0.20-mc-1.20.1-forge.pw.toml"
+hash = "c6942b4a4b70bed9dd5218990fa32c999242ca00bf4ab6b6bb2861ac1e95478f"
+metafile = true
+
+[[files]]
 file = "mods/pneumaticcraft-repressurized-6.0.23_mc1.20.1.pw.toml"
 hash = "6dee11698e669441da02ecd5df8223c012331b192fa204706dc17af14b6dcd80"
 metafile = true
@@ -800,6 +1451,11 @@ metafile = true
 [[files]]
 file = "mods/sophisticatedstorage-1.20.1-1.5.29.2277.pw.toml"
 hash = "f020b7b802e8d61099b82b069cec19b4ea04d0236ecea76d0d0f7dbe1830435d"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered-forge-1.20.1-1.5.1.pw.toml"
+hash = "bfb0039dd4ffadb035ee2457967e68ad473bd83957c7a6aa4064c81c1fc2adb2"
 metafile = true
 
 [[files]]
@@ -873,6 +1529,10 @@ file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/birch_leaves
 hash = "2b69d70f420db02bf318114737d7d2db1b88be51b14e054a5f11a440b82aa450"
 
 [[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/calcite.png"
+hash = "248cf82b5587c94e55cce7fee5fde20ed32d1e410b41ce09e26faf89cbe2b7e1"
+
+[[files]]
 file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/cherry_leaves.png"
 hash = "ac8d10c49b41b7a4244fc1b27f92ac69743f79db66d20d90355f569ae84b15f3"
 
@@ -925,6 +1585,14 @@ file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/large_fern_t
 hash = "09760da5436c5f86fa10b6bdd1fb04cbf9abf2394f3b370a083af29b4a9e2068"
 
 [[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/light_gray_concrete.png"
+hash = "2636cf25f599bcadd4a749f88a7cb44b8bb8513eab7d8c0efd015e2808085700"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/light_gray_terracotta.png"
+hash = "636ac30b8819b0ebf3aba22f18c852372b73ae17dbc6a62372b5f20b095c2df6"
+
+[[files]]
 file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/lily_pad.png"
 hash = "09857eb734ec7a52270033f9123879cfc43131f083e60c7672de4c0323f19566"
 
@@ -935,6 +1603,22 @@ hash = "be3e7e46eece8a6b507439c325da48c515277beb463c54fde94acf9752359248"
 [[files]]
 file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/oak_leaves.png"
 hash = "31faa4d7a08dd30c8de1f6aa5774947c262f849eb46ec190b71b4cd801cf78d4"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/quartz_block_bottom.png"
+hash = "4decc4fa98914c3a6ff8bd46f40c6f2a8c13615b64564fc357f78523730da63f"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/quartz_block_side.png"
+hash = "8bcb0383cbfff68965a675643b1460dc36ad388348d9d8f8a5d85ccb23b0ff43"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/quartz_block_top.png"
+hash = "d859ef1afa73c93b05020f22701d0b951d54bb4f67bd2816861c3629b2638563"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/quartz_bricks.png"
+hash = "b1ca4ea676f347766d3ec3394de0b09fbd96697265e72dd56451315e0a1b0639"
 
 [[files]]
 file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/seagrass.png"
@@ -997,6 +1681,570 @@ file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/water_still.
 hash = "e9b8025fde1b09b0a4d2a38427b04f98f28a593045be6d177eb2b29164c872b0"
 
 [[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/white_concrete.png"
+hash = "b04f7b3017b7f6228a8afdd355f0da64f12e46dda5ab5d6deb0aeee2894174fe"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/block/white_terracotta.png"
+hash = "d775d55e9b6919696fa2dca34a46a61adfede7ffc4c24a257ec2ba5c403ea91e"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/allay/allay.png"
+hash = "ec4fcd5902d3fba6db8614b71e54a2b6d92e8a82779ef1e91ca981a889206bdf"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/blaze.png"
+hash = "457efa3009747d67275c4b19f60c006fbaa258bbf23079886dba4aa9e84e6693"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/creeper/creeper.png"
+hash = "233f5b5eb81344a67fb55f6fb674ea00872716a2fec678f6b91c82720149ee3c"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/creeper/creeper_armor.png"
+hash = "f71dbd3afbaace6256da8d4c460fe81a9b7be4fbc05c7f91acc8e9d395d99ec4"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/end_crystal/end_crystal.png"
+hash = "5149ca2d1cbc5f61a45f1b98c8fc1fe6c50bd9d6bebc21b6f14e7496ba2213e4"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/end_crystal/end_crystal_beam.png"
+hash = "30df295088147aecf63d05676c013657eceb84ba87e96911b247c6af915fd886"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/enderdragon/dragon.png"
+hash = "3d402ebfa7f39c04fad79e709a011dd7a770f6e8ad14ed464fa845e7ae197d4a"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/enderdragon/dragon_exploding.png"
+hash = "9886be433292ad3c062d3d0d13bcdcb67e3c8a22df71746211bc45c50b45d2b8"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/enderdragon/dragon_eyes.png"
+hash = "4939ac812bea48585b03477148caf03d3926c9bfc375fba93eb54f528a8b78c4"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/enderdragon/dragon_fireball.png"
+hash = "1e02926e0ca649b6a831241b1bce4f86fccfdefc2b8ed78e54f45b6699d08672"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/enderman/enderman.png"
+hash = "c74e23a34525cf247340deec97af5874a0fc0741f06cf3da7ff53892e2d459bf"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/enderman/enderman_eyes.png"
+hash = "36c4161d4df62b205b88e335abfcd4fda6d3e4793275df060e881a80b0320213"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/endermite.png"
+hash = "5e694260ba810fe385447e6bf860533eed4c5df18894a0653418c39e4847ab81"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/ghast/ghast.png"
+hash = "83b27c88a204cd7018ecbbafa8340619953cfbef78068195d2e6f9e83cec816a"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/ghast/ghast_shooting.png"
+hash = "2776f4f2cdab2fdf67228fab96ae79ed79e13bfc4940568f8b4b3696d1ff2dc8"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/guardian.png"
+hash = "7996b7c972f8ab8cb434a4aabceb189b8ea5cafc080274c19b415930a3f024f1"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/guardian_beam.png"
+hash = "44aa968c32c68d51e92b54af216070d039c15da6fc50feda4973bb59a67db088"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/guardian_elder.png"
+hash = "d529c97581ffe1e5a0d56e0216001ab9f1d6a94339447707bf769a730c7e5c5b"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/hoglin/hoglin.png"
+hash = "96f58a9880f8bd2cc854781559938d3b0f7b6437c27d43075f2aca10b1b921ab"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/hoglin/zoglin.png"
+hash = "632812e15f2d3428d16afbe75cbf14adffdc4c98d356041e037de0ce44c93db1"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/horse/horse_skeleton.png"
+hash = "08469adc1ae35cb5db711b35dae0913993f991b7f7b07e3571c25e6f19c81860"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/horse/horse_zombie.png"
+hash = "ea919c666fac829796982d0608027a6bbcd75a1d17d706cc445bc8ca8753deef"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/illager/evoker.png"
+hash = "10a85d677a82e0892eb5f50b19ec7a0e1efaccdac8cbbf710da6e993bcf8f315"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/illager/evoker_fangs.png"
+hash = "ef6db20fd3a9138f2db2d273f5d52b3c453f88e1bdfe044b62738910bbdaa218"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/illager/illusioner.png"
+hash = "8050d07e41b55c3951a793e637092b5d116c6d05fafba8a499811a62536d8fb8"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/illager/pillager.png"
+hash = "ca8d024dac1cea0f575805b8c42f4e55ef8a5583f3c954b7e13459e6c3c74822"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/illager/ravager.png"
+hash = "435dc6ea11ed808b17fab9060f4781b709b04db2254b0d9d60fb9669aaf652a5"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/illager/vex.png"
+hash = "1985c02c62e5436bd2b257b7c903f76f201da63269140ffe1c3310ecf90b7f2c"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/illager/vex_charging.png"
+hash = "4acc41d2e5a4346b3d979f4692b42a2280c013e7cf298181108c4d5294ed673c"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/illager/vindicator.png"
+hash = "684907f2a750d74e71714c7e719fb005a0b59dd25b8d28da908c4a3c501250ed"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/iron_golem/iron_golem.png"
+hash = "b2732378c2e2f2d807b3587c827810ddb3bcc8e51e65aa607b4d9f0458529a0c"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/iron_golem/iron_golem_crackiness_high.png"
+hash = "2fb59c5b775091dd10c2624f23c8b920ef99b43d6c09aab2eb29c6aac3557a80"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/iron_golem/iron_golem_crackiness_low.png"
+hash = "7316ae87c49faa2fc970b07d8afab1498ba69babce63618ded2984723c04199d"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/iron_golem/iron_golem_crackiness_medium.png"
+hash = "b5b3ada4dd9ea10cf0f6c9c36d1abb48256449dddf867905a1fc271cd3d5dbf0"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/phantom.png"
+hash = "147f0c56838aa6a3556a1aac686e5b4e3d5d6603f3167ce59507f34980271045"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/phantom_eyes.png"
+hash = "280e46b21727398ead06b84d4a30716c9a3b2ecb178d7beac835357103a3b349"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/piglin/piglin.png"
+hash = "dbd9d58ecaeb2c5d344a414c4555be3cdf9378127a2c10a3553c2cffedd30d2a"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/piglin/piglin_brute.png"
+hash = "abb02db0fe7873e80d7835c6fe9ab0c533de29a39eff7274d9afe175f624f261"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/piglin/zombified_piglin.png"
+hash = "440227bb9e2264d48b69c09c7e5bae7f372a09d036703dc7b39d353c56633a68"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/shulker/shulker.png"
+hash = "ef82461f984ff7820520ac2eb1c39b9d6ed78b04d6ec00690ab4546439bff4dc"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/shulker/shulker_black.png"
+hash = "3313eb5393f79d7eee8a71196e78e53e0b439c60a51981600af267f0b496f5b2"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/shulker/shulker_blue.png"
+hash = "f52c288111482a1adbc4ab5b85aada265a750e8cf8e3aa1e2d1c7f6efc4d14a4"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/shulker/shulker_brown.png"
+hash = "7a80a00b8b14a9e050ff87b2735a9f6224795089258742602dad134ad6587bef"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/shulker/shulker_cyan.png"
+hash = "e43e0f656cdedaaf8729d5b900dbe2775a077398994cdaf249adfa1227191922"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/shulker/shulker_gray.png"
+hash = "88d013bd1d81bd6c473b76435e3c64c11c846d565233e35ccce0afaf48101f90"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/shulker/shulker_green.png"
+hash = "02d8e738ab7dec769d965317254b88fdb42be3ee68382b40d2718bd02077e057"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/shulker/shulker_light_blue.png"
+hash = "60e8ed6e7a2af300d8b88e0fa96de4662cb19dd1b3605f3791eff5e37976bfe8"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/shulker/shulker_light_gray.png"
+hash = "9e1ed8c4cda04e38fbb436fc48650305edc0d1f41fce71560839f3295f87f079"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/shulker/shulker_lime.png"
+hash = "73d389b6811aa7b26126de8f79a7f08c6208595b642ce6d81274778c961f0181"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/shulker/shulker_magenta.png"
+hash = "70e26ce6f8ccee6fc0cab80ed4b0914221e383ee1e460b32b4f73bccb3700357"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/shulker/shulker_orange.png"
+hash = "1df4d1fb855e5095ebc813c5e9babc7ef755f4c55aff067441a62519f297a76f"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/shulker/shulker_pink.png"
+hash = "48931752a19b74fb4692256e80e31e64c3daf1fbae31f6bd3ebaaf8464fbc611"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/shulker/shulker_purple.png"
+hash = "f6088eb1aaae3cc3a93b6781f831de689c9c1e0acddd2d27161021e241ff9672"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/shulker/shulker_red.png"
+hash = "f65a31e2c640aa1f01ed6998c3114b32a1cf98bfa2db1225d947c3a3364f93b4"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/shulker/shulker_white.png"
+hash = "cdaddce4809101e7dcde6139ab450b8ab113c020b350b957da0a8167b68912bf"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/shulker/shulker_yellow.png"
+hash = "9bfc4cc69b96474a3cb5518fafd3148562de302688c2d8352253bf6d2a6d3a14"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/shulker/spark.png"
+hash = "13415ac0909d5bbc997d009aab9fc3fa3ac69a6b1f0281b487f3ee6df2e6e765"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/silverfish.png"
+hash = "ed5285fa6b3e7622549e49ceab55f1ef20ba0e2fb44a1a2bf61a1a69e88e74a0"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/skeleton/skeleton.png"
+hash = "c2d593556d9811f5febb6f322fa6ee59f3bfcf321bad283379f52decb8349c59"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/skeleton/stray.png"
+hash = "d1792fd46255e3a8d8abeec29fe2b0b4ddad4aa2e4f5fbe66bcb9dc38a8111e6"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/skeleton/stray_overlay.png"
+hash = "e306f84282acf16656c1cb1e49b4ebd2f9a33d7cdebff432a8c5cc7cb6785fc5"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/skeleton/wither_skeleton.png"
+hash = "49234f4d36aeec3c2ffe48a1717853b9dbef87f9a6600b188af3f361fdd0726e"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/slime/magmacube.png"
+hash = "7798b6f113946807b1f72740c07bbf9047d5e92b4873a3aba7ed0ccfdba5eeb3"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/slime/slime.png"
+hash = "fbb0a0388d696aa9fc3c004af673bb8420fac3822d70c16af4b7320514baacb5"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/snow_golem.png"
+hash = "701e111fe4c0bbfb193e6d1f47339e14cdd85b0033bcc9c3a3363169e55bbb5a"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/spider/cave_spider.png"
+hash = "e6bf2089677b6291d75bde102aedeccf9a47717aa80d11498b2f4eef1c0a99b1"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/spider/spider.png"
+hash = "087b9988f6f36832520563c2d32899a8973b26ed7d87a55f113f1cd5e6bc7745"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/spider_eyes.png"
+hash = "f0347f219687cd6ca25dbca650af7e9e84c42e8126ed0fea51ed4856393c37be"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/strider/strider.png"
+hash = "fb675ed9aa4699d258676b409877d5f397b66b281d9318346bc2ab82789a26af"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/strider/strider_cold.png"
+hash = "f87f7a6ff5fd258da4c7498154f602bc144ba3b743693ba57251497d27cb2ddd"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/strider/strider_saddle.png"
+hash = "610c3c7b2e79a49a1612977fb42c24a44478801ce4212d9d87fed6ffe11e9578"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/profession/armorer.png"
+hash = "46dc6abe8ec4d63319dc561ac37052382bef7af211ad769585fd2f365e373194"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/profession/butcher.png"
+hash = "2ed5ea01177de7edf80d809cca1e4ddf96da91472d054af8b3e2ff6dc857e507"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/profession/cartographer.png"
+hash = "3093a1b36129bfdf470e672e30bb093dfc1375dff810d275d0f28abc983dc4eb"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/profession/cleric.png"
+hash = "616687c1c884688e92a7a855d5003d6f0b8b7def3567c6b2c17a5962a6457fbd"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/profession/farmer.png"
+hash = "086fac297bd4eda82346a092291df59da425ee93f5b172bf4b16131dca4dd260"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/profession/fisherman.png"
+hash = "84d352e74fbd32bbaf2afaea297484aee3ee719b61407a4361d04b901eff62b6"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/profession/fletcher.png"
+hash = "d5cf519d8b6c4fb9adf86f0eb80a83d995ebf4cd430f92a4f7791d3925812b88"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/profession/leatherworker.png"
+hash = "990f97c4bddb73c918281ee817115e305ede18a94a8352e0b916b216e0fe3d4d"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/profession/librarian.png"
+hash = "94bf3b37a49765a6b0e9df546e207b62d90217915aa25091bc091e924ce2c23f"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/profession/mason.png"
+hash = "fbb733800acb305a93d2d8655e1eb0312f8149b110b8e4f2b13642c6a576f0f3"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/profession/nitwit.png"
+hash = "aec435b547399af58301a7ed83c353a12a75feca5ae035055e706dc9b1d86d18"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/profession/shepherd.png"
+hash = "5159f6921ea01f9d9cd2a6d07c5a5da186719b87e21cf8fcdf16767fc9994bc8"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/profession/toolsmith.png"
+hash = "389fec3713189eb8836e64b0251554458458fda1beb461ff0aebbf7d2ab505e7"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/profession/weaponsmith.png"
+hash = "9f3d6cd1ebedc285838884fa2c184637ca240ad0fe0b18a84bfea6e54cf3017f"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/profession_level/diamond.png"
+hash = "c90f46b9c9acd2972799604162049951d2b9509beea7355b2a3691e6203d9306"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/profession_level/emerald.png"
+hash = "af8ff192e76f87d3be32321390c32076bf88d8395da89b85303780edb90fbfe5"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/profession_level/gold.png"
+hash = "59d870c920cbadc65af1d60525eceb44b648cf475e514d4bee06e007122bcf86"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/profession_level/iron.png"
+hash = "f96d4a8efe2eacb43ffcdf5fc4229ccd640a3de37fc9906049f8739ec4c0a074"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/profession_level/stone.png"
+hash = "58fa2d5acbc5e36b808cafded0581fc854e1a75119735556d784aa3da0fc490a"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/type/desert.png"
+hash = "00f9f1eb9a5099c4a065aac19f9612ab9c8e0295a7830c8a6f4896bc6d7f1f64"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/type/jungle.png"
+hash = "5f6af2bb4b7527d0d4ce2b0181c69dedb8e9a184c768fa80b26268d5ccbaf9b1"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/type/plains.png"
+hash = "597091ccffe81033cfb4c7d6966a174c57fbde24386a6ea8cd77429815fe8a59"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/type/savanna.png"
+hash = "52c2a3efae59fe8c2b5e823a738a427dc347c94a808aafbdbf3101cfa0c1a3ea"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/type/snow.png"
+hash = "a8297a17dc8b28864ada6d2103d692ca0afed763f008e6e48785c2bb3069f8ed"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/type/swamp.png"
+hash = "6b56ee1a12b58d134634c5cb66072d920caad79ceda8482a0ebd3a1c76ad99d5"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/type/taiga.png"
+hash = "2285326f518cdbc18cd4a285b68af2ed511873b9a9a7a8c30f53bfccc7d68fdd"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/villager/villager.png"
+hash = "9adc6934856db3de1f2dd0661cb8ffca7d87f51b52bd1c7f0adb7dab17a66c89"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/wandering_trader.png"
+hash = "490929e05b788e9dfbf40a852f81b99847e8a102ccaf43bf844b5613471caf84"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/warden/warden.png"
+hash = "ee0b213053b32ed6beb9b10eea76ba627494babf7015b2b8bc943e06422b1b2c"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/warden/warden_bioluminescent_layer.png"
+hash = "66f6435587481e0fab53e081911d4cbcbb9dd0504c3e888b2c952721535b86c9"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/warden/warden_heart.png"
+hash = "0885fee5d195309f25c66e6b6a070ef6a87a24169fcfd6a101eafb005fdc7573"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/warden/warden_pulsating_spots_1.png"
+hash = "8963caf3babdc807b6f52779189e806461c9850ae2381bdd19e10c02abf09b18"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/warden/warden_pulsating_spots_2.png"
+hash = "8809359d06f4b95e3f5a254ffc6514b22db3b8115d8dfbafda054e0c6973985d"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/witch.png"
+hash = "5849b8fc17fb814a4f972c309302cc7ab87be3ff9226ab74d0469b13a348cd07"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/wither/wither.png"
+hash = "d2f0097a1545c904b033376aecd0199e113974e9614b82ce82abf616461fbdc8"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/wither/wither_armor.png"
+hash = "075e5cd906b8d6a4b54cb0c9a7cf6abf7974842b957c86efb7e74a0ad0dfbeb2"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/wither/wither_invulnerable.png"
+hash = "3ea8c1068e39ed65c654c6b21dc9bf6b59734997d97eea05728a11590442cd83"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie/drowned.png"
+hash = "7985660dec2f18bc6c904a23ce57bed15039a01c500293315ae5ecf4df6d9068"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie/drowned_outer_layer.png"
+hash = "d1b20053eeb3a4607fdada7e30e042bf493e5c3116024210ef2000a6fa3995ae"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie/husk.png"
+hash = "f7f3af63443708bf1b87f6ed1f6f8e649ed8afbaf9474b30e56fa2c4b3af0e9f"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie/zombie.png"
+hash = "c3051360ce069d9276d2d8abad1f142715b1cd90b4ffc0e5d24040dacf24b563"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/profession/armorer.png"
+hash = "5180a6f22dfc04e0fd1b41b7216e4a703f3bb65c1c8d67efb47c8a8dd1b92307"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/profession/butcher.png"
+hash = "76355a2bc2727d351daa701a8d003871963e019d910575a7ffc1075191c5d58e"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/profession/cartographer.png"
+hash = "1090f2ed88dc96aeebe3461eb4ebdadd7fee95fd6c8c697d7366c23fcee9dff3"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/profession/cleric.png"
+hash = "6d8ee735985b86da08edbb8f635687b09496b275dfba94ecdfcc661e3afff161"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/profession/farmer.png"
+hash = "8fe28775e7facfba9d6d26e1942c236f973ef146bebf128503a58298a7de1578"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/profession/fisherman.png"
+hash = "ccae8406df695fd1b172cc55dce60636e4390b36cce4f0baafb3ed9483f8db03"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/profession/fletcher.png"
+hash = "c349faebc2f5042b4f7da342ec739c7ab2e45e6194aee51db31d16429cc2ed25"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/profession/leatherworker.png"
+hash = "161847ff280332dd403f4c86469fd76c3de13aa2e4c9955b8c492ccdd10f89ee"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/profession/librarian.png"
+hash = "755f2fbda37df56e41cfef25ea911035547209285bfb7fe181578aa2082f5bef"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/profession/mason.png"
+hash = "fb5e288e38c1fa5dbab18409d930e9d6c99fa09748cb34ed19d73c9dd525db0e"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/profession/nitwit.png"
+hash = "2cc86e0fb1223aa5283e5a9e9b042b2dd921f15b81412e7f8a15a2d2f28a97e8"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/profession/shepherd.png"
+hash = "69b1bb813b3b29ad0e1e35d8cd5f7c7fcb8cd67ee9ae8a71de9ed9e318544035"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/profession/toolsmith.png"
+hash = "ad356f117296f954cd20466a4dfa9c166586bc6f3663440e1dedba294cdca306"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/profession/weaponsmith.png"
+hash = "bc7372708d97487225147b1b2da5d31c0d6657cc984cac14b343200737b5fd24"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/profession_level/diamond.png"
+hash = "fcea87561819de3f0e2fd6972b0ecf758bece976da8b95a25030a5c19fd58277"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/profession_level/emerald.png"
+hash = "e1c4b3ee2e071d9329562ca826d139038124025e3e796859e4225e78dcb9adcb"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/profession_level/gold.png"
+hash = "6f01391e2704adc7a8200c4a1720f12b32fad4ac7490aff4f8f532a1ecb9da26"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/profession_level/iron.png"
+hash = "41fae5d49a1a3c414b8d054cc9f2f249e312ab9b40fc38d1f21b0582ff61abe5"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/profession_level/stone.png"
+hash = "508da1b592db653ec0978eb29b16a2a939a90d01fdeec9c21bd224867e291574"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/type/desert.png"
+hash = "8d319e245dc1f0d9464d3fba0f7372e5efac01b7480b7710373b395ce497acc2"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/type/jungle.png"
+hash = "fb466d5ce6241cf38be310d3377c2088c30d528ab5c02371444cd93e763bd511"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/type/plains.png"
+hash = "6e648f3fba1ecfebcfc7094af54cf5ecaff2663ba880a23e94cd7f641067037c"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/type/savanna.png"
+hash = "18c85f65d184a4ed52a39ff4ac3ffc2c43c7fd7b5e6d1a89357c797244edb103"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/type/snow.png"
+hash = "371e17fe62c860f09ba7ec65fe2a2035cb4b4a56dd41c4c6679d08f5a8fbb50b"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/type/swamp.png"
+hash = "476b158e945540d07ee2b7fd44c48efe1befb8a951471c1fd12ddd57c098b2c6"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/type/taiga.png"
+hash = "d9362d58c514c3ee67919a7063d57f17569b7bde0867cf799c5edd3d6ced5328"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/minecraft/textures/entity/zombie_villager/zombie_villager.png"
+hash = "bec71ae890d9b1daa37ca898c3a60b32a99c1b7be8288005767c932694199108"
+
+[[files]]
 file = "resourcepacks/kurogane-lang/assets/minecraft/textures/environment/moon_phases.png"
 hash = "a19ae93cf86f5ce6aaee97ce2116724d93d36becf1385b93cf988dd828bb7b20"
 
@@ -1007,6 +2255,222 @@ hash = "8a4b5aedf43607c390af8c41c3d8d7b5f6434ae6e325aa3bbfa7c41c083f9dfd"
 [[files]]
 file = "resourcepacks/kurogane-lang/assets/recruits/lang/ja_jp.json"
 hash = "b818f709053c50e56e870aadb1759975bda6f4510a7ef0daec033f5711d1461f"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/biome/human_desert.png"
+hash = "9b6fb0499b8063e8f3337eb9fd15bd5b551ab537fe793c2e45e3900c34563a19"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/biome/human_jungle.png"
+hash = "ff4a4b246b359854691483c898775c7de8fccccc5fc13897bba5a5da3e341258"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/biome/human_plains.png"
+hash = "33a49a66842ed4ef0328ba115a38fe56f57b5677549dc16945eb01e3430de236"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/biome/human_savanna.png"
+hash = "7ccbfa2f520b83ba5e843dcf65252573212d6728bc140f8d3de44868e8ba29ae"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/biome/human_snowy_tundra.png"
+hash = "c4553bf739c99d25210cd51e4f48ed28bcafeb8e97398b9dc928ac9f4c51ffda"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/biome/human_swamp.png"
+hash = "e3477b78f99b879893cf3341bd0d973df92974611d23f57223e88a1b8b9edc2a"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/biome/human_taiga.png"
+hash = "12db444a046dbd9f820d74fc486e70ffb885240be26c7383c67e96b9d9b3f33b"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_0.png"
+hash = "26ded54bf0703bba501cae52802705205046d731f9935da7989abc121110bb95"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_1.png"
+hash = "a5929c561377862904d94c675d207a1db9bf552a9bb978d9c98eb3cccb588283"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_10.png"
+hash = "04e6b680510db65f3f9202f4583d3e094900e4f918e4bd1ce74c6c9ef43176a3"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_11.png"
+hash = "e8a1fa541a59b72dce5c412d25de636e6c031c159e2e21debb1763073671c68d"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_12.png"
+hash = "89f4115c176de2da4935ee4de365a1b47dab5af2dd91b06a148df58e55b9d338"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_13.png"
+hash = "1f52a5c27d3c0a6652d740a564a6132a8040852065ebede12b232e1689abc7b5"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_14.png"
+hash = "a6412f1c6cec0c75af71904cacb1d916c144d9e7870e46fa01206b995f2ce72b"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_15.png"
+hash = "d618844a0b8507173f9ac6382f29cea3e9265f874072c25bef8930a66b0f0f9d"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_16.png"
+hash = "a1f9939ced7e4bc9446af4b6c947402c7757eb2a2198dbc348c8f3094f748990"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_17.png"
+hash = "b3b800b4af8fa518e8394973ff16d95b1381f6c3051ac5b04d8b73b18bdcd6b6"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_18.png"
+hash = "ff343f00325f71c978fd04daac0b199274dc38037b36a5f9bcf83a97454e2b5f"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_19.png"
+hash = "fdf170134d9cee06cf50bcca47a6b25ced3ae8daba00768e5e684a11a773d884"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_2.png"
+hash = "889fcc8d7ea56da42b7c76169866abfa456607f76b1111e6f66436c9c5468eb1"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_3.png"
+hash = "0a37cb25f8da9e43fe88c33c7c04b634f5faaecbeb32dd3accd25f7ce478f4c2"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_4.png"
+hash = "4910808a5ca11905f982073bab9384ba02b726576844a828dfe853ca340c74e2"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_5.png"
+hash = "a6412f1c6cec0c75af71904cacb1d916c144d9e7870e46fa01206b995f2ce72b"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_6.png"
+hash = "6f3cf433166c6d37e3eb7d4e8bb4ff8a827a15dbea0d5e62606212e46963448f"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_7.png"
+hash = "e61a843ed137221fdde09996d53a48eaaaa763696296ba8497fd0eba3bf1ca74"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_8.png"
+hash = "25c784557f37debbe3ae4903706c3d305ab18f582eadeb971c053603feef1b45"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_9.png"
+hash = "1be01c127c508df00f3118b90a8cbff894ac013f3450de5c8fbdcb3c83fe6112"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_assassin_cloth.png"
+hash = "8ac48b228ffaadaa5ef71db1d0141e04a05e7b63392e2c30a5a7e54be25a8f44"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_base_cloth.png"
+hash = "51c9d4d70a17f40111d27d03e512bcf355a51d9ed488a8e8fbc206a279a80402"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_black.png"
+hash = "a58a9caab34c2e59802f8443ac139b7305b6f7bda5ac38a60bfa9c6b5398073e"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_blue.png"
+hash = "9dce6ad83882b99ba532054dd3704b5e75bdf51316a676d29f357018682ae316"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_brown.png"
+hash = "71410830f2d46481e2fe5a09e34588cf99c2bf939b67d9c41df399eae8baf214"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_cyan.png"
+hash = "914f42533ae21af61125edfa2a01d8cc847b3561c21f405ae5137052d2a6e155"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_dark_blue.png"
+hash = "ca5688b162e0efb11267e326a3eb5a4738dbebeef1a3e7b59f13fdd2a22119a2"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_dark_brown.png"
+hash = "4d529aac1ad90fcab5107c156989a4cf234045c99aadc119b29360a2bfd2f312"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_dark_cyan.png"
+hash = "e13969d9990f13abc7d98f981a2da1a1413f02cb0af88267ed0e90d64a72028e"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_dark_green.png"
+hash = "a379574dabb79484c35b9d29fd987c78e7e97d2d29ce273ddacb6e99be7c5f20"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_dark_grey.png"
+hash = "9fdda9bb61620d0e9e909644aa4a1051936e6cd19abb05883294b0269f018271"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_dark_red.png"
+hash = "e6dc144e05d3203c3f2ad06be4b5296a1f6e6e81c3ecb99123da9911aa693427"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_gold.png"
+hash = "3f12f04e202028f777a925968f5e8dc6727aaf17e33ab618bf8d57c774c15736"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_green.png"
+hash = "e0c97cd72bc3a4e11cf46dfe737c60754ff1e0d7f9d57e21c97716c6638396da"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_grey.png"
+hash = "46ab97cc403a7f33292be50a1c50615fb5704649f247e9ec6b3f359774706ab9"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_light_blue.png"
+hash = "58b6544a035252965f0b702c43179787cc44327862255d9e49949879cf84e4cf"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_light_brown.png"
+hash = "17fbc20197d6f294662e9945da0cde03f81f147afc61c140a3a2b0090005ec6a"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_light_cyan.png"
+hash = "ba68aa229ebb07f577d74e64bb6a51da85a1656517eb1ac386dcebed3abf4cda"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_light_green.png"
+hash = "c4e4c1cb47a41b4ec1de254b573b2aa7efd2069ec07f985b8bcf5e475a48e9ae"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_light_grey.png"
+hash = "4c0f15a42efb186b4803f11106e83ae891c4fe3e15f262bad8e2afdd2a1bfb9c"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_light_red.png"
+hash = "b40ef5f01e9a544bfe045869cac1e78734f0abbcb8a36e37e48a22a7f64dc5ac"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_magenta.png"
+hash = "d000b070aac13461997636e08e23d3d08720e6c493d50277bfc285aa6800a928"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_orange.png"
+hash = "450b670b5f66cb3b546ac3e17c6083bb02e7facfa2c217e3763e1c48eac4fd0a"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_purple.png"
+hash = "6dace325e3d6f1ab60c9c2ad91a2381714ae6ad439a55f2bb1369a4a7a8659f5"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_red.png"
+hash = "e92538fe2a92f3b4fbdfca25dd4e88f552d82aa2b03c454f5331ebdab0357c98"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_white.png"
+hash = "be62d52e145c82f33b1d858b8d846cba5e3243b745aeec2c77338ec86cb754f6"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_yellow.png"
+hash = "333d5795150d6f19e22b5d8ea134cb1f8e138746c1de6513e24a9bf2608f6267"
 
 [[files]]
 file = "resourcepacks/kurogane-lang/pack.mcmeta"

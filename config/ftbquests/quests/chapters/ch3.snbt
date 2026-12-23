@@ -17,6 +17,7 @@
 				item: "gtceu:mv_machine_hull"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "MV機械筐体"
 			x: 0.0d
 			y: 0.0d
@@ -30,6 +31,7 @@
 				item: "gtceu:distillation_tower"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "石油蒸留"
 			x: 2.0d
 			y: 0.0d
@@ -46,6 +48,7 @@
 				item: "gtceu:polyethylene_plate"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "ポリエチレン"
 			x: 4.0d
 			y: 0.0d
@@ -60,6 +63,7 @@
 				item: "immersiveengineering:connector_mv"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "送電網（IE）"
 			x: 6.0d
 			y: 0.0d
@@ -77,6 +81,7 @@
 				item: "tacz:modern_kinetic_gun"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "初ピストル"
 			x: 8.0d
 			y: 0.0d
@@ -93,6 +98,7 @@
 				item: "cyber_ware_port:surgery_chamber"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "人体改造・基礎"
 			x: 10.0d
 			y: 0.0d
@@ -106,6 +112,7 @@
 				item: "gtceu:stainless_steel_ingot"
 				type: "item"
 			}]
+			hide_text_until_complete: true
 			title: "【証明】ステンレス鋼"
 			x: 12.0d
 			y: 0.0d

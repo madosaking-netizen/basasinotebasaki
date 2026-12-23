@@ -1,0 +1,14 @@
+{
+  "dimx": 2,
+  "dimz": 2,
+  "buildings": [
+    [
+      "building9",
+      "building10"
+    ],
+    [
+      "building10",
+      "building11"
+    ]
+  ]
+}
