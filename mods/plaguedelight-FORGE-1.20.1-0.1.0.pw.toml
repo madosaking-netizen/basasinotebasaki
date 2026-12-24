@@ -1,0 +1,8 @@
+name = "plaguedelight-FORGE-1.20.1-0.1.0"
+filename = "plaguedelight-FORGE-1.20.1-0.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/q5O7N9pQ/versions/iMtapCfN/plaguedelight-FORGE-1.20.1-0.1.0.jar"
+hash-format = "sha1"
+hash = "8b86c9e3a4057ae2d96d71ba4d97a416bd62c761"

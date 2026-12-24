@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 8400,
+  "experience": 2.0,
+  "container": {
+    "item": "plaguedelight:petri_dish"
+  },
+  "ingredients": [
+    {
+      "item": "plaguedelight:agar"
+    },
+    {
+      "item": "plaguedelight:scarlet_fever_sample"
+    }
+  ],
+  "result": {
+    "item": "plaguedelight:scarlet_fever_culture"
+  }
+}

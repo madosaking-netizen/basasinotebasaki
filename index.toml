@@ -113,8 +113,16 @@ file = "config/sereneseasons/seasons.toml"
 hash = "e89071c82f828c1ac2586e40d8f28c251416952ddc3a23dbfc9c6a4ed9213601"
 
 [[files]]
+file = "config/trashslot-common.toml"
+hash = "47488bae745681396b7e20d15d05a421295b4da790059f3322edea4ef5f4fc72"
+
+[[files]]
 file = "defaultconfigs/lostcities-server.toml"
-hash = "5b7ce48dba442fefe4169634de1354d3acc8b654a24c4b3029d179ecacddfa45"
+hash = "7934bcbca1e81592a919b3f9bed534c734c16723d124fa1d112b3305caf079fd"
+
+[[files]]
+file = "defaultconfigs/parcool-server.toml"
+hash = "bd6e525ae3fe55dc9f59afab044aa65e1070136e6ea58000afac3d08fffd51eb"
 
 [[files]]
 file = "defaultconfigs/recruits-server.toml"
@@ -145,6 +153,14 @@ file = "kubejs/assets/kubejs/models/item/clone_pod.json"
 hash = "09f639dcd771693f3846cacd89e7f7c144ac72d2597b8c40ab006f6cebb718e8"
 
 [[files]]
+file = "kubejs/assets/kubejs/models/item/field_bandage.json"
+hash = "3ce15c24ec3085c135b275ed7848000a16830ae8b2d7d906fc324896b781ac34"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/first_aid_kit.json"
+hash = "9c160e79116bab287f00dd2df92b21012bf4a2ec472e2db830ec01ea6dd4d849"
+
+[[files]]
 file = "kubejs/assets/kubejs/models/item/imperial_uniform_boots.json"
 hash = "c48bd8a4e36b3b342f083bd9c08d4726cab7ddede73423455fbcc653505ad99d"
 
@@ -159,6 +175,10 @@ hash = "b27fd7eafc52e5ca125653b19933f85f93e084af0f2dd4e1a70ffc29b4d204b1"
 [[files]]
 file = "kubejs/assets/kubejs/models/item/imperial_uniform_leggings.json"
 hash = "c60a446f18a1fef61c1ebd8e15b5d82cfbf2da90cbf5038cfd7d53775655ae17"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/nano_medkit.json"
+hash = "cb9e1cdb5c56811a51cfaf005881fc7c65f2b4a269dc496d28061a9cfc96d7d3"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/nutrient_solution.json"
@@ -177,6 +197,14 @@ file = "kubejs/assets/kubejs/models/item/record_fragment_3.json"
 hash = "43bedbe35c0d8752b3a17ccc7cd6d668c1cfe2cc1923aed606f8454844634ba7"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/field_bandage.png"
+hash = "2fe15c81f436731b2cf1f1ea6c8ffd62fe37c7af3ed51ea26be090e4bdec6621"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/first_aid_kit.png"
+hash = "cd5b4c3f1b28c241adea557dcbf95e8f0f04391a1005c9f6fe5aaa63f3c011e4"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/imperial_uniform_boots.png"
 hash = "3f18bb4ae83f49cbde1155ab73b2aa8930878794c351f4fb576723c0cb22f014"
 
@@ -191,6 +219,10 @@ hash = "678960d2088b413791a3aed851de4a3c1bdd151831e7af26549eca877bdbc1b2"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/imperial_uniform_leggings.png"
 hash = "ddecc22304513f4979a777c8e4ec47a9061404a4a09873fe7ae350748b799d51"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/nano_medkit.png"
+hash = "36bf8d3b4d5de5b146fa8b88db5f8caa863fe0fb556b0797015f5246552af334"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/models/armor/imperial_uniform_boots_layer_1.png"
@@ -226,7 +258,7 @@ hash = "72651efddc38c4c74db7a7ed2e8508f49f679fcb55a03c8a0a3cfbefe051d629"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/worldgen/structure_set/major_structures.json"
-hash = "646ed6917df47cba2e9cd482a6821bba19f596a629d25cb3bed0b92e63ee0015"
+hash = "6b276983b679b917e5b2730cb5aa10949803e79ff335072d2f9554bc2c086cc9"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/worldgen/structure_set/minor_structures.json"
@@ -246,11 +278,11 @@ hash = "6dd3c8df68272094f9300c9f9fd3f428a007dc1aaf61bc6498ead57e35943980"
 
 [[files]]
 file = "kubejs/data/lostcities/lostcities/buildings/building_buried.json"
-hash = "04abb2d20b4539d4ac1fa1389bf14f97bdfffb6cbb360344562734af88411cb7"
+hash = "d086a56b1b7f54151dc759a8738fbeed8dd55757df42b7b5a47cddd275250dc8"
 
 [[files]]
 file = "kubejs/data/lostcities/lostcities/buildings/building_sunken.json"
-hash = "4a0a05cdad623b7c6e6d08c7d2fa306bc6f50d8315f76370b3de85abf1011f32"
+hash = "7db35a24b33bf54dd428b14a22dc7274a903faf6de8df3c5a24f5a36a7d48426"
 
 [[files]]
 file = "kubejs/data/lostcities/lostcities/citystyles/citystyle_common.json"
@@ -298,19 +330,19 @@ hash = "1f7836bdab0fbfe9a9c163a893ab61f03c0377b1ad9763bd9fe1aec3eaf4e3ae"
 
 [[files]]
 file = "kubejs/data/lostcities/lostcities/scattered/buried_ruin.json"
-hash = "b7a5acdfd274b1d173fa59b96416d6820536c8bf57cfa0cbd3be32b4d6fcd971"
+hash = "687b3ce5a1876603fa49e292f29594bb7894a8bd7aa1ed6b3942147650021a86"
 
 [[files]]
 file = "kubejs/data/lostcities/lostcities/scattered/buried_tower.json"
-hash = "6877034149898c86e6a21d06fda39d063fddf71f1648eea26047c686e8e7c2d7"
+hash = "237203d4d3d0f6bfec51ee33674e0bf1de70ce073dd831f34f2f33358faf3e76"
 
 [[files]]
 file = "kubejs/data/lostcities/lostcities/scattered/sunken_cabin.json"
-hash = "c92a6b123bb026ae36489267ab539d8e8f8ec28aad937bdfe2e9fe062ee4b77d"
+hash = "692f7f3161813e8c4da151bbd90bfc59575c8db48b2a1c8d388d0a08907a9835"
 
 [[files]]
 file = "kubejs/data/lostcities/lostcities/scattered/sunken_ruin.json"
-hash = "7039cbe8d8d546e07ea54159d8e3e24b17c99d5c957bc0309f3d9fa4a5f21149"
+hash = "842684e9b42218191ca4dfca26b372b43cbf8da258a839e54d7a145bd1a9b927"
 
 [[files]]
 file = "kubejs/data/lostcities/lostcities/styles/outside.json"
@@ -330,7 +362,7 @@ hash = "80def76536091d4a620ff69598b3fc754fac232d202f7d3e4221c66630a39fb9"
 
 [[files]]
 file = "kubejs/data/lostcities/lostcities/worldstyles/standard.json"
-hash = "ac6a4f8be6b120fb80b777504dcd2c466b3a86ec43fbd17f30145b6916ea2539"
+hash = "669d282f10ad72694645946ef243ed1c1399383d4700f084497ab3fc2c43fdd2"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_tables/chests/abandoned_mineshaft.json"
@@ -805,6 +837,10 @@ file = "kubejs/data/minecraft/worldgen/density_function/overworld/offset.json"
 hash = "e56a8371ace0489467c57670743c605f5ef590e0e71d6e06f469636f85e7fd25"
 
 [[files]]
+file = "kubejs/data/nova_structures/worldgen/structure_set/bunker.json"
+hash = "6c54c71504da23579c544bd0d47cdcdcde4eb10575b605fc8dd2a904b66e5bfc"
+
+[[files]]
 file = "kubejs/data/nova_structures/worldgen/structure_set/conduit_ruin.json"
 hash = "1c94efb9bc82ccf3e57faf145581b418d8d92e0ab2c80d84349a858831deb595"
 
@@ -835,6 +871,42 @@ hash = "39358ffa209b552e4d3e88a2bc7f949fe36d2ad95676f1f4513f0fa6164edd54"
 [[files]]
 file = "kubejs/data/nova_structures/worldgen/structure_set/witch_villa.json"
 hash = "ce9cfc44f92fc975f4822d48b60724380f59459efe2ac2dd488f30469e3700ec"
+
+[[files]]
+file = "kubejs/data/plaguedelight/recipes/antivirus.json"
+hash = "c1015a2360acbc04911f22258a4bc46835fd1eb5f773eb6fd72ae8aa5ee60370"
+
+[[files]]
+file = "kubejs/data/plaguedelight/recipes/farmersdelight/cooking/anthrax_culture.json"
+hash = "9ebf8b2f742586d19a445deff15096472903a76965449b4f21bf046e867f4da6"
+
+[[files]]
+file = "kubejs/data/plaguedelight/recipes/farmersdelight/cooking/cell_line.json"
+hash = "fc57e4f83a127705cb95a1924f953e0c64fce13e6809ffb11ebc3ff1661aa433"
+
+[[files]]
+file = "kubejs/data/plaguedelight/recipes/farmersdelight/cooking/dysentery_culture.json"
+hash = "94ac56a1a947714e28328db2ea6ef0e9a4bf90e140c5c6d446a8530823b08be0"
+
+[[files]]
+file = "kubejs/data/plaguedelight/recipes/farmersdelight/cooking/plague_culture.json"
+hash = "566f8d14ebbaa7c31dd6eac88d644c5ec0ed939909c59867ac7a2a1fa588b6f2"
+
+[[files]]
+file = "kubejs/data/plaguedelight/recipes/farmersdelight/cooking/salmonella_culture.json"
+hash = "3fae03eb5f6b2db48ac3d68c9f7d8f79ad5e5d0e10415b01e73a9bcbabc7592a"
+
+[[files]]
+file = "kubejs/data/plaguedelight/recipes/farmersdelight/cooking/scarlet_fever_culture.json"
+hash = "6176eb2aecd62d189b87e189bf6e25200c94d52d77ef160f5dfa895af1c4f6d5"
+
+[[files]]
+file = "kubejs/data/plaguedelight/recipes/infernicillin.json"
+hash = "b2443aa079b0aab1b436d1514b97d4aaf0ad5fbc5a3c9561696a8c94c5239db1"
+
+[[files]]
+file = "kubejs/data/plaguedelight/recipes/syringe.json"
+hash = "7d09f24cf168c1b859c2a1a12c98f18863e3ede82bfce27f7c614b9095f0e255"
 
 [[files]]
 file = "kubejs/data/repurposed_structures/worldgen/structure_set/ancient_cities_end.json"
@@ -949,6 +1021,14 @@ file = "kubejs/data/towns_and_towers/worldgen/structure_set/other.json"
 hash = "596e06f484c05db1db349b02e44acf3490f5bf27bfe06d6fb4bf842ffbb273de"
 
 [[files]]
+file = "kubejs/data/towns_and_towers/worldgen/structure_set/towers.json"
+hash = "e6c6c3282322f6ccb95291f5f7bbfdf5d3141d63f16d4c55753d50f077b6cba7"
+
+[[files]]
+file = "kubejs/data/towns_and_towers/worldgen/structure_set/towns.json"
+hash = "832d5bb58f7df4c1f3f17a54e9beaf6efc140e55e7610a6c353bb7f6715983ad"
+
+[[files]]
 file = "kubejs/server_scripts/01_gating.js"
 hash = "6821a071c13e99229cdb3a399d4414aacff854e8ede876b6386c025466e81755"
 
@@ -958,7 +1038,7 @@ hash = "de3756f2d95a9100dd35a41b476f4d4009e018a411e09e3fc5c9b32d691ec5ef"
 
 [[files]]
 file = "kubejs/server_scripts/03_realism.js"
-hash = "1b96c36cfa478e285709ca92b8a72d82928e467f138f9a2f753a31161977aef5"
+hash = "679943d55477417301607124dbcc599ec3958cdea334154fedd0d6b60446d33c"
 
 [[files]]
 file = "kubejs/server_scripts/04_mob_scaling.js"
@@ -1009,8 +1089,16 @@ file = "kubejs/server_scripts/14_uniform.js"
 hash = "dabf9364de4bcb48119b30f11d5b7433f8f4caf7bd738cdad516635586e8ca21"
 
 [[files]]
+file = "kubejs/server_scripts/15_infection.js"
+hash = "41a05dc1dc11bc2eca821f0f829cc15d28f0660378034a00602a37a35b41e34f"
+
+[[files]]
+file = "kubejs/server_scripts/16_medical.js"
+hash = "fe0d039e224824ccd0f73256f29b5c123d73ec7a0e4372debc792d29450251a4"
+
+[[files]]
 file = "kubejs/startup_scripts/01_items.js"
-hash = "e5ca7502d8c0b4c4c572763bc46f6cf42a8d1967270f3b078726879a501d354f"
+hash = "378fe0265aa9694448db473c979435c4971bb52e8d3cea1f645a66ea6f8324f9"
 
 [[files]]
 file = "kubejs/startup_scripts/02_realism.js"
@@ -1104,6 +1192,11 @@ metafile = true
 [[files]]
 file = "mods/MutantMonsters-v8.0.8-1.20.1-Forge.pw.toml"
 hash = "09a9a90cee4553345f08f2177fbce2e1ece904abfebf3f12b75189aed018801e"
+metafile = true
+
+[[files]]
+file = "mods/ParCool-1.20.1-3.4.3.3.pw.toml"
+hash = "17707d0eaeb917d84d295fd30ed87476d022c94bcaa65f322644dd478b05cc5b"
 metafile = true
 
 [[files]]
@@ -1395,8 +1488,18 @@ hash = "c6942b4a4b70bed9dd5218990fa32c999242ca00bf4ab6b6bb2861ac1e95478f"
 metafile = true
 
 [[files]]
+file = "mods/plaguedelight-FORGE-1.20.1-0.1.0.pw.toml"
+hash = "09d76d2b5baf915d1b33d941a2e429ea37c69dfbc8e95a1126f3bbf5f6232b8d"
+metafile = true
+
+[[files]]
 file = "mods/pneumaticcraft-repressurized-6.0.23_mc1.20.1.pw.toml"
 hash = "6dee11698e669441da02ecd5df8223c012331b192fa204706dc17af14b6dcd80"
+metafile = true
+
+[[files]]
+file = "mods/provisionersdelight-0.9.31.pw.toml"
+hash = "59d601129faccd04d26035f8d1d0180f328da424fec82fc16fab52f252f95786"
 metafile = true
 
 [[files]]
@@ -1486,6 +1589,11 @@ metafile = true
 [[files]]
 file = "mods/titanium-1.20.1-3.8.37.pw.toml"
 hash = "e999e6715594525acd3fd192dfb0ebd8f543274670cc40335eda751ea888a6ad"
+metafile = true
+
+[[files]]
+file = "mods/trashslot-forge-1.20.1-15.1.5.pw.toml"
+hash = "41e1ad456871d479582d2b369f2744413e34fcb418313019395cc4386a74ea0c"
 metafile = true
 
 [[files]]
@@ -2253,6 +2361,10 @@ file = "resourcepacks/kurogane-lang/assets/minecraft/textures/environment/sun.pn
 hash = "8a4b5aedf43607c390af8c41c3d8d7b5f6434ae6e325aa3bbfa7c41c083f9dfd"
 
 [[files]]
+file = "resourcepacks/kurogane-lang/assets/plaguedelight/lang/ja_jp.json"
+hash = "2f0f98a2d4c878bc5fcebf148b78da36bbd572234ad3635dfb929337aa3d5670"
+
+[[files]]
 file = "resourcepacks/kurogane-lang/assets/recruits/lang/ja_jp.json"
 hash = "b818f709053c50e56e870aadb1759975bda6f4510a7ef0daec033f5711d1461f"
 
@@ -2471,6 +2583,10 @@ hash = "be62d52e145c82f33b1d858b8d846cba5e3243b745aeec2c77338ec86cb754f6"
 [[files]]
 file = "resourcepacks/kurogane-lang/assets/recruits/textures/entity/human/human_team_yellow.png"
 hash = "333d5795150d6f19e22b5d8ea134cb1f8e138746c1de6513e24a9bf2608f6267"
+
+[[files]]
+file = "resourcepacks/kurogane-lang/assets/trashslot/lang/ja_jp.json"
+hash = "0e58826a792ff0e4e8a8b38c5d714e296a2aa06f7013a83604a7b3fc9f78aa6f"
 
 [[files]]
 file = "resourcepacks/kurogane-lang/pack.mcmeta"

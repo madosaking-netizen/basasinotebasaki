@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    " P ",
+    " S "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:arrow"
+    },
+    "P": {
+      "item": "gtceu:steel_plate"
+    },
+    "S": {
+      "item": "minecraft:glass_bottle"
+    }
+  },
+  "result": {
+    "item": "plaguedelight:syringe",
+    "count": 1
+  }
+}

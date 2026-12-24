@@ -3,6 +3,6 @@
     "building_buried"
   ],
   "terrainheight": "highest",
-  "terrainfix": "none",
-  "heightoffset": -8
+  "terrainfix": "repeatslice",
+  "heightoffset": -12
 }

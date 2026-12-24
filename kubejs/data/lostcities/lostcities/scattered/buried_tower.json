@@ -3,6 +3,6 @@
     "radiotower"
   ],
   "terrainheight": "highest",
-  "terrainfix": "none",
-  "heightoffset": -7
+  "terrainfix": "repeatslice",
+  "heightoffset": -10
 }

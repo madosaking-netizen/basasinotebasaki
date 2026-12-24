@@ -15,8 +15,8 @@
   },
   "scattered": {
     "areasize": 8,
-    "chance": 0.85,
-    "weightnone": 22,
+    "chance": 0.9,
+    "weightnone": 12,
     "list": [
       {
         "name": "radiotower",
@@ -80,7 +80,7 @@
       },
       {
         "name": "buried_tower",
-        "weight": 8,
+        "weight": 12,
         "maxheightdiff": 3,
         "biomes": {
           "excluding": [
@@ -92,7 +92,7 @@
       },
       {
         "name": "buried_ruin",
-        "weight": 10,
+        "weight": 16,
         "maxheightdiff": 4,
         "biomes": {
           "excluding": [
@@ -104,10 +104,11 @@
       },
       {
         "name": "sunken_ruin",
-        "weight": 10,
-        "maxheightdiff": 12,
+        "weight": 16,
+        "maxheightdiff": 16,
         "biomes": {
           "if_any": [
+            "#minecraft:is_ocean",
             "#minecraft:is_river",
             "#minecraft:is_beach",
             "minecraft:swamp",
@@ -117,10 +118,11 @@
       },
       {
         "name": "sunken_cabin",
-        "weight": 5,
-        "maxheightdiff": 6,
+        "weight": 8,
+        "maxheightdiff": 10,
         "biomes": {
           "if_any": [
+            "#minecraft:is_ocean",
             "#minecraft:is_river",
             "#minecraft:is_beach",
             "minecraft:swamp",

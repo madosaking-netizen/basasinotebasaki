@@ -1,0 +1,8 @@
+name = "provisionersdelight-0.9.31"
+filename = "provisionersdelight-0.9.31.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AqjSR89O/versions/d6Tt8BCP/provisionersdelight-0.9.31.jar"
+hash-format = "sha1"
+hash = "9d5ab91a3fbf4379c3887a2f93d3afeb95ebd7fe"

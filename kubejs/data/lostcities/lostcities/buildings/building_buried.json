@@ -35,6 +35,6 @@
       "part": "top1x1_5"
     }
   ],
-  "minfloors": 2,
-  "maxfloors": 4
+  "minfloors": 3,
+  "maxfloors": 5
 }
