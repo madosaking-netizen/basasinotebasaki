@@ -25,7 +25,7 @@ function hasMask(player) {
 PlayerEvents.tick(event => {
   var player = event.player
   if (player.age % 40 !== 0) return
-  if (!player.persistentData.getBoolean('kurogane_v2130')) { player.persistentData.putBoolean('kurogane_v2130', true); player.tell('§b帝国復興プロトコル接続中（v0.21.30）') }
+  if (!player.persistentData.getBoolean('kurogane_v2134')) { player.persistentData.putBoolean('kurogane_v2134', true); player.tell('§b帝国復興プロトコル接続中（v0.21.34）') }
   if (player.isSpectator && player.isSpectator()) return
   try {
     var kuroWorld = player.level

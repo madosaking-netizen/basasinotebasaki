@@ -55,3 +55,20 @@ StartupEvents.registry('item', function (event) {
       })
   })
 })
+
+// 黒鉄文明 v0.21.33 医療アイテム（First Aid併用前提の即時小回復。回復量・クールダウンは16_medical.js）
+StartupEvents.registry('item', function (event) {
+  event.create('field_bandage')
+    .displayName('野戦包帯')
+    .maxStackSize(16)
+    .tooltip('右クリックで使用：HPを2回復（クールダウン10秒）。序盤の応急処置。重傷はFirst Aidの治療を。')
+  event.create('first_aid_kit')
+    .displayName('救急キット')
+    .maxStackSize(8)
+    .tooltip('右クリックで使用：HPを6回復（クールダウン30秒）。鋼製ケース入りの軍用救急セット。')
+  event.create('nano_medkit')
+    .displayName('ナノ医療キット')
+    .maxStackSize(4)
+    .rarity('rare')
+    .tooltip('右クリックで使用：HPを12回復（クールダウン60秒）。医療ナノマシンによる高速修復。')
+})
